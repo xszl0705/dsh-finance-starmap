@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-03",
+  "issuers": [{
+    "symbol": "SZSE:002738",
+    "name": "中矿资源集团股份有限公司",
+    "aliases": ["中矿资源", "中矿资源集团股份有限公司", "002738", "002738.SZ", "SZ002738", "SZSE:002738"],
+    "sources": [
+      {"id": "CN-002738-Q3-2026", "title": "2026年第三季度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642003.PDF", "publishedOn": "2026-10-30", "availableFrom": "2026-10-31T00:00:00+08:00", "periodEnd": "2026-09-30", "audit": "未经审计", "kind": "financials"},
+      {"id": "CN-002738-KITUMBA-202609", "title": "Kitumba铜矿项目试生产暨投资进展公告", "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575856.PDF", "publishedOn": "2026-09-22", "availableFrom": "2026-09-23T00:00:00+08:00", "kind": "event", "page": 2, "summary": "公司公告载明采、选工程于当地时间9月21日开始投料试生产；公告所述冶炼工程仍在建设，后续投产时间为当时的计划。"},
+      {"id": "CN-002738-OWNERSHIP-202611", "title": "控股股东及实际控制人等权益变动提示性公告", "url": "https://static.cninfo.com.cn/finalpage/2026-11-20/1225679948.PDF", "publishedOn": "2026-11-20", "availableFrom": "2026-11-21T00:00:00+08:00", "kind": "event", "page": 1, "summary": "公告列示相关人士在11月11日至18日累计增持95.67万股，权益变动后合计持股比例回到15.0000%。这是股东权益事件，项目运营及盈利需独立判断。"}
+    ],
+    "financials": {
+      "sourceId": "CN-002738-Q3-2026",
+      "facts": [
+        {"id":"q3-revenue", "label":"单季营业收入", "value":2356162317.42, "yoy":0.5187, "page":1},
+        {"id":"q3-parent-profit", "label":"单季归母净利润", "value":513862700.38, "yoy":3.4648, "page":1},
+        {"id":"ytd-revenue", "label":"前三季度营业收入", "value":6015744761.64, "prior":4818197955.59, "yoy":0.2485, "page":9},
+        {"id":"ytd-cogs", "label":"前三季度营业成本", "value":2680441304.16, "prior":3871078046.38, "page":9},
+        {"id":"ytd-parent-profit", "label":"前三季度归母净利润", "value":1625127084.15, "prior":204222050.14, "yoy":6.9576, "page":10},
+        {"id":"ytd-deducted-profit", "label":"前三季度扣非归母净利润", "value":1570801937.33, "yoy":11.864, "page":1},
+        {"id":"ytd-group-profit", "label":"前三季度合并净利润", "value":1590640853.01, "prior":190628803.86, "page":10},
+        {"id":"ytd-cfo", "label":"前三季度经营活动现金流量净额", "value":679457717.78, "prior":491706365.72, "yoy":0.3818, "page":11},
+        {"id":"ytd-capex-cash", "label":"前三季度购建长期资产的现金支出", "value":2362642037.37, "prior":571175147.6, "page":11},
+        {"id":"end-inventory", "label":"期末存货（对比上年末）", "value":2533668372.16, "prior":1921805002.88, "page":2},
+        {"id":"end-monetary-funds", "label":"期末货币资金（对比上年末）", "value":4521618427.08, "prior":5031877025.44, "page":6},
+        {"id":"end-cash-equivalents", "label":"期末现金及现金等价物", "value":4355923921.58, "page":12},
+        {"id":"end-current-debt", "label":"一年内到期的非流动负债（对比上年末）", "value":424150562.09, "prior":304452539.93, "page":7},
+        {"id":"end-current-liabilities", "label":"期末流动负债（对比上年末）", "value":5686779895.81, "prior":2858457304.44, "page":8},
+        {"id":"end-short-debt", "label":"期末短期借款（对比上年末）", "value":3087102332.18, "prior":1138432490.93, "page":3},
+        {"id":"end-assets", "label":"期末总资产（对比上年末）", "value":22506657950.27, "prior":18203879859.82, "page":2},
+        {"id":"end-liabilities", "label":"期末总负债（对比上年末）", "value":8771856923.81, "prior":5715955373.83, "page":8}
+      ],
+      "notes": [
+        {"page":3, "text":"季报把部分成本改善归因于上年同期成本较高的Tsumeb铜冶炼销售本期未开展，利润增长不能仅归因于锂价。"},
+        {"page":2, "text":"公司将存货上升联系到津巴布韦锂精矿出口临时管制与发运安排。后续应核对库存转现和发运节奏。"},
+        {"page":4, "text":"公司列明Kitumba、津巴布韦硫酸锂和Tsumeb回收项目是投资支出同比增加的因素。"},
+        {"page":4, "text":"经营现金流净额同比上升。现金流量表没有将各项资金来源逐一配对至具体支出，借款和现金缺口的变化只能并列解释。"}
+      ]
+    },
+    "gaps": ["未覆盖可核验的最新收盘、复权日线和公司行动序列。", "未覆盖公告全集、分部盈利和量价归因、可靠的未来现金流及完整资本成本假设。", "资产负债表货币资金及现金等价物均已列证；受限资金、完整债务到期结构和授信余额需要另核。", "项目试产、预计投产、商业化投产分别取证。"]
+  }]
+}

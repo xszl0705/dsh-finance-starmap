@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "note": "全部为合成条目：标题、作者、机构均为虚构，不含真实 DOI/URL，仅用于本地台账一致性演示。",
+  "citations": [
+    {
+      "citationId": "CIT-REG-001",
+      "sourceClass": "company",
+      "title": "合成上市公司 A 2026 年半年度报告（虚构）",
+      "author": "Synthetic Issuer A",
+      "year": 2026,
+      "locator": { "section": "管理层讨论与分析", "page": 12, "publisher": "合成交易所" },
+      "quote": "本期间营业收入较上年同期增长，具体金额见合并利润表。",
+      "verification": { "mode": "manual-check", "reviewer": "offline-fixture", "checkedAt": "2026-09-30T15:00:00+08:00" },
+      "synthetic": true,
+      "supports": ["C-FND-ENT-SYN-A-REV"]
+    },
+    {
+      "citationId": "CIT-STAT-001",
+      "sourceClass": "statistical",
+      "title": "合成地区 CPI 同比月度序列（虚构）",
+      "author": "Synthetic Statistics Office",
+      "year": 2026,
+      "locator": { "table": "T-07", "section": "价格指数", "publisher": "合成统计机构" },
+      "quote": "居民消费价格同比涨幅按月度发布，历史值不随修订回填。",
+      "verification": { "mode": "manual-check", "reviewer": "offline-fixture", "checkedAt": "2026-09-30T15:05:00+08:00" },
+      "synthetic": true,
+      "supports": ["C-MAC-ENT-SYN-MKT-CPI"]
+    },
+    {
+      "citationId": "CIT-ACAD-001",
+      "sourceClass": "academic",
+      "title": "动量信号与持有期设定的合成方法说明（虚构）",
+      "author": "Synthetic Method Author",
+      "year": 2024,
+      "locator": { "section": "3.2 持有期", "page": 18, "publisher": "合成学术出版社" },
+      "quote": "持有期应按交易日历预先设定，不得依据结果反复调整。",
+      "verification": { "mode": "manual-check", "reviewer": "offline-fixture", "checkedAt": "2026-09-30T15:10:00+08:00" },
+      "synthetic": true,
+      "supports": ["C-QNT-ENT-SYN-A-1"]
+    },
+    {
+      "citationId": "CIT-REG-002",
+      "sourceClass": "exchange",
+      "title": "合成日收盘价序列",
+      "author": "Synthetic Exchange",
+      "year": 2026,
+      "locator": { "table": "DAILY-CLOSE", "publisher": "合成交易所" },
+      "quote": "每日收盘价按交易日发布，同日仅保留一个有效收盘。",
+      "verification": { "mode": "independent-hit", "crossSourceId": "CIT-VND-001", "checkedAt": "2026-09-30T15:20:00+08:00" },
+      "synthetic": true,
+      "supports": ["C-QNT-ENT-SYN-A-1"]
+    },
+    {
+      "citationId": "CIT-VND-001",
+      "sourceClass": "vendor",
+      "title": "合成日收盘价序列",
+      "author": "Synthetic Data Vendor",
+      "year": 2026,
+      "locator": { "table": "EOD", "publisher": "合成数据商" },
+      "quote": "授权数据商复刻交易所收盘价，用于交叉核对。",
+      "verification": { "mode": "independent-hit", "crossSourceId": "CIT-REG-002", "checkedAt": "2026-09-30T15:21:00+08:00" },
+      "synthetic": true,
+      "supports": ["C-QNT-ENT-SYN-A-1"]
+    },
+    {
+      "citationId": "CIT-ONL-001",
+      "sourceClass": "vendor",
+      "title": "合成在线快讯（未核对）",
+      "author": "Synthetic News Desk",
+      "year": 2026,
+      "locator": { "section": "快讯", "publisher": "合成媒体" },
+      "quote": "该条仅在线浏览，未做离线核对，不得进入正文。",
+      "verification": { "mode": "unverified-online" },
+      "synthetic": true,
+      "supports": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# 运行时与本地数据
+node_modules/
+.tmp/
+.tmp-*/
+**/_tmp/
+**/_out/
+**/_debug/
+**/data/
+**/reports/
+__pycache__/
+*.pyc
+*.log
+*.pid
+*.snapshot
+*.bak
+*.bak-*
+
+# 本机配置（模板是 *.example.*）
+**/config.json
+**/config.json.bak-*
+**/*.local.json
+
+# 凭据
+token.txt
+.env
+.env.*
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

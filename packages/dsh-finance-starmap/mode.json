@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "finance-research-academic",
+  "name": "金融星图模式",
+  "version": "0.7.0",
+  "language": "zh-CN",
+  "modelPreference": {
+    "development": "gpt-6.2-sol",
+    "runtime": "host-selected"
+  },
+  "defaultAdapter": "fixture",
+  "orchestration": "starmap-v2",
+  "enhancedReadOnlyTools": [
+    "fin_quote",
+    "fin_kline",
+    "fin_index",
+    "fin_dashboard",
+    "fin_market_review",
+    "ev_fetch",
+    "ev_extract",
+    "ev_claim",
+    "ev_search",
+    "ev_verify",
+    "econ_news_brief",
+    "econ_news_list",
+    "econ_news_read",
+    "econ_news_index",
+    "econ_news_status",
+    "memory_search",
+    "memory_related",
+    "qwen4_status"
+  ],
+  "allowedDataActions": [
+    "read_filings",
+    "read_prices",
+    "read_macro",
+    "read_portfolio_snapshot"
+  ],
+  "permissions": {
+    "brokerAccounts": false,
+    "trading": false,
+    "externalWrites": false
+  },
+  "adapters": {
+    "fixture": {
+      "enabled": true,
+      "transport": "local"
+    },
+    "edgar": {
+      "enabled": false,
+      "transport": "http",
+      "capabilities": [
+        "read_filings"
+      ]
+    },
+    "alfred": {
+      "enabled": false,
+      "transport": "http",
+      "capabilities": [
+        "read_macro"
+      ]
+    },
+    "licensed": {
+      "enabled": false,
+      "transport": "mcp-or-api",
+      "capabilities": [
+        "read_filings",
+        "read_prices",
+        "read_macro"
+      ]
+    }
+  },
+  "pipeline": {
+    "before": [
+      "evidence"
+    ],
+    "after": [
+      "verify",
+      "report"
+    ],
+    "routes": {
+      "equity": [
+        "fundamentals",
+        "valuation"
+      ],
+      "earnings": [
+        "fundamentals"
+      ],
+      "valuation": [
+        "valuation"
+      ],
+      "macro": [
+        "macro"
+      ],
+      "quant": [
+        "quant"
+      ],
+      "portfolio": [
+        "portfolio"
+      ],
+      "review": []
+    }
+  }
+}

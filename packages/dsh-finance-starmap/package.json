@@ -1,0 +1,51 @@
+{
+  "name": "dsh-finance-starmap",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 金融星图模式 v0.7：星图驱动编排（5 主星系 + 6 分星系 + 16 星座 + 34 星点 + 39 条相关性边）、命题宇宙交互星图面板（sidebar.panellist + main）+ 11 个金融研究工具 + 18 个经审定的只读增强工具（真实行情 / 一手宏观新闻 / 网页证据链 / 长期记忆）。",
+  "main": "./plugins/roadmap/host/index.mjs",
+  "exports": {
+    ".": "./plugins/roadmap/host/index.mjs",
+    "./preset": "./preset.mjs",
+    "./client": "./plugins/roadmap/client/index.js",
+    "./catalog": "./src/roadmap-catalog.mjs",
+    "./routes": "./plugins/roadmap/host/routes.mjs",
+    "./storage": "./plugins/roadmap/host/storage.mjs",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "engines": {
+    "node": ">=22.0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "engines": {
+      "dsh": ">=0.2.1-rc.2 <0.3.0"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  },
+  "files": [
+    "capability.json",
+    "cordis.patch.yml",
+    "preset.mjs",
+    "mode.json",
+    "SYNC.json",
+    "src",
+    "fixtures",
+    "knowledge",
+    "skills",
+    "plugins"
+  ]
+}

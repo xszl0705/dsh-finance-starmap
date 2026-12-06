@@ -1,0 +1,239 @@
+{
+  "package": "dsh-finance-starmap",
+  "id": "finance-starmap",
+  "version": "0.7.0",
+  "predecessorVersion": "0.6.0",
+  "changedAt": "2026-12-06",
+  "orchestration": "starmap-v2",
+  "intent": "金融星图模式（原生 preset `finance-research-academic`）：v0.7 起由分析星图（5 主星系 MG1–MG5 + 6 专业分星系 SG1–SG6 + 16 三层星座 + 34 星点 + 39 条 8 类相关性边）驱动编排——`finance_roadmap(action=\"activate\")` 先定锚点亮星系与三层执行顺序，业务模块结果映射为星点状态后经相关性边协作评估，产出冲突账本、证伪记录与不可判定清单；同时保留 11 个金融研究工具、左侧栏「星图」面板（sidebar.panellist + main；Wave 3 起为双视图——`✦ 分析星图（v2 主/分星系）` 双环画布（5 主星系 + 6 分星系 + 16 三层星座 + 34 星点 + 39 边，场景点亮与双星对撞）与 `◈ 命题宇宙（G01–G14）` 共用同一入口，并配三条只读分析路由 `GET /api/finance-starmap/v1/analysis/{topology,activate,collide}`，与 `finance_roadmap` 同源同实现、纯只读不写库）与 18 个经审定的只读增强工具（真实行情 / 一手宏观新闻 / 网页证据链 / 长期记忆）。宿主路由、事务存储、finance_roadmap 与前端面板共用同一份目录三元组（version / sourceSha256 / catalogSha256），失配即拒绝渲染。",
+  "presets": [
+    "finance-research-academic"
+  ],
+  "slots": [
+    "sidebar.panellist",
+    "main"
+  ],
+  "inputs": [
+    "preset=finance-research-academic 的会话",
+    "工具参数：action / symbol / asOf / case / scenario / wacc / g / costBps / shock / query / id / limit / route / signals / targetId / evidenceId",
+    "星图面板只读路由与命题状态写入（who / when / why 审计账本）"
+  ],
+  "outputs": [
+    "结构化 JSON（tool / action / status / asOf / nextQuestions）",
+    "带来源标注的 markdown 研究摘要",
+    "命题五态流转（unclaimed / developing / carded / feedback / rejected）与审计账本",
+    "目录指纹三元组校验结果",
+    "双视图面板只读分析路由响应（/analysis/topology、/analysis/activate、/analysis/collide）"
+  ],
+  "tools": [
+    {
+      "name": "finance_demo",
+      "intent": "运行内置的合成金融研究用例，返回结构化状态、原因码与既有计算值；用例为固定枚举。",
+      "args": {
+        "case": "string（必填）equity-description / macro-description / valuation / quant-period / causal-identification / causal-confirmed / prediction-pending / citation-check / repro-verify",
+        "detail": "string summary | steps"
+      },
+      "limits": [
+        "用例是固定枚举，不接受文件路径、URL、脚本或交易参数",
+        "只回既有计算值，不新算一套口径"
+      ]
+    },
+    {
+      "name": "finance_stock",
+      "intent": "查看合成标的 XSYN:000001 的资料卡、月度收盘、日线技术回放、财务、DCF、回撤压力、来源与研究摘要。",
+      "args": {
+        "action": "string（必填）help / overview / prices / technical / financials / valuation / sensitivity / timeline / risk / evidence / report",
+        "symbol": "string 固定为 XSYN:000001，help 可省略",
+        "asOf": "string 带时区 ISO 时刻，默认取快照截止",
+        "evidenceId": "string 仅 evidence 可用",
+        "shares": "number 仅 risk，1–100,000,000 整数",
+        "bars": "number 仅 technical，回显最近 N 根日线（5–20 的整数，默认 10）"
+      },
+      "limits": [
+        "只接受完整合成代码；裸代码、真实代码、URL 或路径一律拒绝",
+        "asOf 晚于快照直接拒绝；早于资料披露时点降级说明",
+        "technical 只用该时点前已收盘且已披露的日线"
+      ]
+    },
+    {
+      "name": "finance_library",
+      "intent": "离线检索专业方法（行情时点、财务、估值、K 线、回测、风险、宏观、审计）的编号与核对步骤。",
+      "args": {
+        "action": "string（必填）topics / list / search / get",
+        "topic": "string 主题",
+        "query": "string 检索词",
+        "id": "string 条目编号",
+        "limit": "number 返回条数"
+      },
+      "limits": [
+        "库内资料用于解释方法，不作为具体标的结论",
+        "未命中编号直接报无，不编造条目"
+      ]
+    },
+    {
+      "name": "finance_company",
+      "intent": "研究真实 A 股的公开披露：财报、现金流、项目公告及来源（当前只读已核验选集，覆盖中矿资源 002738）。",
+      "args": {
+        "symbol": "string（必填）代码或简称",
+        "action": "string analyze / financials / announcements / sources",
+        "asOf": "string 截止时点"
+      },
+      "limits": [
+        "只覆盖已核验的公开披露选集，选集外的标的一律报未覆盖",
+        "只读已披露材料，不做预测、不给交易建议"
+      ]
+    },
+    {
+      "name": "finance_valuation",
+      "intent": "在合成样本上核对 DCF 桥接与 WACC/增长率敏感性，阻断无效格。",
+      "args": {
+        "action": "string bridge / sensitivity",
+        "asOf": "string 截止时点",
+        "wacc": "number 折现率",
+        "g": "number 永续增长率"
+      },
+      "limits": [
+        "只支持 wacc / g 两项显式参数，其余假设固定并写进输出",
+        "越界或 wacc ≤ g 的无效格直接阻断，不给兜底数字"
+      ]
+    },
+    {
+      "name": "finance_macro",
+      "intent": "读取合成宏观指标在指定观测期的可用版本，按两个时点回放修订并提供证据。",
+      "args": {
+        "action": "string value / compare",
+        "periodEnd": "string 观测期",
+        "asOf": "string 截止时点",
+        "before": "string compare 的对照时点"
+      },
+      "limits": [
+        "修订回放只用该时点已发布的版本，不用后期修订值",
+        "指标为合成样本，不代表任何真实经济体"
+      ]
+    },
+    {
+      "name": "finance_quant",
+      "intent": "用合成时间序列做逐时点评估，支持成本基点，返回分期、证据与样本局限。",
+      "args": {
+        "action": "string replay / audit",
+        "asOf": "string 截止时点",
+        "costBps": "number 交易成本（基点）"
+      },
+      "limits": [
+        "样本为合成序列，结论不外推到真实市场",
+        "样本不足时显式标局限，不补零凑数"
+      ]
+    },
+    {
+      "name": "finance_portfolio",
+      "intent": "查看合成组合暴露与压力结果，支持三种内置情景与统一假设价格冲击。",
+      "args": {
+        "action": "string stress / exposure",
+        "scenario": "string S1 / S2 / S3",
+        "shock": "number 统一假设价格冲击"
+      },
+      "limits": [
+        "情景只有 S1/S2/S3 三档，不接受自定义情景",
+        "压力结果为假设冲击下的合成测算，不构成持仓建议"
+      ]
+    },
+    {
+      "name": "finance_audit",
+      "intent": "重放并复核合成研报，含预设的数值、期间、披露时点错配挑战与单条证据查询。",
+      "args": {
+        "action": "string replay / challenge / evidence",
+        "evidenceId": "string 单条证据编号",
+        "asOf": "string 复核时点"
+      },
+      "limits": [
+        "挑战项是固定题目集，不按需生成新挑战",
+        "复核结论只针对该研报，不外推到其他报告"
+      ]
+    },
+    {
+      "name": "finance_report",
+      "intent": "生成有来源的公司研究摘要：真实覆盖标的走公开披露，合成标的走完整合成链路。",
+      "args": {
+        "symbol": "string（必填）标的代码",
+        "asOf": "string 截止时点"
+      },
+      "limits": [
+        "每条结论必须挂来源；无来源的推断不进摘要",
+        "不是投资建议，不给目标价与买卖点"
+      ]
+    },
+    {
+      "name": "finance_roadmap",
+      "intent": "命题宇宙 v1.2（四条研究路线、12 道闸门、38 项实验）与分析星图 v2.0 的统一入口：overview / search / get / gate / experiment 查命题宇宙，topology 看 5 主星系 + 6 分星系 + 16 星座 + 34 星点 + 39 边与工具分层，activate 按路由/意图/信号点亮星系并给三层执行顺序，collide 强制对撞两颗星点，tools 查核心 11 个工具 + 18 个只读增强工具的能力矩阵。与「星图」面板共享同一目录指纹与实时五态。",
+      "args": {
+        "action": "string（必填）overview / search / get / gate / experiment / topology / activate / collide / tools",
+        "query": "string search 的检索词；activate 时作为任务意图",
+        "id": "string 命题 / 闸门 / 实验编号；collide 时为 \"STAR-A,STAR-B\"",
+        "limit": "number 仅 search，1 至 10",
+        "route": "string 仅 activate：equity / earnings / valuation / macro / quant / portfolio / review",
+        "symbol": "string 仅 activate：标的名或代码",
+        "signals": "string 仅 activate：逗号分隔的动态信号（如 asof_leakage,macro_rate_shock）",
+        "targetId": "string 仅 collide：第二颗星点编号"
+      },
+      "limits": [
+        "不会把假设当证据：unclaimed / developing 的命题不得引用为结论",
+        "三元组（version / sourceSha256 / catalogSha256）失配即拒绝渲染并报字段差异",
+        "状态流转只走合法边，且强制校验理由与卡号/结果标识",
+        "activate 只为有真实输入的维度点亮，缺输入的主星系维度一律标 indeterminable 并列入补证清单",
+        "collide 只接受已登记的 34 个星点，未知编号报 not-found，不猜近似星点"
+      ]
+    }
+  ],
+  "enhancedReadOnlyTools": [
+    "fin_quote",
+    "fin_kline",
+    "fin_index",
+    "fin_dashboard",
+    "fin_market_review",
+    "ev_fetch",
+    "ev_extract",
+    "ev_claim",
+    "ev_search",
+    "ev_verify",
+    "econ_news_brief",
+    "econ_news_list",
+    "econ_news_read",
+    "econ_news_index",
+    "econ_news_status",
+    "memory_search",
+    "memory_related",
+    "qwen4_status"
+  ],
+  "limits": [
+    "数据仅来自公开源与随包合成样本：`finance_company` 只用已核验的公开披露选集，其余标的为合成 fixture（XSYN:000001），不得当作真实行情引用",
+    "非投资建议：所有输出是研究过程与证据核对，不含目标价、买卖点、仓位建议；`permissions.trading=false`、`brokerAccounts=false`、`externalWrites=false`",
+    "失败降级：取不到目录 / 快照 / 披露材料时显式报原因码并降级说明（status=failed 或 degraded），不补零、不编数、不拿旧缓存冒充当期",
+    "不落绝对路径：输出与审计账本只给相对路径与编号，不回显本机绝对路径、凭据或环境变量",
+    "目录三元组失配即拒绝渲染（前端面板同样拒绝），不静默使用缓存",
+    "用例与情景为固定枚举（demo case、S1/S2/S3），不接受自定义脚本或任意参数组合",
+    "面板持久化研究队列按操作者隔离，不写 localStorage",
+    "随包 skill 白名单固定为 15 个 finance-* 技能 + skill 工具",
+    "工具白名单 = 11 个 finance_* + 18 个经审定的只读增强工具 + skill；bash、place_order、写文件与交易类工具 100% 拒绝"
+  ],
+  "failureModes": [
+    "CATALOG_TRIPLE_MISMATCH：目录三元组失配 → 拒绝渲染并列出字段差异，需重新生成目录",
+    "SNAPSHOT_ASOF_FUTURE：asOf 晚于快照 → 直接拒绝并回报快照截止时刻",
+    "SYMBOL_NOT_SUPPORTED：非完整合成代码或选集外真实标的 → 报未覆盖，不降级猜测",
+    "EVIDENCE_NOT_DISCLOSED：证据在截止时点尚未披露 → 拒绝引用并给披露时点",
+    "INVALID_VALUATION_CELL：wacc ≤ g 或越界格 → 阻断该格，其余格照常返回",
+    "SAMPLE_INSUFFICIENT：合成样本不足 → 标局限，不补零",
+    "ROUTE_UNAVAILABLE：宿主只读路由不可达（webServer 缺失）→ 面板降级为不可用提示，工具侧照常",
+    "PERSIST_WRITE_FAILED：命题状态写入失败 → 原子提交失败即回滚，账本不留半条记录",
+    "NO_SOURCE_SECTION：研报缺来源 → 该段不输出，摘要里标 missing",
+    "UNKNOWN_STAR_ID：collide 传入未登记星点 → 报 not-found 并提示用 topology 查编号，不猜近似星点",
+    "INVALID_COLLISION：collide 传入同一星点 → 拒绝自我对撞并回报星点编号",
+    "STARMAP_GRAPH_INVALID：analysis-starmap.json 断链 / 非法边类型 / depends_on 环 → 加载即拒绝，不进编排"
+  ],
+  "scope": [
+    "owner"
+  ],
+  "cost": {
+    "cpu": "low",
+    "network": "none（随包 fixture 与公开披露选集）"
+  }
+}

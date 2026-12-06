@@ -1,0 +1,173 @@
+{
+  "id": "E22",
+  "hypothesis": "P-X-09",
+  "title": "研报主张批量复核",
+  "verdict": "12 类构造错项均检出",
+  "track": "T2",
+  "synthetic": true,
+  "result": "9 条原始研报主张通过。数值、展示值、单位、期间、披露时点及错配证据等 12 类变体均被检出；同一回放同时检出三个错误。",
+  "scope": "仅比对合成证券的结构化研报投影与可信时点重放。尚未解析任意研报正文，也未测真实数据、复算引擎与源数据同步出错的情况。",
+  "metrics": {
+    "baseline": {
+      "ok": true,
+      "matchedClaimIds": 9,
+      "expectedClaims": 9,
+      "findings": []
+    },
+    "caught": 12,
+    "caseCount": 12,
+    "cases": [
+      {
+        "name": "数值",
+        "expected": "CLAIM_VALUE",
+        "detected": [
+          {
+            "code": "CLAIM_VALUE",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "value"
+          }
+        ]
+      },
+      {
+        "name": "展示数值",
+        "expected": "CLAIM_DISPLAY",
+        "detected": [
+          {
+            "code": "CLAIM_DISPLAY",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "display"
+          }
+        ]
+      },
+      {
+        "name": "主张单位",
+        "expected": "CLAIM_UNIT",
+        "detected": [
+          {
+            "code": "CLAIM_UNIT",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "unit"
+          }
+        ]
+      },
+      {
+        "name": "证据所属期间",
+        "expected": "CITATION_PERIOD",
+        "detected": [
+          {
+            "code": "CITATION_PERIOD",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "period",
+            "evidenceId": "EV-SYN-A-REV-2026H1"
+          }
+        ]
+      },
+      {
+        "name": "晚于报告时点",
+        "expected": "CITATION_AFTER_ASOF",
+        "detected": [
+          {
+            "code": "CITATION_AFTER_ASOF",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "disclosedAt",
+            "evidenceId": "EV-SYN-A-REV-2026H1"
+          }
+        ]
+      },
+      {
+        "name": "猜测时区",
+        "expected": "CITATION_TIME_INVALID",
+        "detected": [
+          {
+            "code": "CITATION_TIME_INVALID",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "disclosedAt",
+            "evidenceId": "EV-SYN-A-REV-2026H1"
+          }
+        ]
+      },
+      {
+        "name": "披露时间提前",
+        "expected": "CITATION_TIME_MISMATCH",
+        "detected": [
+          {
+            "code": "CITATION_TIME_MISMATCH",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "disclosedAt",
+            "evidenceId": "EV-SYN-A-REV-2026H1"
+          }
+        ]
+      },
+      {
+        "name": "存在但错配的证据",
+        "expected": "CITATION_UNKNOWN",
+        "detected": [
+          {
+            "code": "CITATION_UNKNOWN",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "evidenceId",
+            "evidenceId": "EV-SYN-A-NI-2026H1"
+          },
+          {
+            "code": "CITATION_MISSING",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "evidenceId",
+            "evidenceId": "EV-SYN-A-REV-2026H1"
+          }
+        ]
+      },
+      {
+        "name": "引用重复",
+        "expected": "CITATION_DUPLICATE",
+        "detected": [
+          {
+            "code": "CITATION_DUPLICATE",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "evidenceId",
+            "evidenceId": "EV-SYN-A-REV-2026H1"
+          }
+        ]
+      },
+      {
+        "name": "遗漏主张",
+        "expected": "CLAIM_MISSING",
+        "detected": [
+          {
+            "code": "CLAIM_MISSING",
+            "claimId": "C-FIN-ENT-SYN-A-REV-YOY",
+            "field": "claimId"
+          }
+        ]
+      },
+      {
+        "name": "标的错配",
+        "expected": "SYMBOL_MISMATCH",
+        "detected": [
+          {
+            "code": "SYMBOL_MISMATCH",
+            "claimId": null,
+            "field": "symbol"
+          }
+        ]
+      },
+      {
+        "name": "报告时点错配",
+        "expected": "ASOF_MISMATCH",
+        "detected": [
+          {
+            "code": "ASOF_MISMATCH",
+            "claimId": null,
+            "field": "asOf"
+          }
+        ]
+      }
+    ],
+    "jointDetection": [
+      "CLAIM_VALUE",
+      "CITATION_PERIOD",
+      "CITATION_AFTER_ASOF"
+    ],
+    "equivalentTimestampAndOrderAccepted": true,
+    "historicalExpectedAbsenceAccepted": true
+  }
+}

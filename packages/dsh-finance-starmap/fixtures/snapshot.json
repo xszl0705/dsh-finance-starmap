@@ -1,0 +1,873 @@
+{
+  "schemaVersion": "1.0.0",
+  "snapshotId": "SYN-FIN-2026Q3",
+  "synthetic": true,
+  "asOf": "2026-09-30T16:00:00+08:00",
+  "route": "equity",
+  "scope": {
+    "market": "合成交易所（虚构）",
+    "note": "全部主体、证券与数值均为合成的测试固定数据，不对应任何真实公司或市场"
+  },
+  "entities": [
+    {
+      "entityId": "ENT-SYN-A",
+      "name": "合成甲公司",
+      "listing": {
+        "exchange": "XSYN",
+        "ticker": "000001"
+      },
+      "region": "SYN-LAND"
+    },
+    {
+      "entityId": "ENT-SYN-B",
+      "name": "合成乙公司",
+      "listing": {
+        "exchange": "XSYN",
+        "ticker": "000002"
+      },
+      "region": "SYN-LAND"
+    },
+    {
+      "entityId": "ENT-SYN-C",
+      "name": "合成丙公司",
+      "listing": {
+        "exchange": "XSYN",
+        "ticker": "000003"
+      },
+      "region": "SYN-LAND"
+    },
+    {
+      "entityId": "ENT-SYN-MKT",
+      "name": "合成经济体统计局",
+      "region": "SYN-LAND"
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "EV-SYN-A-REV-2026H1",
+      "kind": "filing",
+      "entityId": "ENT-SYN-A",
+      "metric": "revenue",
+      "period": {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "label": "2026H1"
+      },
+      "value": 1260000000,
+      "unit": "CNY",
+      "currency": "CNY",
+      "revision": 1,
+      "observedAt": "2026-06-30T23:59:59+08:00",
+      "disclosedAt": "2026-08-25T19:30:00+08:00",
+      "fetchedAt": "2026-09-01T10:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "SYN-H1-2026-A",
+        "locator": {
+          "page": 12,
+          "table": "合并利润表"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-REV-2025H1",
+      "kind": "filing",
+      "entityId": "ENT-SYN-A",
+      "metric": "revenue",
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-06-30",
+        "label": "2025H1"
+      },
+      "value": 1050000000,
+      "unit": "CNY",
+      "currency": "CNY",
+      "revision": 1,
+      "observedAt": "2025-06-30T23:59:59+08:00",
+      "disclosedAt": "2025-08-22T19:30:00+08:00",
+      "fetchedAt": "2026-09-01T10:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "SYN-H1-2025-A",
+        "locator": {
+          "page": 11,
+          "table": "合并利润表"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-NI-2026H1",
+      "kind": "filing",
+      "entityId": "ENT-SYN-A",
+      "metric": "netIncome",
+      "period": {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "label": "2026H1"
+      },
+      "value": 138000000,
+      "unit": "CNY",
+      "currency": "CNY",
+      "revision": 1,
+      "observedAt": "2026-06-30T23:59:59+08:00",
+      "disclosedAt": "2026-08-25T19:30:00+08:00",
+      "fetchedAt": "2026-09-01T10:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "SYN-H1-2026-A",
+        "locator": {
+          "page": 14,
+          "table": "合并利润表"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-NI-2025H1",
+      "kind": "filing",
+      "entityId": "ENT-SYN-A",
+      "metric": "netIncome",
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-06-30",
+        "label": "2025H1"
+      },
+      "value": 105000000,
+      "unit": "CNY",
+      "currency": "CNY",
+      "revision": 1,
+      "observedAt": "2025-06-30T23:59:59+08:00",
+      "disclosedAt": "2025-08-22T19:30:00+08:00",
+      "fetchedAt": "2026-09-01T10:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "SYN-H1-2025-A",
+        "locator": {
+          "page": 13,
+          "table": "合并利润表"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-GP-2026H1",
+      "kind": "filing",
+      "entityId": "ENT-SYN-A",
+      "metric": "grossProfit",
+      "period": {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "label": "2026H1"
+      },
+      "value": 504000000,
+      "unit": "CNY",
+      "currency": "CNY",
+      "revision": 1,
+      "observedAt": "2026-06-30T23:59:59+08:00",
+      "disclosedAt": "2026-08-25T19:30:00+08:00",
+      "fetchedAt": "2026-09-01T10:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "SYN-H1-2026-A",
+        "locator": {
+          "page": 13,
+          "table": "合并利润表"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-GP-2025H1",
+      "kind": "filing",
+      "entityId": "ENT-SYN-A",
+      "metric": "grossProfit",
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-06-30",
+        "label": "2025H1"
+      },
+      "value": 420000000,
+      "unit": "CNY",
+      "currency": "CNY",
+      "revision": 1,
+      "observedAt": "2025-06-30T23:59:59+08:00",
+      "disclosedAt": "2025-08-22T19:30:00+08:00",
+      "fetchedAt": "2026-09-01T10:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "SYN-H1-2025-A",
+        "locator": {
+          "page": 12,
+          "table": "合并利润表"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-SHARES-2026H1",
+      "kind": "filing",
+      "entityId": "ENT-SYN-A",
+      "metric": "shares",
+      "period": {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "label": "2026H1"
+      },
+      "value": 500000000,
+      "unit": "shares",
+      "currency": "CNY",
+      "revision": 1,
+      "observedAt": "2026-06-30T23:59:59+08:00",
+      "disclosedAt": "2026-08-25T19:30:00+08:00",
+      "fetchedAt": "2026-09-01T10:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "SYN-H1-2026-A",
+        "locator": {
+          "page": 3,
+          "table": "股本变动表"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-NETDEBT-2026H1",
+      "kind": "filing",
+      "entityId": "ENT-SYN-A",
+      "metric": "netDebt",
+      "period": {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "label": "2026H1"
+      },
+      "value": 320000000,
+      "unit": "CNY",
+      "currency": "CNY",
+      "revision": 1,
+      "observedAt": "2026-06-30T23:59:59+08:00",
+      "disclosedAt": "2026-08-25T19:30:00+08:00",
+      "fetchedAt": "2026-09-01T10:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "SYN-H1-2026-A",
+        "locator": {
+          "page": 20,
+          "table": "有息负债与现金"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-PX-20260929",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "price",
+      "period": {
+        "end": "2026-09-29",
+        "label": "2026-09-29 收盘"
+      },
+      "value": 4.6,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-09-29T15:00:00+08:00",
+      "fetchedAt": "2026-09-29T16:05:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260929",
+        "locator": {
+          "field": "close"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-MKT-CPI-202607-V1",
+      "kind": "macro",
+      "entityId": "ENT-SYN-MKT",
+      "seriesId": "SYN-CPI-YOY",
+      "metric": "cpi_yoy",
+      "period": {
+        "end": "2026-07-31",
+        "label": "2026-07"
+      },
+      "value": 0.011,
+      "unit": "ratio",
+      "currency": "SYN-LAND",
+      "revision": 1,
+      "observedAt": "2026-07-31T23:59:59+08:00",
+      "disclosedAt": "2026-08-09T09:30:00+08:00",
+      "fetchedAt": "2026-08-10T08:00:00+08:00",
+      "source": {
+        "publisher": "合成经济体统计局",
+        "docId": "SYN-CPI-202607",
+        "locator": {
+          "table": "表1 居民消费价格指数"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-MKT-CPI-202607-V2",
+      "kind": "macro",
+      "entityId": "ENT-SYN-MKT",
+      "seriesId": "SYN-CPI-YOY",
+      "metric": "cpi_yoy",
+      "period": {
+        "end": "2026-07-31",
+        "label": "2026-07"
+      },
+      "value": 0.014,
+      "unit": "ratio",
+      "currency": "SYN-LAND",
+      "revision": 2,
+      "observedAt": "2026-07-31T23:59:59+08:00",
+      "disclosedAt": "2026-09-15T09:30:00+08:00",
+      "fetchedAt": "2026-09-16T08:00:00+08:00",
+      "source": {
+        "publisher": "合成经济体统计局",
+        "docId": "SYN-CPI-202607-REV",
+        "locator": {
+          "table": "表1 修订说明"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-MKT-CPI-202606-V1",
+      "kind": "macro",
+      "entityId": "ENT-SYN-MKT",
+      "seriesId": "SYN-CPI-YOY",
+      "metric": "cpi_yoy",
+      "period": {
+        "end": "2026-06-30",
+        "label": "2026-06"
+      },
+      "value": 0.009,
+      "unit": "ratio",
+      "currency": "SYN-LAND",
+      "revision": 1,
+      "observedAt": "2026-06-30T23:59:59+08:00",
+      "disclosedAt": "2026-07-09T09:30:00+08:00",
+      "fetchedAt": "2026-07-10T08:00:00+08:00",
+      "source": {
+        "publisher": "合成经济体统计局",
+        "docId": "SYN-CPI-202606",
+        "locator": {
+          "table": "表1 居民消费价格指数"
+        }
+      }
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20250731",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2025-07-31",
+        "label": "2025-07-31"
+      },
+      "value": 3.8,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2025-07-31T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20250731",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2025-07-31T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20250829",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2025-08-29",
+        "label": "2025-08-29"
+      },
+      "value": 3.92,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2025-08-29T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20250829",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2025-08-29T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20250930",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2025-09-30",
+        "label": "2025-09-30"
+      },
+      "value": 3.86,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2025-09-30T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20250930",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2025-09-30T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20251031",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2025-10-31",
+        "label": "2025-10-31"
+      },
+      "value": 4.1,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2025-10-31T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20251031",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2025-10-31T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20251128",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2025-11-28",
+        "label": "2025-11-28"
+      },
+      "value": 4.25,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2025-11-28T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20251128",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2025-11-28T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20251231",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2025-12-31",
+        "label": "2025-12-31"
+      },
+      "value": 4.35,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2025-12-31T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20251231",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2025-12-31T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260130",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-01-30",
+        "label": "2026-01-30"
+      },
+      "value": 4.2,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-01-30T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260130",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-01-30T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260227",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-02-27",
+        "label": "2026-02-27"
+      },
+      "value": 4.55,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-02-27T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260227",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-02-27T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260331",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-03-31",
+        "label": "2026-03-31"
+      },
+      "value": 4.7,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-03-31T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260331",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-03-31T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260430",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-04-30",
+        "label": "2026-04-30"
+      },
+      "value": 4.62,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-04-30T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260430",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-04-30T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260529",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-05-29",
+        "label": "2026-05-29"
+      },
+      "value": 4.88,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-05-29T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260529",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-05-29T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260630",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-06-30",
+        "label": "2026-06-30"
+      },
+      "value": 5.05,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-06-30T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260630",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-06-30T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260731",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-07-31",
+        "label": "2026-07-31"
+      },
+      "value": 4.95,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-07-31T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260731",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-07-31T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260831",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-08-31",
+        "label": "2026-08-31"
+      },
+      "value": 5.2,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-08-31T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260831",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-08-31T15:00:00+08:00"
+    },
+    {
+      "evidenceId": "EV-SYN-A-CLOSE-20260930",
+      "kind": "price",
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "period": {
+        "end": "2026-09-30",
+        "label": "2026-09-30"
+      },
+      "value": 5.35,
+      "unit": "CNY/share",
+      "currency": "CNY",
+      "revision": 1,
+      "disclosedAt": "2026-09-30T15:00:00+08:00",
+      "source": {
+        "publisher": "合成交易所",
+        "docId": "XSYN-CLOSE-20260930",
+        "locator": {
+          "field": "close"
+        }
+      },
+      "observedAt": "2026-09-30T15:00:00+08:00"
+    }
+  ],
+  "modules": {
+    "fundamentals": {
+      "entityId": "ENT-SYN-A",
+      "currency": "CNY",
+      "currentPeriod": {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "label": "2026H1"
+      },
+      "priorPeriod": {
+        "start": "2025-01-01",
+        "end": "2025-06-30",
+        "label": "2025H1"
+      },
+      "metrics": [
+        "revenue",
+        "netIncome",
+        "grossProfit"
+      ]
+    },
+    "valuation": {
+      "entityId": "ENT-SYN-A",
+      "currency": "CNY",
+      "convention": "period-end",
+      "forecast": [
+        {
+          "year": "2027E",
+          "fcff": 150000000
+        },
+        {
+          "year": "2028E",
+          "fcff": 170000000
+        },
+        {
+          "year": "2029E",
+          "fcff": 190000000
+        },
+        {
+          "year": "2030E",
+          "fcff": 205000000
+        },
+        {
+          "year": "2031E",
+          "fcff": 220000000
+        }
+      ],
+      "wacc": 0.095,
+      "g": 0.025,
+      "priceMetric": "price",
+      "sharesMetric": "shares",
+      "netDebtMetric": "netDebt"
+    },
+    "macro": {
+      "entityId": "ENT-SYN-MKT",
+      "metric": "cpi_yoy",
+      "periodEnd": "2026-07-31",
+      "region": "SYN-LAND",
+      "seriesLabel": "CPI 同比",
+      "decisionPoints": [
+        "2026-08-20T10:00:00+08:00",
+        "2026-09-25T10:00:00+08:00"
+      ],
+      "replay": {
+        "beforeDecision": "2026-08-20T10:00:00+08:00",
+        "afterDecision": "2026-09-25T10:00:00+08:00"
+      }
+    },
+    "quant": {
+      "entityId": "ENT-SYN-A",
+      "metric": "close",
+      "signalRule": "momentum",
+      "lookback": 5,
+      "holdingDays": 20,
+      "costBps": 10,
+      "decisionDates": [
+        "2026-02-02T16:00:00+08:00",
+        "2026-04-02T16:00:00+08:00",
+        "2026-08-05T16:00:00+08:00"
+      ]
+    },
+    "portfolio": {
+      "baseCurrency": "CNY",
+      "asOf": "2026-09-30T16:00:00+08:00",
+      "holdings": [
+        {
+          "assetId": "ENT-SYN-A",
+          "weight": 0.45,
+          "currency": "CNY"
+        },
+        {
+          "assetId": "ENT-SYN-B",
+          "weight": 0.35,
+          "currency": "CNY"
+        },
+        {
+          "assetId": "ENT-SYN-C",
+          "weight": 0.2,
+          "currency": "CNY"
+        }
+      ],
+      "benchmark": [
+        {
+          "assetId": "ENT-SYN-A",
+          "weight": 0.4,
+          "currency": "CNY"
+        },
+        {
+          "assetId": "ENT-SYN-B",
+          "weight": 0.4,
+          "currency": "CNY"
+        },
+        {
+          "assetId": "ENT-SYN-C",
+          "weight": 0.2,
+          "currency": "CNY"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenarioId": "S1",
+          "label": "需求下滑",
+          "shocks": [
+            {
+              "assetId": "ENT-SYN-A",
+              "shock": -0.18
+            },
+            {
+              "assetId": "ENT-SYN-B",
+              "shock": -0.12
+            },
+            {
+              "assetId": "ENT-SYN-C",
+              "shock": -0.02
+            }
+          ]
+        },
+        {
+          "scenarioId": "S2",
+          "label": "成本冲击",
+          "shocks": [
+            {
+              "assetId": "ENT-SYN-A",
+              "shock": -0.1
+            },
+            {
+              "assetId": "ENT-SYN-B",
+              "shock": -0.06
+            },
+            {
+              "assetId": "ENT-SYN-C",
+              "shock": 0.01
+            }
+          ]
+        },
+        {
+          "scenarioId": "S3",
+          "label": "极端情形",
+          "shocks": [
+            {
+              "assetId": "ENT-SYN-A",
+              "shock": -0.3
+            },
+            {
+              "assetId": "ENT-SYN-B",
+              "shock": -0.22
+            },
+            {
+              "assetId": "ENT-SYN-C",
+              "shock": -0.05
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

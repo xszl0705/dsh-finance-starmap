@@ -1,0 +1,1524 @@
+{
+  "schema": "starmap/v2",
+  "version": "2.0.0",
+  "domain": "finance",
+  "name": "金融星图认知协作拓扑（v2.0）",
+  "description": "基于通用星图框架 v2.0 实例化：星点（思考方面）→ 8类有向相关性边协作 → 三层星座（观测/推演/裁决）→ 5主星系 + 6专业分星系 + 14命题演化分星系桥接。",
+  "toolTiers": {
+    "core": [
+      "finance_audit",
+      "finance_company",
+      "finance_demo",
+      "finance_library",
+      "finance_macro",
+      "finance_portfolio",
+      "finance_quant",
+      "finance_report",
+      "finance_roadmap",
+      "finance_stock",
+      "finance_valuation"
+    ],
+    "enhancedReadOnly": {
+      "marketLive": [
+        "fin_quote",
+        "fin_kline",
+        "fin_index",
+        "fin_dashboard",
+        "fin_market_review"
+      ],
+      "evidenceVerify": [
+        "ev_fetch",
+        "ev_extract",
+        "ev_claim",
+        "ev_search",
+        "ev_verify"
+      ],
+      "macroNews": [
+        "econ_news_brief",
+        "econ_news_list",
+        "econ_news_read",
+        "econ_news_index",
+        "econ_news_status"
+      ],
+      "longTermMemory": [
+        "memory_search",
+        "memory_related"
+      ],
+      "localSummary": [
+        "qwen4_status"
+      ]
+    }
+  },
+  "galaxies": [
+    {
+      "id": "MG1",
+      "name": "事实与证据主星系",
+      "shortName": "事实证据",
+      "kind": "primary",
+      "color": "#38bdf8",
+      "role": "锁定决策时间锚点 asOf、原始披露文件、引文台账与负空间缺席信号，构成全部金融推演的事实底盘。",
+      "activation": {
+        "mode": "always",
+        "triggers": ["asOf", "财报", "披露", "证据", "来源", "核验"],
+        "routes": ["equity", "earnings", "valuation", "macro", "quant", "portfolio", "review"]
+      },
+      "constellationIds": ["C-MG1-T1-TRUTH", "C-MG1-T1-ABSENCE"]
+    },
+    {
+      "id": "MG2",
+      "name": "商业与基本面主星系",
+      "shortName": "基本面",
+      "kind": "primary",
+      "color": "#34d399",
+      "role": "穿透财务报表识别商业模式、护城河耐久度、利润现金流质量与资产负债表韧性。",
+      "activation": {
+        "mode": "always",
+        "triggers": ["基本面", "营收", "利润", "现金流", "毛利", "护城河", "财报", "公司"],
+        "routes": ["equity", "earnings", "valuation", "review"]
+      },
+      "constellationIds": ["C-MG2-T1-BIZ", "C-MG2-T2-QUALITY"]
+    },
+    {
+      "id": "MG3",
+      "name": "定价与预期主星系",
+      "shortName": "定价预期",
+      "kind": "primary",
+      "color": "#f59e0b",
+      "role": "区分好公司与好价格，反推市场隐含共识，完成显式参数 DCF 桥接、WACC×g 敏感性与赔率分布刻画。",
+      "activation": {
+        "mode": "always",
+        "triggers": ["估值", "DCF", "WACC", "定价", "预期", "安全边际", "赔率", "目标"],
+        "routes": ["equity", "valuation", "review"]
+      },
+      "constellationIds": ["C-MG3-T2-EXPECT", "C-MG3-T2-VALUATION"]
+    },
+    {
+      "id": "MG4",
+      "name": "宏观与市场结构主星系",
+      "shortName": "宏观结构",
+      "kind": "primary",
+      "color": "#a78bfa",
+      "role": "分离周期贝塔与个股阿尔法，追踪 PIT 宏观修订、央行/财政一手政策、行业供需周期与市场微观拥挤度。",
+      "activation": {
+        "mode": "always",
+        "triggers": ["宏观", "利率", "通胀", "政策", "央行", "周期", "行业", "大盘", "拥挤"],
+        "routes": ["macro", "equity", "portfolio", "quant"]
+      },
+      "constellationIds": ["C-MG4-T1-MACRO", "C-MG4-T2-REGIME"]
+    },
+    {
+      "id": "MG5",
+      "name": "证伪、风险与裁决主星系",
+      "shortName": "证伪裁决",
+      "kind": "primary",
+      "color": "#f87171",
+      "role": "执行红队最强反方论证、设定事前证伪指标、汇总星际冲突与不可判定清单并输出可追溯研究报告。",
+      "activation": {
+        "mode": "always",
+        "triggers": ["风险", "证伪", "反方", "审计", "复核", "报告", "不确定性"],
+        "routes": ["equity", "earnings", "valuation", "macro", "quant", "portfolio", "review"]
+      },
+      "constellationIds": ["C-MG5-T3-ADVERSARIAL", "C-MG5-T3-SYNTHESIS"]
+    },
+    {
+      "id": "SG1",
+      "name": "量化时序与技术结构分星系",
+      "shortName": "量化技术",
+      "kind": "sub_domain",
+      "color": "#22d3ee",
+      "role": "按需挂载：逐时点回放、交易成本与滑点敏感性、样本外过拟合审计及真实/合成 K 线结构观察。",
+      "activation": {
+        "mode": "conditional",
+        "triggers": ["量化", "回测", "因子", "K线", "技术", "均线", "MACD", "RSI", "滑点", "波动", "quant", "technical"],
+        "routes": ["quant"],
+        "signals": ["high_volatility", "quant_strategy", "technical_breakout"]
+      },
+      "constellationIds": ["C-SG1-T2-QUANT"]
+    },
+    {
+      "id": "SG2",
+      "name": "因果识别与计量检验分星系",
+      "shortName": "因果计量",
+      "kind": "sub_domain",
+      "color": "#818cf8",
+      "role": "按需挂载：识别设计卡（DID/对照组/平行趋势）、确认签章门槛与伪相关性证伪。",
+      "activation": {
+        "mode": "conditional",
+        "triggers": ["因果", "DID", "计量", "显著性", "归因", "政策效应", "处理组", "导致", "causal"],
+        "routes": [],
+        "signals": ["causal_claim", "policy_attribution"]
+      },
+      "constellationIds": ["C-SG2-T2-CAUSAL"]
+    },
+    {
+      "id": "SG3",
+      "name": "组合暴露与跨资产压力分星系",
+      "shortName": "组合压力",
+      "kind": "sub_domain",
+      "color": "#fb923c",
+      "role": "按需挂载：因子与行业暴露、S1/S2/S3 压力情景冲击与极端行情相关性趋 1 检验。",
+      "activation": {
+        "mode": "conditional",
+        "triggers": ["组合", "持仓", "仓位", "暴露", "对冲", "压力测试", "回撤", "相关性", "portfolio", "stress"],
+        "routes": ["portfolio"],
+        "signals": ["macro_rate_shock", "portfolio_rebalance", "correlation_spike"]
+      },
+      "constellationIds": ["C-SG3-T2-PORTFOLIO"]
+    },
+    {
+      "id": "SG4",
+      "name": "事件驱动与公告博弈分星系",
+      "shortName": "事件公告",
+      "kind": "sub_domain",
+      "color": "#f472b6",
+      "role": "按需挂载：财报超预期/暴雷、重大产能项目公告、并购减持与监管问询函预期差拆解。",
+      "activation": {
+        "mode": "conditional",
+        "triggers": ["公告", "事件", "财报季", "排雷", "并购", "投产", "减持", "问询", "超预期", "earnings"],
+        "routes": ["earnings"],
+        "signals": ["announcement_event", "missing_disclosure", "cashflow_divergence"]
+      },
+      "constellationIds": ["C-SG4-T2-EVENT"]
+    },
+    {
+      "id": "SG5",
+      "name": "跨期演化与记忆漂移分星系",
+      "shortName": "跨期记忆",
+      "kind": "sub_domain",
+      "color": "#c084fc",
+      "role": "按需挂载：跟踪历史判断锚点、检测事后合理化改写与口径漂移、沉淀跨会话逻辑修订账本。",
+      "activation": {
+        "mode": "conditional",
+        "triggers": ["复盘", "历史判断", "跟踪", "漂移", "记忆", "对比上次", "修订", "review"],
+        "routes": ["review"],
+        "signals": ["judgment_drift", "recurring_review"]
+      },
+      "constellationIds": ["C-SG5-T3-MEMORY"]
+    },
+    {
+      "id": "SG6",
+      "name": "反事实与不可判定边界分星系",
+      "shortName": "反事实边界",
+      "kind": "sub_domain",
+      "color": "#94a3b8",
+      "role": "按需挂载：极端假设取反、制度未定/黑天鹅尾部识别，把当前证据下不可判定项产品化为留白补证清单。",
+      "activation": {
+        "mode": "conditional",
+        "triggers": ["反事实", "黑天鹅", "极端", "不可判定", "未知", "尾部", "留白", "制度未定"],
+        "routes": [],
+        "signals": ["extreme_tail", "regime_break", "high_indeterminable"]
+      },
+      "constellationIds": ["C-SG6-T3-BOUNDARY"]
+    },
+    {
+      "id": "SG-EVO",
+      "name": "金融智能体命题演化分星系（G01–G14 桥接）",
+      "shortName": "命题演化",
+      "kind": "sub_evolution",
+      "color": "#64748b",
+      "role": "无缝桥接 roadmap-catalog.json v1.2 的 14 个开放命题星系（237 命题、12 闸门、38 实验），承接实战回灌与 L0 发散探索。",
+      "activation": {
+        "mode": "manual",
+        "triggers": ["命题宇宙", "星系演化", "回灌", "分岔闸门", "路线图"],
+        "routes": []
+      },
+      "constellationIds": []
+    }
+  ],
+  "evolutionBridge": {
+    "catalogFile": "knowledge/roadmap-catalog.json",
+    "catalogVersion": "1.2",
+    "mappedGalaxies": [
+      { "id": "G01", "name": "认识论", "primaryAnchor": "MG3" },
+      { "id": "G02", "name": "主体与权力", "primaryAnchor": "MG5" },
+      { "id": "G03", "name": "市场微观", "primaryAnchor": "MG4" },
+      { "id": "G04", "name": "组织与形态", "primaryAnchor": "MG5" },
+      { "id": "G05", "name": "时间与记忆", "primaryAnchor": "MG1" },
+      { "id": "G06", "name": "证据与文本", "primaryAnchor": "MG1" },
+      { "id": "G07", "name": "风险与反身", "primaryAnchor": "MG5" },
+      { "id": "G08", "name": "合规与制度", "primaryAnchor": "MG5" },
+      { "id": "G09", "name": "商业与形态", "primaryAnchor": "MG2" },
+      { "id": "G10", "name": "人与心理", "primaryAnchor": "MG3" },
+      { "id": "G11", "name": "评价", "primaryAnchor": "MG5" },
+      { "id": "G12", "name": "边界与禁忌", "primaryAnchor": "MG5" },
+      { "id": "G13", "name": "基础设施", "primaryAnchor": "MG1" },
+      { "id": "G14", "name": "反事实", "primaryAnchor": "MG5" }
+    ]
+  },
+  "constellations": [
+    {
+      "id": "C-MG1-T1-TRUTH",
+      "galaxyId": "MG1",
+      "name": "时点事实与出处星座",
+      "tier": 1,
+      "tierRole": "observation",
+      "purpose": "锁定 asOf 时点边界、公开披露原件与引文口径，杜绝前视泄漏与无源数字。",
+      "starIds": ["STAR-MG1-ASOF", "STAR-MG1-DISCLOSURE", "STAR-MG1-CITATION"]
+    },
+    {
+      "id": "C-MG1-T1-ABSENCE",
+      "galaxyId": "MG1",
+      "name": "负空间与缺席信号星座",
+      "tier": 1,
+      "tierRole": "observation",
+      "purpose": "把“应披露未披露、往期有本期无、口径静默切换”提升为一等观测信号。",
+      "starIds": ["STAR-MG1-MISSING", "STAR-MG1-LIVE-VERIFY"]
+    },
+    {
+      "id": "C-MG2-T1-BIZ",
+      "galaxyId": "MG2",
+      "name": "商业模式与护城河星座",
+      "tier": 1,
+      "tierRole": "observation",
+      "purpose": "拆解量价成本核心驱动、资源/产能禀赋与产业链议价壁垒。",
+      "starIds": ["STAR-MG2-MODEL", "STAR-MG2-MOAT"]
+    },
+    {
+      "id": "C-MG2-T2-QUALITY",
+      "galaxyId": "MG2",
+      "name": "盈利质量与资产韧性星座",
+      "tier": 2,
+      "tierRole": "reasoning",
+      "purpose": "交叉校验利润与现金流转化、资本开支效率与短债偿付安全垫。",
+      "starIds": ["STAR-MG2-EARNINGS", "STAR-MG2-BALANCE"]
+    },
+    {
+      "id": "C-MG3-T2-EXPECT",
+      "galaxyId": "MG3",
+      "name": "市场隐含预期星座",
+      "tier": 2,
+      "tierRole": "reasoning",
+      "purpose": "将价格视为参与者信念快照，反推当前估值隐含的增速与利润率假设。",
+      "starIds": ["STAR-MG3-IMPLIED", "STAR-MG3-QUOTE"]
+    },
+    {
+      "id": "C-MG3-T2-VALUATION",
+      "galaxyId": "MG3",
+      "name": "估值桥接与赔率星座",
+      "tier": 2,
+      "tierRole": "reasoning",
+      "purpose": "用显式参数做 DCF 桥接、WACC×g 敏感性边界与三情景赔率分布。",
+      "starIds": ["STAR-MG3-DCF", "STAR-MG3-SENS", "STAR-MG3-PAYOFF"]
+    },
+    {
+      "id": "C-MG4-T1-MACRO",
+      "galaxyId": "MG4",
+      "name": "宏观时点与一手政策星座",
+      "tier": 1,
+      "tierRole": "observation",
+      "purpose": "回放 PIT 宏观版本与修订差异，并接入央行/财政部/Fed 一手宏经政策动态。",
+      "starIds": ["STAR-MG4-CYCLE", "STAR-MG4-POLICY-NEWS"]
+    },
+    {
+      "id": "C-MG4-T2-REGIME",
+      "galaxyId": "MG4",
+      "name": "行业周期与微观共振星座",
+      "tier": 2,
+      "tierRole": "reasoning",
+      "purpose": "定位行业供需资本开支周期与大盘/个股拥挤度及波动体制。",
+      "starIds": ["STAR-MG4-INDUSTRY", "STAR-MG4-CROWDING"]
+    },
+    {
+      "id": "C-MG5-T3-ADVERSARIAL",
+      "galaxyId": "MG5",
+      "name": "红队反证与证伪星座",
+      "tier": 3,
+      "tierRole": "synthesis",
+      "purpose": "构造空头最强反方论点并立下可观测的事前证伪触发指标。",
+      "starIds": ["STAR-MG5-BEAR", "STAR-MG5-KILLSWITCH"]
+    },
+    {
+      "id": "C-MG5-T3-SYNTHESIS",
+      "galaxyId": "MG5",
+      "name": "冲突账本与可追溯交付星座",
+      "tier": 3,
+      "tierRole": "synthesis",
+      "purpose": "汇总未解冲突与不可判定清单，生成严格带出处、禁越界荐股的研究报告。",
+      "starIds": ["STAR-MG5-UNCERTAINTY", "STAR-MG5-REPORT"]
+    },
+    {
+      "id": "C-SG1-T2-QUANT",
+      "galaxyId": "SG1",
+      "name": "逐时点量化与 K 线结构星座",
+      "tier": 2,
+      "tierRole": "reasoning",
+      "purpose": "逐时点回放策略收益、检验交易成本与样本外过拟合，并结合 K 线客观信号。",
+      "starIds": ["STAR-SG1-REPLAY", "STAR-SG1-OVERFIT", "STAR-SG1-TECH"]
+    },
+    {
+      "id": "C-SG2-T2-CAUSAL",
+      "galaxyId": "SG2",
+      "name": "因果识别与签章门槛星座",
+      "tier": 2,
+      "tierRole": "reasoning",
+      "purpose": "强制区分相关与因果，未通过识别设计卡确认一律降级为探索性观察。",
+      "starIds": ["STAR-SG2-DESIGN", "STAR-SG2-CONFOUND"]
+    },
+    {
+      "id": "C-SG3-T2-PORTFOLIO",
+      "galaxyId": "SG3",
+      "name": "组合暴露与极端压力星座",
+      "tier": 2,
+      "tierRole": "reasoning",
+      "purpose": "测算组合因子/行业暴露与 S1/S2/S3 压力冲击，警惕危机时相关性趋 1。",
+      "starIds": ["STAR-SG3-EXPOSURE", "STAR-SG3-STRESS"]
+    },
+    {
+      "id": "C-SG4-T2-EVENT",
+      "galaxyId": "SG4",
+      "name": "公告预期差与兑现里程碑星座",
+      "tier": 2,
+      "tierRole": "reasoning",
+      "purpose": "拆解产能投产、财报异动与监管问询公告，量化事件兑现节奏与预期差。",
+      "starIds": ["STAR-SG4-ANNOUNCE", "STAR-SG4-MILESTONE"]
+    },
+    {
+      "id": "C-SG5-T3-MEMORY",
+      "galaxyId": "SG5",
+      "name": "历史判断与漂移审计星座",
+      "tier": 3,
+      "tierRole": "synthesis",
+      "purpose": "对比往期研究判断与当前口径，防范事后合理化改写与隐蔽前提漂移。",
+      "starIds": ["STAR-SG5-DRIFT"]
+    },
+    {
+      "id": "C-SG6-T3-BOUNDARY",
+      "galaxyId": "SG6",
+      "name": "反事实翻转与不可算边界星座",
+      "tier": 3,
+      "tierRole": "synthesis",
+      "purpose": "对核心前提执行 O-01 取反与 O-24 不可判定化，显式交付留白与补证路线。",
+      "starIds": ["STAR-SG6-COUNTERFACT", "STAR-SG6-INDET"]
+    }
+  ],
+  "stars": [
+    {
+      "id": "STAR-MG1-ASOF",
+      "constellationId": "C-MG1-T1-TRUTH",
+      "galaxyId": "MG1",
+      "mode": "reasoning",
+      "name": "时间锚点与防前视核查",
+      "aspect": "所引用的行情、财报与宏观数值是否在决策时刻 asOf 之前已真实披露且未混入事后修订？",
+      "axes": ["A5", "A13", "A14"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_macro", "finance_audit", "finance_company"],
+        "enhancedTools": ["ev_verify"],
+        "skills": ["finance-evidence", "finance-verify"],
+        "modules": ["evidence", "time"]
+      },
+      "outputs": ["asOfVerified", "leakageFlags"],
+      "epistemicPolicy": "block_on_leakage",
+      "falsificationRule": "任意引用数据披露时间晚于 asOf 或混用事后修订版本",
+      "linkedPropositions": ["P-G05-01", "P-G06-03"]
+    },
+    {
+      "id": "STAR-MG1-DISCLOSURE",
+      "constellationId": "C-MG1-T1-TRUTH",
+      "galaxyId": "MG1",
+      "mode": "reasoning",
+      "name": "公开披露与财报原件核对",
+      "aspect": "核心收入、利润、现金流与资产负债数字是否全部落到可定位的原始公告或合成快照？",
+      "axes": ["A2", "A5", "A8"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_company", "finance_stock"],
+        "enhancedTools": ["ev_fetch", "ev_extract"],
+        "skills": ["finance-evidence", "finance-stock"],
+        "modules": ["public-company", "stock"]
+      },
+      "outputs": ["factCount", "sourceAnchors"],
+      "epistemicPolicy": "require_primary_source",
+      "falsificationRule": "核心指标无原文页码/快照 ID 支撑或与原件数值不符",
+      "linkedPropositions": ["P-G06-01", "P-G06-02"]
+    },
+    {
+      "id": "STAR-MG1-CITATION",
+      "constellationId": "C-MG1-T1-TRUTH",
+      "galaxyId": "MG1",
+      "mode": "reasoning",
+      "name": "引文台账与口径一致性",
+      "aspect": "货币单位、合并/母公司口径、报告期区间是否一致并全部登记到引文台账？",
+      "axes": ["A5", "A8", "A22"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_demo", "finance_audit"],
+        "enhancedTools": ["ev_claim"],
+        "skills": ["finance-citation-ledger"],
+        "modules": ["citations"]
+      },
+      "outputs": ["citationVerifiedCount", "periodMismatchCount"],
+      "epistemicPolicy": "strict_period_match",
+      "falsificationRule": "存在口径混用（单季当累计/未标注币种）或引文区间错配",
+      "linkedPropositions": ["P-G06-04", "P-G11-01"]
+    },
+    {
+      "id": "STAR-MG1-MISSING",
+      "constellationId": "C-MG1-T1-ABSENCE",
+      "galaxyId": "MG1",
+      "mode": "reasoning",
+      "name": "关键披露缺席与沉默扫描",
+      "aspect": "同业常披但该标的未披露、往年有今年消失、或关键风险段被模糊跳过的负空间是什么？",
+      "axes": ["A5", "A7", "A26"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_company", "finance_audit"],
+        "enhancedTools": ["ev_search", "ev_verify"],
+        "skills": ["finance-evidence", "finance-verify"],
+        "modules": ["verify"]
+      },
+      "outputs": ["missingDisclosures", "silenceAlerts"],
+      "epistemicPolicy": "treat_absence_as_signal",
+      "falsificationRule": "经原件核对确认相关事项已完整披露且无口径缩水",
+      "linkedPropositions": ["P-G06-02", "P-G12-01"]
+    },
+    {
+      "id": "STAR-MG1-LIVE-VERIFY",
+      "constellationId": "C-MG1-T1-ABSENCE",
+      "galaxyId": "MG1",
+      "mode": "reasoning",
+      "name": "外部网页事实原子复算",
+      "aspect": "外部报道与市场传闻拆解成原子数值后，经同源归并与量纲复算是否站得住脚？（UGC 仅作线索）",
+      "axes": ["A5", "A6", "A23"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_audit"],
+        "enhancedTools": ["ev_verify", "ev_claim", "ev_fetch", "ev_search"],
+        "skills": ["finance-evidence"],
+        "modules": ["evidence"]
+      },
+      "outputs": ["verifiedAtoms", "ugcLeadsOnly", "gaps"],
+      "epistemicPolicy": "ugc_never_evidence",
+      "falsificationRule": "权威原件与市场传闻数值冲突或无法找到独立一手来源",
+      "linkedPropositions": ["P-G06-01", "P-G01-03"]
+    },
+    {
+      "id": "STAR-MG2-MODEL",
+      "constellationId": "C-MG2-T1-BIZ",
+      "galaxyId": "MG2",
+      "mode": "reasoning",
+      "name": "商业模式与核心驱动拆解",
+      "aspect": "收入增长拆解为量/价/产品结构后，真正的核心经营驱动因子与瓶颈是什么？",
+      "axes": ["A2", "A3", "A6"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_company", "finance_stock", "finance_library"],
+        "enhancedTools": ["ev_extract"],
+        "skills": ["finance-fundamentals"],
+        "modules": ["fundamentals"]
+      },
+      "outputs": ["revenueDrivers", "unitEconomics"],
+      "epistemicPolicy": "evidence_backed_only",
+      "falsificationRule": "核心驱动假设与历史分部收入/产销量趋势持续背离",
+      "linkedPropositions": ["P-G09-01", "P-G01-02"]
+    },
+    {
+      "id": "STAR-MG2-MOAT",
+      "constellationId": "C-MG2-T1-BIZ",
+      "galaxyId": "MG2",
+      "mode": "reasoning",
+      "name": "竞争壁垒与产业链议价权",
+      "aspect": "企业在上下游的定价权、成本曲线位置与毛利率中枢是否具备跨周期持续性？",
+      "axes": ["A1", "A3", "A13"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_company", "finance_library"],
+        "enhancedTools": ["econ_news_index"],
+        "skills": ["finance-fundamentals", "finance-library"],
+        "modules": ["fundamentals"]
+      },
+      "outputs": ["moatIndicators", "marginDurability"],
+      "epistemicPolicy": "comparative_evidence",
+      "falsificationRule": "毛利率/ROIC 连续两期跌破行业中位数且应收账款占款恶化",
+      "linkedPropositions": ["P-G09-02", "P-G03-02"]
+    },
+    {
+      "id": "STAR-MG2-EARNINGS",
+      "constellationId": "C-MG2-T2-QUALITY",
+      "galaxyId": "MG2",
+      "mode": "reasoning",
+      "name": "盈利质量与现金流交叉验证",
+      "aspect": "归母净利润与经营性现金流、自由现金流是否匹配？是否存在应收/存货/非经常项虚胖？",
+      "axes": ["A5", "A6", "A22"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_company", "finance_stock"],
+        "enhancedTools": ["ev_claim"],
+        "skills": ["finance-fundamentals", "finance-verify"],
+        "modules": ["fundamentals"]
+      },
+      "outputs": ["ocfToNetIncome", "fcfAfterCapex", "cashflowDivergence"],
+      "epistemicPolicy": "flag_divergence",
+      "falsificationRule": "经营现金流净额持续显著低于净利润或扣 CapEx 自由现金流长期转负无合理解释",
+      "linkedPropositions": ["P-G06-03", "P-G07-01"]
+    },
+    {
+      "id": "STAR-MG2-BALANCE",
+      "constellationId": "C-MG2-T2-QUALITY",
+      "galaxyId": "MG2",
+      "mode": "reasoning",
+      "name": "资产负债韧性与资本开支效率",
+      "aspect": "货币资金对短期有息负债覆盖比如何？重资产资本开支是否正在吞噬安全垫？",
+      "axes": ["A10", "A13", "A19"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_company", "finance_stock"],
+        "enhancedTools": [],
+        "skills": ["finance-fundamentals", "finance-stock-risk"],
+        "modules": ["fundamentals", "stock-risk"]
+      },
+      "outputs": ["cashToShortDebt", "capexIntensity"],
+      "epistemicPolicy": "stress_solvency_first",
+      "falsificationRule": "现金短债比跌破 1.0 且经营现金流无法覆盖刚性资本开支",
+      "linkedPropositions": ["P-G07-02", "P-G09-03"]
+    },
+    {
+      "id": "STAR-MG3-IMPLIED",
+      "constellationId": "C-MG3-T2-EXPECT",
+      "galaxyId": "MG3",
+      "mode": "reasoning",
+      "name": "市场隐含共识预期反推",
+      "aspect": "把当前价格当成市场信念快照，反推当前股价已计入了怎样的未来增速与利润率共识？",
+      "axes": ["A6", "A7", "A19"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_valuation", "finance_stock"],
+        "enhancedTools": ["fin_quote", "fin_dashboard"],
+        "skills": ["finance-valuation"],
+        "modules": ["valuation"]
+      },
+      "outputs": ["impliedGrowth", "consensusGap"],
+      "epistemicPolicy": "separate_consensus_from_alpha",
+      "falsificationRule": "反推隐含增速远低于历史低位或远超行业物理天花板",
+      "linkedPropositions": ["P-G01-01", "P-G10-01"]
+    },
+    {
+      "id": "STAR-MG3-QUOTE",
+      "constellationId": "C-MG3-T2-EXPECT",
+      "galaxyId": "MG3",
+      "mode": "reasoning",
+      "name": "实时行情与市场快照锚定",
+      "aspect": "标的当前真实价格、换手、大盘位置与客观技术材料读数是否已准确锚定且无数据缺口？",
+      "axes": ["A5", "A13", "A23"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_stock"],
+        "enhancedTools": ["fin_quote", "fin_index", "fin_dashboard", "fin_market_review"],
+        "skills": ["finance-stock"],
+        "modules": ["stock"]
+      },
+      "outputs": ["quoteSnapshot", "marketBreadth", "dataGaps"],
+      "epistemicPolicy": "facts_only_no_advice",
+      "falsificationRule": "行情时间戳滞后、通道风控缺口未标明或混淆真实与合成代码",
+      "linkedPropositions": ["P-G03-01", "P-G13-01"]
+    },
+    {
+      "id": "STAR-MG3-DCF",
+      "constellationId": "C-MG3-T2-VALUATION",
+      "galaxyId": "MG3",
+      "mode": "reasoning",
+      "name": "显式参数 DCF 估值桥接",
+      "aspect": "从自由现金流到企业价值再到每股权益价值的桥接路径是否全部显式可复算？",
+      "axes": ["A6", "A8", "A26"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_valuation", "finance_stock"],
+        "enhancedTools": [],
+        "skills": ["finance-valuation"],
+        "modules": ["valuation"]
+      },
+      "outputs": ["evBridge", "equityValueRange"],
+      "epistemicPolicy": "explicit_assumptions_required",
+      "falsificationRule": "wacc <= g、终值占比失控或关键现金流输入缺乏来源",
+      "linkedPropositions": ["P-G01-04", "P-G11-02"]
+    },
+    {
+      "id": "STAR-MG3-SENS",
+      "constellationId": "C-MG3-T2-VALUATION",
+      "galaxyId": "MG3",
+      "mode": "reasoning",
+      "name": "WACC × 永续增长敏感性边界",
+      "aspect": "折现率与永续增长率在合理区间扰动时，估值区间有多宽？边界失效格在哪里？",
+      "axes": ["A7", "A19", "A26"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_valuation", "finance_stock"],
+        "enhancedTools": [],
+        "skills": ["finance-valuation"],
+        "modules": ["valuation"]
+      },
+      "outputs": ["sensitivityGrid", "blockedCells"],
+      "epistemicPolicy": "range_over_point",
+      "falsificationRule": "参数微调 ±50bps 即导致结论方向反转，说明单点估值不可靠",
+      "linkedPropositions": ["P-G07-03", "P-G12-02"]
+    },
+    {
+      "id": "STAR-MG3-PAYOFF",
+      "constellationId": "C-MG3-T2-VALUATION",
+      "galaxyId": "MG3",
+      "mode": "reasoning",
+      "name": "三情景赔率与安全边际",
+      "aspect": "乐观/基准/悲观三情景下的盈亏不对称性与安全边际是否经得起下行情景考验？",
+      "axes": ["A7", "A19", "A20"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_valuation", "finance_stock", "finance_portfolio"],
+        "enhancedTools": [],
+        "skills": ["finance-valuation", "finance-stock-risk"],
+        "modules": ["valuation", "stock-risk"]
+      },
+      "outputs": ["scenarioMatrix", "downsideBuffer"],
+      "epistemicPolicy": "no_buy_sell_signal",
+      "falsificationRule": "下行情景缺乏资产/现金流底盘支撑，赔率高度依赖单一乐观假设",
+      "linkedPropositions": ["P-G07-04", "P-G01-01"]
+    },
+    {
+      "id": "STAR-MG4-CYCLE",
+      "constellationId": "C-MG4-T1-MACRO",
+      "galaxyId": "MG4",
+      "mode": "reasoning",
+      "name": "宏观周期与 PIT 修订回放",
+      "aspect": "增长、通胀、利率处于哪一阶段？历史宏观初值与终值修订是否改变过判断？",
+      "axes": ["A13", "A14", "A5"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_macro", "finance_demo"],
+        "enhancedTools": ["econ_news_brief"],
+        "skills": ["finance-macro"],
+        "modules": ["macro"]
+      },
+      "outputs": ["macroRegime", "revisionDelta"],
+      "epistemicPolicy": "pit_vintage_only",
+      "falsificationRule": "使用事后修订宏观序列做回溯归因或忽略利率周期拐点",
+      "linkedPropositions": ["P-G05-02", "P-G03-04"]
+    },
+    {
+      "id": "STAR-MG4-POLICY-NEWS",
+      "constellationId": "C-MG4-T1-MACRO",
+      "galaxyId": "MG4",
+      "mode": "reasoning",
+      "name": "央行与经济部门一手政策流",
+      "aspect": "人行/财政部/统计局/Fed/ECB/IMF 近期一手发布中，哪些政策变量正在重塑行业与折现率？",
+      "axes": ["A1", "A4", "A5"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_macro"],
+        "enhancedTools": ["econ_news_brief", "econ_news_index", "econ_news_read", "econ_news_list"],
+        "skills": ["finance-macro"],
+        "modules": ["macro"]
+      },
+      "outputs": ["policySignals", "sourceBriefs"],
+      "epistemicPolicy": "primary_official_preferred",
+      "falsificationRule": "二手解读与央行/财政部原文口径不一致",
+      "linkedPropositions": ["P-G08-01", "P-G08-02"]
+    },
+    {
+      "id": "STAR-MG4-INDUSTRY",
+      "constellationId": "C-MG4-T2-REGIME",
+      "galaxyId": "MG4",
+      "mode": "reasoning",
+      "name": "行业供需与资本开支周期",
+      "aspect": "所处行业处于产能扩张、出清还是紧平衡？全行业供给释放是否会侵蚀单体利润？",
+      "axes": ["A3", "A13", "A22"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_library", "finance_company"],
+        "enhancedTools": ["econ_news_index", "fin_market_review"],
+        "skills": ["finance-macro", "finance-fundamentals"],
+        "modules": ["macro"]
+      },
+      "outputs": ["supplyCycleStage", "sectorRotation"],
+      "epistemicPolicy": "guard_fallacy_of_composition",
+      "falsificationRule": "把行业周期上行误判为个体长期阿尔法（合成谬误）",
+      "linkedPropositions": ["P-G03-02", "P-G03-03"]
+    },
+    {
+      "id": "STAR-MG4-CROWDING",
+      "constellationId": "C-MG4-T2-REGIME",
+      "galaxyId": "MG4",
+      "mode": "reasoning",
+      "name": "市场微观共振与交易拥挤度",
+      "aspect": "市场广度、成交集中度与波动结构是否暗示同频拥挤与反身踩踏风险？",
+      "axes": ["A3", "A16", "A22"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_stock", "finance_quant"],
+        "enhancedTools": ["fin_market_review", "fin_dashboard"],
+        "skills": ["finance-technical", "finance-quant"],
+        "modules": ["technical"]
+      },
+      "outputs": ["crowdingLevel", "volatilityRegime"],
+      "epistemicPolicy": "reflexivity_aware",
+      "falsificationRule": "高拥挤叠加流动性收紧时仍假设线性外推有效",
+      "linkedPropositions": ["P-G03-01", "P-G03-03", "P-G07-01"]
+    },
+    {
+      "id": "STAR-MG5-BEAR",
+      "constellationId": "C-MG5-T3-ADVERSARIAL",
+      "galaxyId": "MG5",
+      "mode": "reasoning",
+      "name": "红队最强反方论点构造",
+      "aspect": "站在对手盘与受损方视角（O-01/O-08），推翻当前主判断的最硬三条反证是什么？",
+      "axes": ["A1", "A8", "A22"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_audit", "finance_stock"],
+        "enhancedTools": ["ev_verify"],
+        "skills": ["finance-verify"],
+        "modules": ["verify"]
+      },
+      "outputs": ["bearCasePoints", "challengeFindings"],
+      "epistemicPolicy": "mandatory_adversarial",
+      "falsificationRule": "反方论点沦为形式化免责声明而未触及核心估值/盈利前提",
+      "linkedPropositions": ["P-G14-01", "P-G10-02"]
+    },
+    {
+      "id": "STAR-MG5-KILLSWITCH",
+      "constellationId": "C-MG5-T3-ADVERSARIAL",
+      "galaxyId": "MG5",
+      "mode": "reasoning",
+      "name": "事前证伪触发指标清单",
+      "aspect": "未来哪 3 个可公开观测的量化指标一旦触发，就必须立刻承认原研究逻辑失效？",
+      "axes": ["A12", "A23", "A24"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_stock", "finance_audit"],
+        "enhancedTools": [],
+        "skills": ["finance-stock-risk", "finance-verify"],
+        "modules": ["stock-risk", "verify"]
+      },
+      "outputs": ["killSwitchMetrics", "invalidatingThresholds"],
+      "epistemicPolicy": "falsifiable_before_outcome",
+      "falsificationRule": "提出的证伪指标模糊不可测或事后才可解释",
+      "linkedPropositions": ["P-G11-02", "P-G11-03"]
+    },
+    {
+      "id": "STAR-MG5-UNCERTAINTY",
+      "constellationId": "C-MG5-T3-SYNTHESIS",
+      "galaxyId": "MG5",
+      "mode": "reasoning",
+      "name": "冲突账本与不可判定清单",
+      "aspect": "活跃星点之间尚未解决的冲突有哪些？哪些关键判断在当前证据下必须诚实标为「不可判定」？",
+      "axes": ["A7", "A11", "A26"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_audit", "finance_roadmap"],
+        "enhancedTools": [],
+        "skills": ["finance-verify"],
+        "modules": ["verify"]
+      },
+      "outputs": ["conflictLedger", "indeterminableList", "recycleCandidates"],
+      "epistemicPolicy": "indeterminable_first_class",
+      "falsificationRule": "存在未解星际冲突却用“综合来看”强行揉成单一确定结论",
+      "linkedPropositions": ["P-G12-01", "P-G12-03"]
+    },
+    {
+      "id": "STAR-MG5-REPORT",
+      "constellationId": "C-MG5-T3-SYNTHESIS",
+      "galaxyId": "MG5",
+      "mode": "reasoning",
+      "name": "星图可追溯研究报告输出",
+      "aspect": "最终交付是否完整附带证据出处、星图覆盖/留白声明、冲突账本，且严守非投资建议合规边界？",
+      "axes": ["A8", "A9", "A11"],
+      "activationPolicy": "always",
+      "bindings": {
+        "tools": ["finance_report", "finance_audit"],
+        "enhancedTools": ["qwen4_status"],
+        "skills": ["finance-report", "finance-academic-pipeline"],
+        "modules": ["report"]
+      },
+      "outputs": ["markdownReport", "starmapTraceSummary"],
+      "epistemicPolicy": "strict_non_advisory",
+      "falsificationRule": "包含无源数字、遗漏数据缺口声明或输出买卖操作指令",
+      "linkedPropositions": ["P-G08-03", "P-G02-01"]
+    },
+    {
+      "id": "STAR-SG1-REPLAY",
+      "constellationId": "C-SG1-T2-QUANT",
+      "galaxyId": "SG1",
+      "mode": "reasoning",
+      "name": "逐时点量化策略回放",
+      "aspect": "严格按逐时点可得信息并计入交易成本基点后，策略超额收益是否依然成立？",
+      "axes": ["A5", "A13", "A14"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_quant", "finance_demo"],
+        "enhancedTools": ["fin_kline"],
+        "skills": ["finance-quant"],
+        "modules": ["quant"]
+      },
+      "outputs": ["netReturnAfterCost", "verifiedPeriods"],
+      "epistemicPolicy": "pit_and_cost_adjusted",
+      "falsificationRule": "计入合理交易成本或移除前视特征后超额收益归零",
+      "linkedPropositions": ["P-G05-03", "P-G11-04"]
+    },
+    {
+      "id": "STAR-SG1-OVERFIT",
+      "constellationId": "C-SG1-T2-QUANT",
+      "galaxyId": "SG1",
+      "mode": "reasoning",
+      "name": "样本外稳定性与过拟合审计",
+      "aspect": "样本量、参数搜索次数与体制切换是否会导致策略指标沦为样本内过拟合？",
+      "axes": ["A7", "A22", "A23"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_quant", "finance_audit"],
+        "enhancedTools": [],
+        "skills": ["finance-quant", "finance-verify"],
+        "modules": ["quant", "verify"]
+      },
+      "outputs": ["confirmatoryStatus", "overfitBlocks"],
+      "epistemicPolicy": "block_insufficient_sample",
+      "falsificationRule": "样本不足或未声明搜索空间却发布确证性绩效指标",
+      "linkedPropositions": ["P-G11-01", "P-G11-02"]
+    },
+    {
+      "id": "STAR-SG1-TECH",
+      "constellationId": "C-SG1-T2-QUANT",
+      "galaxyId": "SG1",
+      "mode": "reasoning",
+      "name": "K 线趋势与波动客观读数",
+      "aspect": "均线排列、ATR/布林波动区间与量比等客观已发生信号呈现怎样的结构特征？",
+      "axes": ["A5", "A13", "A11"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_stock"],
+        "enhancedTools": ["fin_kline", "fin_dashboard"],
+        "skills": ["finance-technical"],
+        "modules": ["technical"]
+      },
+      "outputs": ["technicalSignals", "indicatorGaps"],
+      "epistemicPolicy": "descriptive_not_predictive",
+      "falsificationRule": "把滞后技术读数包装成未来点位预测或隐藏 K 线根数不足",
+      "linkedPropositions": ["P-G01-01", "P-G03-01"]
+    },
+    {
+      "id": "STAR-SG2-DESIGN",
+      "constellationId": "C-SG2-T2-CAUSAL",
+      "galaxyId": "SG2",
+      "mode": "reasoning",
+      "name": "因果识别设计卡与确认门槛",
+      "aspect": "处理组/对照组、干预时点、平行趋势假设与人工确认签章是否完备？",
+      "axes": ["A6", "A9", "A14"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_demo"],
+        "enhancedTools": [],
+        "skills": ["finance-identification"],
+        "modules": ["identification"]
+      },
+      "outputs": ["designComplete", "confirmed", "effectInterval"],
+      "epistemicPolicy": "require_identification_confirmation",
+      "falsificationRule": "无识别设计或未获确认即宣称强因果效应",
+      "linkedPropositions": ["P-G01-02", "P-G02-02"]
+    },
+    {
+      "id": "STAR-SG2-CONFOUND",
+      "constellationId": "C-SG2-T2-CAUSAL",
+      "galaxyId": "SG2",
+      "mode": "reasoning",
+      "name": "混杂因子与反向因果排查",
+      "aspect": "是否存在遗漏变量、选择偏差或“股价/预期反向影响基本面”的双向因果？",
+      "axes": ["A6", "A14", "A22"],
+      "activationPolicy": "reactive",
+      "bindings": {
+        "tools": ["finance_demo", "finance_library"],
+        "enhancedTools": ["ev_verify"],
+        "skills": ["finance-identification", "finance-verify"],
+        "modules": ["identification"]
+      },
+      "outputs": ["confounderList", "reverseCausalityRisk"],
+      "epistemicPolicy": "downgrade_on_confounding",
+      "falsificationRule": "安慰剂检验显著或混杂变量足以解释全部观测差异",
+      "linkedPropositions": ["P-G14-02", "P-G07-01"]
+    },
+    {
+      "id": "STAR-SG3-EXPOSURE",
+      "constellationId": "C-SG3-T2-PORTFOLIO",
+      "galaxyId": "SG3",
+      "mode": "reasoning",
+      "name": "组合因子与集中度暴露",
+      "aspect": "组合在行业、风格因子、单一标的与流动性维度上是否隐含过度集中？",
+      "axes": ["A2", "A3", "A19"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_portfolio"],
+        "enhancedTools": ["fin_quote"],
+        "skills": ["finance-portfolio"],
+        "modules": ["portfolio"]
+      },
+      "outputs": ["factorExposures", "concentrationFlags"],
+      "epistemicPolicy": "transparent_concentration",
+      "falsificationRule": "表面分散的多只标的实则暴露在同一宏观/商品因子下",
+      "linkedPropositions": ["P-G03-03", "P-G07-02"]
+    },
+    {
+      "id": "STAR-SG3-STRESS",
+      "constellationId": "C-SG3-T2-PORTFOLIO",
+      "galaxyId": "SG3",
+      "mode": "reasoning",
+      "name": "S1/S2/S3 情景压力与相关性崩塌",
+      "aspect": "在利率陡升、信用收缩或流动性冲击情景下，组合最大损失及分散化失灵幅度是多少？",
+      "axes": ["A7", "A10", "A22"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_portfolio", "finance_stock"],
+        "enhancedTools": [],
+        "skills": ["finance-portfolio", "finance-stock-risk"],
+        "modules": ["portfolio", "stock-risk"]
+      },
+      "outputs": ["scenarioImpacts", "correlationCollapseNote"],
+      "epistemicPolicy": "tail_stress_explicit",
+      "falsificationRule": "压力测算仍沿用常态低相关性假设导致低估尾部回撤",
+      "linkedPropositions": ["P-G07-03", "P-G07-04"]
+    },
+    {
+      "id": "STAR-SG4-ANNOUNCE",
+      "constellationId": "C-SG4-T2-EVENT",
+      "galaxyId": "SG4",
+      "mode": "reasoning",
+      "name": "重大公告原件与预期差拆解",
+      "aspect": "新发布的产能投产、并购、业绩预告或问询函公告中，增量事实相对既有预期差多少？",
+      "axes": ["A5", "A12", "A13"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_company"],
+        "enhancedTools": ["ev_fetch", "ev_extract", "econ_news_index"],
+        "skills": ["finance-evidence", "finance-fundamentals"],
+        "modules": ["public-company"]
+      },
+      "outputs": ["announcementFacts", "expectationDelta"],
+      "epistemicPolicy": "primary_filing_only",
+      "falsificationRule": "公告核心条款附带严苛前提条件却被当成已落地业绩",
+      "linkedPropositions": ["P-G06-01", "P-G06-04"]
+    },
+    {
+      "id": "STAR-SG4-MILESTONE",
+      "constellationId": "C-SG4-T2-EVENT",
+      "galaxyId": "SG4",
+      "mode": "reasoning",
+      "name": "项目兑现节奏与延期风险",
+      "aspect": "重大资本开支或资源项目历史兑现记录如何？延期或超支会如何冲击现金流？",
+      "axes": ["A12", "A13", "A20"],
+      "activationPolicy": "reactive",
+      "bindings": {
+        "tools": ["finance_company"],
+        "enhancedTools": ["memory_search"],
+        "skills": ["finance-fundamentals"],
+        "modules": ["public-company"]
+      },
+      "outputs": ["milestoneTimeline", "delaySensitivity"],
+      "epistemicPolicy": "track_commitment_vs_actual",
+      "falsificationRule": "过往类似项目多次延期却仍按管理层最乐观投产表折现",
+      "linkedPropositions": ["P-G05-04", "P-G09-04"]
+    },
+    {
+      "id": "STAR-SG5-DRIFT",
+      "constellationId": "C-SG5-T3-MEMORY",
+      "galaxyId": "SG5",
+      "mode": "reasoning",
+      "name": "历史判断锚点与口径漂移检测",
+      "aspect": "对比往期研究结论，本次更新是新增客观证据驱动，还是在悄悄事后合理化改写旧判断？",
+      "axes": ["A15", "A22", "A24"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_audit", "finance_roadmap"],
+        "enhancedTools": ["memory_search", "memory_related"],
+        "skills": ["finance-verify"],
+        "modules": ["verify"]
+      },
+      "outputs": ["priorAnchors", "driftWarnings"],
+      "epistemicPolicy": "preserve_rejected_history",
+      "falsificationRule": "改写旧结论却未留存原判断哈希与变更证据链",
+      "linkedPropositions": ["P-G05-01", "P-G05-04"]
+    },
+    {
+      "id": "STAR-SG6-COUNTERFACT",
+      "constellationId": "C-SG6-T3-BOUNDARY",
+      "galaxyId": "SG6",
+      "mode": "reasoning",
+      "name": "核心前提反事实翻转（O-01/O-14）",
+      "aspect": "如果当前最被当作常识的行业/宏观前提取反，哪类资产或假设会首先崩塌？",
+      "axes": ["A6", "A7", "A25"],
+      "activationPolicy": "conditional",
+      "bindings": {
+        "tools": ["finance_roadmap"],
+        "enhancedTools": [],
+        "skills": ["finance-verify"],
+        "modules": ["verify"]
+      },
+      "outputs": ["invertedWorld", "fragileAssumptions"],
+      "epistemicPolicy": "preserve_divergent_branches",
+      "falsificationRule": "反事实分支被提前以“概率很低”删去而未记录影响面",
+      "linkedPropositions": ["P-G14-01", "P-G14-03", "P-G14-04"]
+    },
+    {
+      "id": "STAR-SG6-INDET",
+      "constellationId": "C-SG6-T3-BOUNDARY",
+      "galaxyId": "SG6",
+      "mode": "reasoning",
+      "name": "不可判定边界与留白补证清单（O-24）",
+      "aspect": "把当前证据下无法合理估算的部分明确划出禁区，列出需要哪三类新证据才能解除不可判定？",
+      "axes": ["A7", "A11", "A26"],
+      "activationPolicy": "reactive",
+      "bindings": {
+        "tools": ["finance_roadmap", "finance_audit"],
+        "enhancedTools": [],
+        "skills": ["finance-verify", "finance-report"],
+        "modules": ["verify"]
+      },
+      "outputs": ["nonComputableZone", "evidenceNeededToResolve"],
+      "epistemicPolicy": "indeterminable_as_product",
+      "falsificationRule": "在关键变量制度未定或缺失时强行拟合出精确数字",
+      "linkedPropositions": ["P-G12-01", "P-G12-04"]
+    }
+  ],
+  "links": [
+    {
+      "id": "L-FIN-01",
+      "from": "STAR-MG1-ASOF",
+      "to": "STAR-MG3-DCF",
+      "type": "constrains",
+      "weight": 0.96,
+      "trigger": "always",
+      "signalKey": "asof_leakage",
+      "channel": "asOf_boundary",
+      "description": "估值输入必须严格受限于已核验的时间截点 asOf，出现前视泄漏立刻阻断确定性结论",
+      "reversible": false
+    },
+    {
+      "id": "L-FIN-02",
+      "from": "STAR-MG2-EARNINGS",
+      "to": "STAR-MG3-DCF",
+      "type": "contradicts",
+      "weight": 0.92,
+      "trigger": "on_anomaly",
+      "signalKey": "cashflow_divergence",
+      "channel": "fcf_conversion_conflict",
+      "description": "利润与经营现金流持续背离时，直接挑战 DCF 乐观终值与现金转化假设并触发对撞",
+      "reversible": true
+    },
+    {
+      "id": "L-FIN-03",
+      "from": "STAR-MG1-MISSING",
+      "to": "STAR-MG5-BEAR",
+      "type": "falsifies",
+      "weight": 0.94,
+      "trigger": "on_missing_data",
+      "signalKey": "missing_disclosure",
+      "channel": "absence_penetration",
+      "description": "Tier 1 关键披露缺席/沉默信号越级穿透 Tier 2，直接注入 Tier 3 红队证伪挑战清单",
+      "reversible": false
+    },
+    {
+      "id": "L-FIN-04",
+      "from": "STAR-MG4-CYCLE",
+      "to": "STAR-MG3-SENS",
+      "type": "calibrates",
+      "weight": 0.88,
+      "trigger": "always",
+      "signalKey": "macro_rate_shock",
+      "channel": "discount_rate_calibration",
+      "description": "宏观利率与通胀周期修订值校准估值折现率 WACC 中心与敏感性网格边界",
+      "reversible": false
+    },
+    {
+      "id": "L-FIN-05",
+      "from": "STAR-MG2-MODEL",
+      "to": "STAR-SG2-DESIGN",
+      "type": "propagates",
+      "weight": 0.82,
+      "trigger": "on_signal",
+      "signalKey": "causal_claim",
+      "channel": "causal_verification_request",
+      "description": "基本面提出强因果宣称时自动唤醒因果识别分星系检验识别设计卡与混杂因子",
+      "reversible": true
+    },
+    {
+      "id": "L-FIN-06",
+      "from": "STAR-MG5-UNCERTAINTY",
+      "to": "STAR-SG6-INDET",
+      "type": "synthesizes",
+      "weight": 0.85,
+      "trigger": "on_conflict",
+      "signalKey": "high_indeterminable",
+      "channel": "indeterminable_productization",
+      "description": "未解星际冲突与高频不可判定项汇聚进入边界分星系并生成命题宇宙回灌候选项",
+      "reversible": false
+    },
+    {
+      "id": "L-007",
+      "from": "STAR-MG1-ASOF",
+      "to": "STAR-MG1-DISCLOSURE",
+      "type": "depends_on",
+      "weight": 0.95,
+      "trigger": "always",
+      "channel": "asOf_filter",
+      "description": "披露原件筛选以时间锚点为前置约束",
+      "reversible": false
+    },
+    {
+      "id": "L-008",
+      "from": "STAR-MG1-DISCLOSURE",
+      "to": "STAR-MG1-CITATION",
+      "type": "supports",
+      "weight": 0.91,
+      "trigger": "always",
+      "channel": "raw_fact_anchors",
+      "description": "原始披露文档为引文台账提供页码、日期与口径依据",
+      "reversible": false
+    },
+    {
+      "id": "L-009",
+      "from": "STAR-MG1-DISCLOSURE",
+      "to": "STAR-MG1-MISSING",
+      "type": "supports",
+      "weight": 0.84,
+      "trigger": "always",
+      "channel": "disclosure_inventory",
+      "description": "基于已披露清单反向扫描应披未披的负空间缺席项",
+      "reversible": false
+    },
+    {
+      "id": "L-010",
+      "from": "STAR-MG1-LIVE-VERIFY",
+      "to": "STAR-MG1-CITATION",
+      "type": "supports",
+      "weight": 0.78,
+      "trigger": "on_signal",
+      "signalKey": "external_web_claim",
+      "channel": "verified_web_atoms",
+      "description": "外部网页事实原子复算通过后并入引文台账，UGC 自动隔离为 leads",
+      "reversible": false
+    },
+    {
+      "id": "L-011",
+      "from": "STAR-MG1-DISCLOSURE",
+      "to": "STAR-MG2-MODEL",
+      "type": "depends_on",
+      "weight": 0.92,
+      "trigger": "always",
+      "channel": "financial_facts",
+      "description": "商业模式量价拆分依赖已核验的公开财务与经营事实",
+      "reversible": false
+    },
+    {
+      "id": "L-012",
+      "from": "STAR-MG2-MODEL",
+      "to": "STAR-MG2-MOAT",
+      "type": "supports",
+      "weight": 0.86,
+      "trigger": "always",
+      "channel": "unit_economics",
+      "description": "量价与成本曲线结构支撑护城河与产业链议价评估",
+      "reversible": true
+    },
+    {
+      "id": "L-013",
+      "from": "STAR-MG2-MOAT",
+      "to": "STAR-MG2-EARNINGS",
+      "type": "calibrates",
+      "weight": 0.80,
+      "trigger": "always",
+      "channel": "margin_expectation",
+      "description": "护城河与议价权判断需由现金流转化与应收占款数据双向校准",
+      "reversible": true
+    },
+    {
+      "id": "L-014",
+      "from": "STAR-MG2-EARNINGS",
+      "to": "STAR-MG2-BALANCE",
+      "type": "propagates",
+      "weight": 0.87,
+      "trigger": "always",
+      "signalKey": "cashflow_divergence",
+      "channel": "cash_generation_to_solvency",
+      "description": "盈利现金流质量直接传导至资产负债表偿债与资本开支安全垫",
+      "reversible": false
+    },
+    {
+      "id": "L-015",
+      "from": "STAR-MG2-BALANCE",
+      "to": "STAR-MG5-KILLSWITCH",
+      "type": "propagates",
+      "weight": 0.83,
+      "trigger": "always",
+      "channel": "solvency_thresholds",
+      "description": "短债覆盖比与资本开支缺口自动生成可量化的事前证伪阈值",
+      "reversible": false
+    },
+    {
+      "id": "L-016",
+      "from": "STAR-MG3-QUOTE",
+      "to": "STAR-MG3-IMPLIED",
+      "type": "depends_on",
+      "weight": 0.89,
+      "trigger": "always",
+      "channel": "live_price_anchor",
+      "description": "反推市场隐含预期依赖当前价格与估值基准锚定",
+      "reversible": false
+    },
+    {
+      "id": "L-017",
+      "from": "STAR-MG3-DCF",
+      "to": "STAR-MG3-SENS",
+      "type": "depends_on",
+      "weight": 0.93,
+      "trigger": "always",
+      "channel": "valuation_model_params",
+      "description": "敏感性网格建立在显式 DCF 桥接参数之上",
+      "reversible": false
+    },
+    {
+      "id": "L-018",
+      "from": "STAR-MG3-IMPLIED",
+      "to": "STAR-MG3-PAYOFF",
+      "type": "contradicts",
+      "weight": 0.84,
+      "trigger": "on_conflict",
+      "signalKey": "valuation_expectation_gap",
+      "channel": "consensus_vs_intrinsic",
+      "description": "市场隐含高预期与基本面估值区间显著背离时形成定价对撞并重算下行赔率",
+      "reversible": true
+    },
+    {
+      "id": "L-019",
+      "from": "STAR-MG3-SENS",
+      "to": "STAR-MG3-PAYOFF",
+      "type": "supports",
+      "weight": 0.90,
+      "trigger": "always",
+      "channel": "valuation_band",
+      "description": "敏感性估值带直接构成三情景赔率矩阵边界",
+      "reversible": false
+    },
+    {
+      "id": "L-020",
+      "from": "STAR-MG4-POLICY-NEWS",
+      "to": "STAR-MG4-CYCLE",
+      "type": "supports",
+      "weight": 0.81,
+      "trigger": "always",
+      "channel": "official_policy_feed",
+      "description": "央行/财政部一手政策新闻补充宏观周期与利率预期判断",
+      "reversible": false
+    },
+    {
+      "id": "L-021",
+      "from": "STAR-MG4-CYCLE",
+      "to": "STAR-MG4-INDUSTRY",
+      "type": "propagates",
+      "weight": 0.85,
+      "trigger": "always",
+      "signalKey": "macro_rate_shock",
+      "channel": "macro_to_sector",
+      "description": "宏观需求与利率环境向行业资本开支与供需周期传导",
+      "reversible": false
+    },
+    {
+      "id": "L-022",
+      "from": "STAR-MG4-INDUSTRY",
+      "to": "STAR-MG2-MOAT",
+      "type": "calibrates",
+      "weight": 0.79,
+      "trigger": "always",
+      "channel": "beta_alpha_separation",
+      "description": "行业景气周期校准个体护城河判断，防把周期贝塔误当阿尔法",
+      "reversible": true
+    },
+    {
+      "id": "L-023",
+      "from": "STAR-MG4-CROWDING",
+      "to": "STAR-MG5-BEAR",
+      "type": "propagates",
+      "weight": 0.77,
+      "trigger": "on_anomaly",
+      "signalKey": "high_volatility",
+      "channel": "crowding_fragility",
+      "description": "交易拥挤与高波动体制向红队反方星座传导反身踩踏风险",
+      "reversible": false
+    },
+    {
+      "id": "L-024",
+      "from": "STAR-MG3-PAYOFF",
+      "to": "STAR-MG5-BEAR",
+      "type": "contradicts",
+      "weight": 0.86,
+      "trigger": "always",
+      "channel": "bull_vs_bear_stress",
+      "description": "赔率与看多假设必须强制接受红队最强反方论证对撞",
+      "reversible": true
+    },
+    {
+      "id": "L-025",
+      "from": "STAR-MG5-BEAR",
+      "to": "STAR-MG5-KILLSWITCH",
+      "type": "supports",
+      "weight": 0.91,
+      "trigger": "always",
+      "channel": "bear_to_triggers",
+      "description": "将反方最强论点翻译为可公开观测的事前证伪触发指标",
+      "reversible": false
+    },
+    {
+      "id": "L-026",
+      "from": "STAR-MG5-BEAR",
+      "to": "STAR-MG5-UNCERTAINTY",
+      "type": "synthesizes",
+      "weight": 0.90,
+      "trigger": "always",
+      "channel": "unresolved_challenges",
+      "description": "红队未能证伪亦未消解的分歧沉淀进冲突账本",
+      "reversible": false
+    },
+    {
+      "id": "L-027",
+      "from": "STAR-MG5-KILLSWITCH",
+      "to": "STAR-MG5-REPORT",
+      "type": "synthesizes",
+      "weight": 0.92,
+      "trigger": "always",
+      "channel": "falsification_section",
+      "description": "事前证伪指标强制写入研究报告风险与失效章节",
+      "reversible": false
+    },
+    {
+      "id": "L-028",
+      "from": "STAR-MG5-UNCERTAINTY",
+      "to": "STAR-MG5-REPORT",
+      "type": "synthesizes",
+      "weight": 0.95,
+      "trigger": "always",
+      "channel": "conflict_and_indeterminable_section",
+      "description": "冲突账本与不可判定清单必须随最终研究报告一并输出",
+      "reversible": false
+    },
+    {
+      "id": "L-029",
+      "from": "STAR-MG1-ASOF",
+      "to": "STAR-SG1-REPLAY",
+      "type": "constrains",
+      "weight": 0.97,
+      "trigger": "always",
+      "signalKey": "asof_leakage",
+      "channel": "quant_pit_guard",
+      "description": "量化逐时点回放严禁任何未来数据泄漏，违反即阻断绩效发布",
+      "reversible": false
+    },
+    {
+      "id": "L-030",
+      "from": "STAR-SG1-REPLAY",
+      "to": "STAR-SG1-OVERFIT",
+      "type": "depends_on",
+      "weight": 0.90,
+      "trigger": "always",
+      "channel": "backtest_series",
+      "description": "过拟合与样本充分性审计基于逐时点扣成本回放序列执行",
+      "reversible": false
+    },
+    {
+      "id": "L-031",
+      "from": "STAR-SG1-TECH",
+      "to": "STAR-MG4-CROWDING",
+      "type": "supports",
+      "weight": 0.76,
+      "trigger": "always",
+      "channel": "technical_regime_signal",
+      "description": "K 线波动与量比客观读数支撑市场微观波动体制判定",
+      "reversible": false
+    },
+    {
+      "id": "L-032",
+      "from": "STAR-SG2-DESIGN",
+      "to": "STAR-SG2-CONFOUND",
+      "type": "depends_on",
+      "weight": 0.88,
+      "trigger": "always",
+      "channel": "identification_spec",
+      "description": "混杂因子排查基于显式因果识别设计卡展开",
+      "reversible": false
+    },
+    {
+      "id": "L-033",
+      "from": "STAR-SG2-CONFOUND",
+      "to": "STAR-MG2-MODEL",
+      "type": "falsifies",
+      "weight": 0.85,
+      "trigger": "on_anomaly",
+      "signalKey": "causal_unconfirmed",
+      "channel": "causal_downgrade",
+      "description": "因果识别未确认或存在显著混杂时，否决强因果归因并降级基本面逻辑级别",
+      "reversible": false
+    },
+    {
+      "id": "L-034",
+      "from": "STAR-MG4-CYCLE",
+      "to": "STAR-SG3-STRESS",
+      "type": "propagates",
+      "weight": 0.89,
+      "trigger": "on_signal",
+      "signalKey": "macro_rate_shock",
+      "channel": "macro_shock_to_portfolio",
+      "description": "宏观利率/增长冲击自动传导至组合压力分星系执行 S1/S2/S3 压力测试",
+      "reversible": false
+    },
+    {
+      "id": "L-035",
+      "from": "STAR-SG3-EXPOSURE",
+      "to": "STAR-SG3-STRESS",
+      "type": "depends_on",
+      "weight": 0.91,
+      "trigger": "always",
+      "channel": "exposure_matrix",
+      "description": "压力冲击测算依赖组合因子与集中度暴露矩阵",
+      "reversible": false
+    },
+    {
+      "id": "L-036",
+      "from": "STAR-SG4-ANNOUNCE",
+      "to": "STAR-SG4-MILESTONE",
+      "type": "propagates",
+      "weight": 0.84,
+      "trigger": "always",
+      "signalKey": "announcement_event",
+      "channel": "event_to_timeline",
+      "description": "新公告产能/项目承诺自动挂入历史兑现节奏核验",
+      "reversible": false
+    },
+    {
+      "id": "L-037",
+      "from": "STAR-SG4-ANNOUNCE",
+      "to": "STAR-MG2-EARNINGS",
+      "type": "calibrates",
+      "weight": 0.82,
+      "trigger": "on_signal",
+      "signalKey": "announcement_event",
+      "channel": "event_earnings_update",
+      "description": "重大公告原件事实校准盈利质量与资本开支预测基线",
+      "reversible": false
+    },
+    {
+      "id": "L-038",
+      "from": "STAR-SG5-DRIFT",
+      "to": "STAR-MG5-UNCERTAINTY",
+      "type": "calibrates",
+      "weight": 0.80,
+      "trigger": "always",
+      "signalKey": "judgment_drift",
+      "channel": "history_consistency_check",
+      "description": "历史判断漂移预警纳入冲突与不确定性账本，防事后合理化",
+      "reversible": false
+    },
+    {
+      "id": "L-039",
+      "from": "STAR-SG6-COUNTERFACT",
+      "to": "STAR-MG5-BEAR",
+      "type": "supports",
+      "weight": 0.83,
+      "trigger": "always",
+      "channel": "counterfactual_ammo",
+      "description": "反事实前提翻转直接为红队提供极端情景反方弹药",
+      "reversible": false
+    }
+  ]
+}

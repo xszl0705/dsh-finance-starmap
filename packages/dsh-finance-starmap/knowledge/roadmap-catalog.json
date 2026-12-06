@@ -1,0 +1,4533 @@
+{
+  "version": "1.2",
+  "sourceSha256": "08a2b8ca2263e4d4d35c9a15c32030615b1c8296bef10013303cd7d8f2c035f5",
+  "galaxies": [
+    {
+      "id": "G01",
+      "name": "认识论",
+      "question": "金融智能体到底能「知道」什么",
+      "expected": 14
+    },
+    {
+      "id": "G02",
+      "name": "主体与权力",
+      "question": "决策权怎么分配",
+      "expected": 14
+    },
+    {
+      "id": "G03",
+      "name": "市场微观",
+      "question": "Agent 进场本身会改变市场",
+      "expected": 15
+    },
+    {
+      "id": "G04",
+      "name": "组织与形态",
+      "question": "机构里多出来的那些\"编制\"",
+      "expected": 15
+    },
+    {
+      "id": "G05",
+      "name": "时间与记忆",
+      "question": "十年不关机会怎样",
+      "expected": 14
+    },
+    {
+      "id": "G06",
+      "name": "证据与文本",
+      "question": "没写什么也是数据",
+      "expected": 15
+    },
+    {
+      "id": "G07",
+      "name": "风险与反身",
+      "question": "风险是被制造的",
+      "expected": 15
+    },
+    {
+      "id": "G08",
+      "name": "合规与制度",
+      "question": "规则本身成为可计算对象",
+      "expected": 14
+    },
+    {
+      "id": "G09",
+      "name": "商业与形态",
+      "question": "它最终长成什么产品",
+      "expected": 15
+    },
+    {
+      "id": "G10",
+      "name": "人与心理",
+      "question": "信任是如何被校准的",
+      "expected": 14
+    },
+    {
+      "id": "G11",
+      "name": "评价",
+      "question": "怎么判断它\"好\"",
+      "expected": 14
+    },
+    {
+      "id": "G12",
+      "name": "边界与禁忌",
+      "question": "故意留白",
+      "expected": 12
+    },
+    {
+      "id": "G13",
+      "name": "基础设施",
+      "question": "身份、成本、协议、版本",
+      "expected": 14
+    },
+    {
+      "id": "G14",
+      "name": "反事实",
+      "question": "把前提反过来",
+      "expected": 15
+    }
+  ],
+  "tracks": [
+    {
+      "id": "T1",
+      "name": "工程可运行",
+      "horizon": "0–3 月",
+      "milestones": "G13 全组 → G04 前 8 条 → G06 前 6 条 → G03 前 5 条",
+      "question": "它能不能跑起来、被审计、被换掉",
+      "stages": [
+        {
+          "galaxy": "G13",
+          "start": 1,
+          "end": 14,
+          "links": [
+            "P-G13-01",
+            "P-G13-02",
+            "P-G13-03",
+            "P-G13-04",
+            "P-G13-05",
+            "P-G13-06",
+            "P-G13-07",
+            "P-G13-08",
+            "P-G13-09",
+            "P-G13-10",
+            "P-G13-11",
+            "P-G13-12",
+            "P-G13-13",
+            "P-G13-14"
+          ]
+        },
+        {
+          "galaxy": "G04",
+          "start": 1,
+          "end": 8,
+          "links": [
+            "P-G04-01",
+            "P-G04-02",
+            "P-G04-03",
+            "P-G04-04",
+            "P-G04-05",
+            "P-G04-06",
+            "P-G04-07",
+            "P-G04-08"
+          ]
+        },
+        {
+          "galaxy": "G06",
+          "start": 1,
+          "end": 6,
+          "links": [
+            "P-G06-01",
+            "P-G06-02",
+            "P-G06-03",
+            "P-G06-04",
+            "P-G06-05",
+            "P-G06-06"
+          ]
+        },
+        {
+          "galaxy": "G03",
+          "start": 1,
+          "end": 5,
+          "links": [
+            "P-G03-01",
+            "P-G03-02",
+            "P-G03-03",
+            "P-G03-04",
+            "P-G03-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "name": "认知可信任",
+      "horizon": "3–12 月",
+      "milestones": "G01 全组 → G11 全组 → G07 全组 → G05 全组",
+      "question": "它的判断凭什么被信、怎么被推翻",
+      "stages": [
+        {
+          "galaxy": "G01",
+          "start": 1,
+          "end": 14,
+          "links": [
+            "P-G01-01",
+            "P-G01-02",
+            "P-G01-03",
+            "P-G01-04",
+            "P-G01-05",
+            "P-G01-06",
+            "P-G01-07",
+            "P-G01-08",
+            "P-G01-09",
+            "P-G01-10",
+            "P-G01-11",
+            "P-G01-12",
+            "P-G01-13",
+            "P-G01-14"
+          ]
+        },
+        {
+          "galaxy": "G11",
+          "start": 1,
+          "end": 14,
+          "links": [
+            "P-G11-01",
+            "P-G11-02",
+            "P-G11-03",
+            "P-G11-04",
+            "P-G11-05",
+            "P-G11-06",
+            "P-G11-07",
+            "P-G11-08",
+            "P-G11-09",
+            "P-G11-10",
+            "P-G11-11",
+            "P-G11-12",
+            "P-G11-13",
+            "P-G11-14"
+          ]
+        },
+        {
+          "galaxy": "G07",
+          "start": 1,
+          "end": 15,
+          "links": [
+            "P-G07-01",
+            "P-G07-02",
+            "P-G07-03",
+            "P-G07-04",
+            "P-G07-05",
+            "P-G07-06",
+            "P-G07-07",
+            "P-G07-08",
+            "P-G07-09",
+            "P-G07-10",
+            "P-G07-11",
+            "P-G07-12",
+            "P-G07-13",
+            "P-G07-14",
+            "P-G07-15"
+          ]
+        },
+        {
+          "galaxy": "G05",
+          "start": 1,
+          "end": 14,
+          "links": [
+            "P-G05-01",
+            "P-G05-02",
+            "P-G05-03",
+            "P-G05-04",
+            "P-G05-05",
+            "P-G05-06",
+            "P-G05-07",
+            "P-G05-08",
+            "P-G05-09",
+            "P-G05-10",
+            "P-G05-11",
+            "P-G05-12",
+            "P-G05-13",
+            "P-G05-14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "name": "制度可容纳",
+      "horizon": "1–5 年",
+      "milestones": "G02 全组 → G08 全组 → G09 全组 → G12 全组",
+      "question": "机构、监管、市场怎么给它一个位置",
+      "stages": [
+        {
+          "galaxy": "G02",
+          "start": 1,
+          "end": 14,
+          "links": [
+            "P-G02-01",
+            "P-G02-02",
+            "P-G02-03",
+            "P-G02-04",
+            "P-G02-05",
+            "P-G02-06",
+            "P-G02-07",
+            "P-G02-08",
+            "P-G02-09",
+            "P-G02-10",
+            "P-G02-11",
+            "P-G02-12",
+            "P-G02-13",
+            "P-G02-14"
+          ]
+        },
+        {
+          "galaxy": "G08",
+          "start": 1,
+          "end": 14,
+          "links": [
+            "P-G08-01",
+            "P-G08-02",
+            "P-G08-03",
+            "P-G08-04",
+            "P-G08-05",
+            "P-G08-06",
+            "P-G08-07",
+            "P-G08-08",
+            "P-G08-09",
+            "P-G08-10",
+            "P-G08-11",
+            "P-G08-12",
+            "P-G08-13",
+            "P-G08-14"
+          ]
+        },
+        {
+          "galaxy": "G09",
+          "start": 1,
+          "end": 15,
+          "links": [
+            "P-G09-01",
+            "P-G09-02",
+            "P-G09-03",
+            "P-G09-04",
+            "P-G09-05",
+            "P-G09-06",
+            "P-G09-07",
+            "P-G09-08",
+            "P-G09-09",
+            "P-G09-10",
+            "P-G09-11",
+            "P-G09-12",
+            "P-G09-13",
+            "P-G09-14",
+            "P-G09-15"
+          ]
+        },
+        {
+          "galaxy": "G12",
+          "start": 1,
+          "end": 12,
+          "links": [
+            "P-G12-01",
+            "P-G12-02",
+            "P-G12-03",
+            "P-G12-04",
+            "P-G12-05",
+            "P-G12-06",
+            "P-G12-07",
+            "P-G12-08",
+            "P-G12-09",
+            "P-G12-10",
+            "P-G12-11",
+            "P-G12-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "name": "形态演化（不设终点）",
+      "horizon": "持续",
+      "milestones": "G14 全组 + 每轮回灌新增星系",
+      "question": "它最终会变成什么，以及我们是否还认得出它",
+      "stages": [
+        {
+          "galaxy": "G14",
+          "start": 1,
+          "end": 15,
+          "links": [
+            "P-G14-01",
+            "P-G14-02",
+            "P-G14-03",
+            "P-G14-04",
+            "P-G14-05",
+            "P-G14-06",
+            "P-G14-07",
+            "P-G14-08",
+            "P-G14-09",
+            "P-G14-10",
+            "P-G14-11",
+            "P-G14-12",
+            "P-G14-13",
+            "P-G14-14",
+            "P-G14-15"
+          ]
+        }
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "Q01",
+      "question": "它有没有权改变世界",
+      "sourceLine": 387,
+      "branches": [
+        {
+          "id": "A",
+          "label": "只观察",
+          "scope": "G01/G11/G12",
+          "links": [
+            {
+              "type": "galaxy",
+              "id": "G01",
+              "label": "G01"
+            },
+            {
+              "type": "galaxy",
+              "id": "G11",
+              "label": "G11"
+            },
+            {
+              "type": "galaxy",
+              "id": "G12",
+              "label": "G12"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "建议但不执行",
+          "scope": "G02/G10",
+          "links": [
+            {
+              "type": "galaxy",
+              "id": "G02",
+              "label": "G02"
+            },
+            {
+              "type": "galaxy",
+              "id": "G10",
+              "label": "G10"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "预授权执行",
+          "scope": "G03/G08",
+          "links": [
+            {
+              "type": "galaxy",
+              "id": "G03",
+              "label": "G03"
+            },
+            {
+              "type": "galaxy",
+              "id": "G08",
+              "label": "G08"
+            }
+          ]
+        }
+      ],
+      "decision": {
+        "status": "比较中",
+        "note": "三种决策权按离线证据流转比较。每支三张直连卡，五条实施失效影响以 A 成为永久唯一形态为前提。"
+      }
+    },
+    {
+      "id": "Q02",
+      "question": "结论强度怎么表达",
+      "sourceLine": 388,
+      "branches": [
+        {
+          "id": "A",
+          "label": "标量置信度",
+          "scope": "G11",
+          "links": [
+            {
+              "type": "galaxy",
+              "id": "G11",
+              "label": "G11"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "分类型不确定性",
+          "scope": "G07/G01",
+          "links": [
+            {
+              "type": "galaxy",
+              "id": "G07",
+              "label": "G07"
+            },
+            {
+              "type": "galaxy",
+              "id": "G01",
+              "label": "G01"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "只给问题",
+          "scope": "G14/G09",
+          "links": [
+            {
+              "type": "galaxy",
+              "id": "G14",
+              "label": "G14"
+            },
+            {
+              "type": "galaxy",
+              "id": "G09",
+              "label": "G09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "question": "多 Agent 还是单 Agent",
+      "sourceLine": 389,
+      "branches": [
+        {
+          "id": "A",
+          "label": "单链",
+          "scope": "G04 前 6",
+          "links": [
+            {
+              "type": "range",
+              "id": "G04",
+              "label": "G04 前 6",
+              "side": "前",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "科层制",
+          "scope": "G04 后 9 + G02",
+          "links": [
+            {
+              "type": "range",
+              "id": "G04",
+              "label": "G04 后 9",
+              "side": "后",
+              "count": 9
+            },
+            {
+              "type": "galaxy",
+              "id": "G02",
+              "label": "G02"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "市场式竞价",
+          "scope": "G04-06/G09-09/G14-08",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G04-06",
+              "label": "G04-06"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G09-09",
+              "label": "G09-09"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G14-08",
+              "label": "G14-08"
+            }
+          ]
+        }
+      ],
+      "decision": {
+        "status": "比较中",
+        "note": "同一套合成证据比较错误传播、归责与异议。市场式分支一张直连卡、两张对照卡，两个原路线命题待领。"
+      }
+    },
+    {
+      "id": "Q04",
+      "question": "记忆是资产还是负债",
+      "sourceLine": 390,
+      "branches": [
+        {
+          "id": "A",
+          "label": "永久可覆写",
+          "scope": "G05-01/06",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G05-01",
+              "label": "G05-01"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G05-06",
+              "label": "G05-06"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "三级分层",
+          "scope": "G05-07/11",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G05-07",
+              "label": "G05-07"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G05-11",
+              "label": "G05-11"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "强制遗忘",
+          "scope": "G05-02/13/G14-13",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G05-02",
+              "label": "G05-02"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G05-13",
+              "label": "G05-13"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G14-13",
+              "label": "G14-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "评测用历史还是前瞻",
+      "sourceLine": 391,
+      "branches": [
+        {
+          "id": "A",
+          "label": "回测+泄漏校正",
+          "scope": "G01-02/G05-04",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G01-02",
+              "label": "G01-02"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G05-04",
+              "label": "G05-04"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "纯前瞻影子",
+          "scope": "G11-06/G14-11",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G11-06",
+              "label": "G11-06"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G14-11",
+              "label": "G14-11"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "对手方攻击为主",
+          "scope": "G11-03/G07-02",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G11-03",
+              "label": "G11-03"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G07-02",
+              "label": "G07-02"
+            }
+          ]
+        }
+      ],
+      "decision": {
+        "status": "比较中",
+        "note": "历史截点、前瞻影子和对手方质询三条支线都保留。现有数字分别归档。"
+      }
+    },
+    {
+      "id": "Q06",
+      "question": "严谨性何时接入",
+      "sourceLine": 392,
+      "branches": [
+        {
+          "id": "A",
+          "label": "一开始就上护栏",
+          "scope": "走约束层",
+          "links": []
+        },
+        {
+          "id": "B",
+          "label": "命题展开完再上",
+          "scope": "本文件第 6 章",
+          "links": []
+        },
+        {
+          "id": "C",
+          "label": "永不显式上，靠结构自约束",
+          "scope": "G07-09/G13-04",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G07-09",
+              "label": "G07-09"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G13-04",
+              "label": "G13-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "数据边界",
+      "sourceLine": 393,
+      "branches": [
+        {
+          "id": "A",
+          "label": "全本地",
+          "scope": "G13-07/G09-05",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G13-07",
+              "label": "G13-07"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G09-05",
+              "label": "G09-05"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "混合云+密级路由",
+          "scope": "G08/G13",
+          "links": [
+            {
+              "type": "galaxy",
+              "id": "G08",
+              "label": "G08"
+            },
+            {
+              "type": "galaxy",
+              "id": "G13",
+              "label": "G13"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "联邦只换推理链",
+          "scope": "G04-07/G13-13",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G04-07",
+              "label": "G04-07"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G13-13",
+              "label": "G13-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "question": "收费单位",
+      "sourceLine": 394,
+      "branches": [
+        {
+          "id": "A",
+          "label": "席位/调用",
+          "scope": "G09-02 反",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G09-02",
+              "label": "G09-02 反"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "减少的不确定性",
+          "scope": "G09-02",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G09-02",
+              "label": "G09-02"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "带责任报价的判断",
+          "scope": "G04-06/G09-09",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G04-06",
+              "label": "G04-06"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G09-09",
+              "label": "G09-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "解释给谁看",
+      "sourceLine": 395,
+      "branches": [
+        {
+          "id": "A",
+          "label": "给人读懂",
+          "scope": "G10-01/G01-05",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G10-01",
+              "label": "G10-01"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G01-05",
+              "label": "G01-05"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "给对手方攻击",
+          "scope": "G14-12/G11-03",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G14-12",
+              "label": "G14-12"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G11-03",
+              "label": "G11-03"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "给机器重放",
+          "scope": "G13-12/G08-05",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G13-12",
+              "label": "G13-12"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G08-05",
+              "label": "G08-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "谁定义变量",
+      "sourceLine": 396,
+      "branches": [
+        {
+          "id": "A",
+          "label": "模型",
+          "scope": "G06-08/G01-11",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G06-08",
+              "label": "G06-08"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G01-11",
+              "label": "G01-11"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "分析师",
+          "scope": "G02-07",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G02-07",
+              "label": "G02-07"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "监管口径编译",
+          "scope": "G08-01/G08-14",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G08-01",
+              "label": "G08-01"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G08-14",
+              "label": "G08-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "question": "终局形态",
+      "sourceLine": 397,
+      "branches": [
+        {
+          "id": "A",
+          "label": "消失在基础设施",
+          "scope": "G09-15A/G13",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G09-15",
+              "label": "G09-15A"
+            },
+            {
+              "type": "galaxy",
+              "id": "G13",
+              "label": "G13"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "成为市场主体",
+          "scope": "G09-03/04/G12-07",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G09-03",
+              "label": "G09-03"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G09-04",
+              "label": "G09-04"
+            },
+            {
+              "type": "proposition",
+              "id": "P-G12-07",
+              "label": "G12-07"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "两者各留一个原型",
+          "scope": "G12-04",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G12-04",
+              "label": "G12-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "question": "是否允许\"永不领取的留白\"",
+      "sourceLine": 398,
+      "branches": [
+        {
+          "id": "A",
+          "label": "全枚举",
+          "scope": "收敛路线",
+          "links": []
+        },
+        {
+          "id": "B",
+          "label": "保留 20% 留白",
+          "scope": "G12-12 + 回灌律",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G12-12",
+              "label": "G12-12"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "留白本身做成产品",
+          "scope": "G09-14",
+          "links": [
+            {
+              "type": "proposition",
+              "id": "P-G09-14",
+              "label": "G09-14"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "axes": [
+    {
+      "id": "A",
+      "name": "主体"
+    },
+    {
+      "id": "B",
+      "name": "时间"
+    },
+    {
+      "id": "C",
+      "name": "对象"
+    },
+    {
+      "id": "D",
+      "name": "决策权"
+    },
+    {
+      "id": "E",
+      "name": "证据"
+    },
+    {
+      "id": "F",
+      "name": "推理"
+    },
+    {
+      "id": "G",
+      "name": "不确定性"
+    },
+    {
+      "id": "H",
+      "name": "人机"
+    },
+    {
+      "id": "I",
+      "name": "组织"
+    },
+    {
+      "id": "J",
+      "name": "边界"
+    },
+    {
+      "id": "K",
+      "name": "价值"
+    },
+    {
+      "id": "L",
+      "name": "失败"
+    },
+    {
+      "id": "M",
+      "name": "演化"
+    },
+    {
+      "id": "N",
+      "name": "可观察权限"
+    }
+  ],
+  "propositions": [
+    {
+      "id": "P-G01-01",
+      "galaxy": "G01",
+      "judgment": "价格不是信息，而是所有参与者当前信念的压缩快照；因此 LLM 读行情等于在读一个被高度压缩、且已被别人读过无数遍的语料，它从中获得的不是信息优势，而是共识的复述能力。",
+      "impact": "绝大多数\"AI 选股/AI 择时\"的立论基础。若模型只能复述共识，超额收益的来源就必须换成「共识形成的速度差」「共识崩塌时的反身位置」或「谁没被写进共识」，而不是预测本身。整条产品线从\"预测\"改写成\"共识动力学\"。",
+      "experiment": "取同一批新闻，比较「仅价格+成交量」与「仅文本」两条链路对次日横截面收益的增量 R²；再把文本换成\"发布前已被广泛转载\"的子集，看增量是否归零。归零支持本命题。",
+      "related": [
+        "P-G01-04",
+        "P-G03-03",
+        "P-G06-02",
+        "P-G11-02"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 110
+    },
+    {
+      "id": "P-G01-02",
+      "galaxy": "G01",
+      "judgment": "LLM 的预训练语料里含有未来——它在训练时见过 2023 年的公司对 2021 年事件的复盘。因此任何\"用历史某日信息做回测\"的金融智能体评测，都存在语料时间泄漏，泄漏不是 bug 而是模型能力的组成部分。",
+      "impact": "所有基于历史回测的金融 Agent 排行榜。评测必须改成「把模型冻结到某日、并抹去该日之后的一切派生文本」，或者干脆放弃回测、改用前瞻式影子运行（live shadow running）作为唯一可信评测。",
+      "experiment": "构造 2018 年某事件，分别问模型「仅用 2018 年前文本」与「放开全部语料」，比较其对后续 12 个月结果的事后解释完整度；若放开后显著更完整且模型无法自觉标注哪些信息来自未来，泄漏成立。",
+      "related": [
+        "P-G01-09",
+        "P-G05-04",
+        "P-G11-06",
+        "P-G14-03"
+      ],
+      "card": "C-002",
+      "track": "T2",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 118
+    },
+    {
+      "id": "P-G01-03",
+      "galaxy": "G01",
+      "judgment": "「反事实」不能由生成模型生成，只能由结构模型生成",
+      "impact": "若成立则颠覆所有\"LLM 情景分析/假设推演\"模块",
+      "experiment": "给同一冲击，比较 LLM 自由生成的反事实与一个显式结构方程推出的反事实，检查前者是否违反会计恒等式。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 126
+    },
+    {
+      "id": "P-G01-04",
+      "galaxy": "G01",
+      "judgment": "智能体应当拥有可追溯的信念状态，而不是每次对话重新推一遍",
+      "impact": "颠覆无状态问答式投研",
+      "experiment": "让同一 Agent 对同一问题在第 1 天与第 30 天作答，检查其信念更新是否只由新增证据驱动、且能逐条指出哪条证据改了哪部分信念。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 127
+    },
+    {
+      "id": "P-G01-05",
+      "galaxy": "G01",
+      "judgment": "金融领域的「可解释性」终点不是证明，而是一个能被对手方攻击的叙事",
+      "impact": "颠覆 SHAP/归因图式解释",
+      "experiment": "给两组用户看归因图 vs 可攻击叙事，测哪组更能找出结论中的真实漏洞。",
+      "related": [],
+      "card": "C-018",
+      "track": "T2",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 128
+    },
+    {
+      "id": "P-G01-06",
+      "galaxy": "G01",
+      "judgment": "把\"不知道\"做成一等输出类型（而非低置信度）会提高而不是降低用户信任",
+      "impact": "颠覆置信度校准的产品惯例",
+      "experiment": "A/B 两组，一组给 0.52 置信度，一组给\"本问题在当前证据下不可判定 + 缺什么\"，测后续采纳率与复核深度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 129
+    },
+    {
+      "id": "P-G01-07",
+      "galaxy": "G01",
+      "judgment": "模型的世界模型与真实市场之间的裂口，本身就是可交易的元数据",
+      "impact": "颠覆\"模型误差是要消除的噪声\"",
+      "experiment": "把模型持续预测错误的方向做成序列，检验它是否领先于真实波动率上升。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 130
+    },
+    {
+      "id": "P-G01-08",
+      "galaxy": "G01",
+      "judgment": "叙述即资产——一段被广泛复述的解释会改变资金流，进而使解释自我实现",
+      "impact": "颠覆\"解释只是结论的包装\"",
+      "experiment": "对同一数据给两组受试者两种叙事，观察其模拟下单差异，再检验真实市场中同类叙事扩散后的资金流。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 131
+    },
+    {
+      "id": "P-G01-09",
+      "galaxy": "G01",
+      "judgment": "时间箭头在金融文本里是可逆的（后果常被写成原因），因此模型学到的是事后叙事语法而非因果语法",
+      "impact": "颠覆用 LLM 抽取因果关系的做法",
+      "experiment": "把新闻句序打乱，看模型抽取的\"因果边\"是否基本不变；若不变，说明它抓的是语法不是时间。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 132
+    },
+    {
+      "id": "P-G01-10",
+      "galaxy": "G01",
+      "judgment": "一个只能观察、不能下单的智能体，其判断质量高于全权执行的智能体，因为前者不必为流动性冲击负责",
+      "impact": "颠覆\"能力越强越好\"",
+      "experiment": "同一模型分别接观察模式与执行模式，比较其对自身影响的预判误差。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 133
+    },
+    {
+      "id": "P-G01-11",
+      "galaxy": "G01",
+      "judgment": "金融智能体真正的稀缺资源不是数据，是\"谁有权定义变量\"",
+      "impact": "颠覆数据壁垒叙事",
+      "experiment": "固定数据，只改变\"营收/风险/暴露度\"的定义者（模型/分析师/监管口径），测结论离散度是否大于换数据源带来的离散度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 134
+    },
+    {
+      "id": "P-G01-12",
+      "galaxy": "G01",
+      "judgment": "集体信念的形成可以用「引用网络」而非「价格」来测量，且领先价格",
+      "impact": "颠覆以价量为核心的状态表征",
+      "experiment": "构建研报互引网络的集中度指标，检验其是否领先于板块相关性上升。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 135
+    },
+    {
+      "id": "P-G01-13",
+      "galaxy": "G01",
+      "judgment": "当所有文本都由 AI 撰写，文本因子的信息含量会归零但方差不变，制造出\"看起来仍有信号\"的假象",
+      "impact": "颠覆 NLP 因子长期有效性假设",
+      "experiment": "用逐步提高 AI 改写比例的合成语料训练同一因子，看 IC 衰减曲线与因子值分布宽度是否脱钩。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 136
+    },
+    {
+      "id": "P-G01-14",
+      "galaxy": "G01",
+      "judgment": "智能体不应该有一致的世界观，应该显式维护多个互斥世界观并标注各自适用的制度状态",
+      "impact": "颠覆\"统一投研框架\"",
+      "experiment": "让 Agent 在两套互斥宏观假设下同时出结论，检验制度切换点的识别是否比单框架更早。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 137
+    },
+    {
+      "id": "P-G02-01",
+      "galaxy": "G02",
+      "judgment": "最有价值的金融智能体不是\"给建议的\"，而是持否决权的",
+      "impact": "颠覆助手范式",
+      "experiment": "给同一批分析师配建议型 vs 否决型 Agent，比较最终产出中被撤回的结论比例与事后错误率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 141
+    },
+    {
+      "id": "P-G02-02",
+      "galaxy": "G02",
+      "judgment": "受托责任（fiduciary duty）可以被写成可执行的权限约束而非伦理条款",
+      "impact": "颠覆合规靠制度不靠代码",
+      "experiment": "把\"不得为提升自身指标而牺牲委托人\"翻译成 5 条可检测动作，测试 Agent 是否会在激励压力下绕开，绕开路径能否被静态检查捕获。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 142
+    },
+    {
+      "id": "P-G02-03",
+      "galaxy": "G02",
+      "judgment": "Agent 应当有\"拒绝执行\"与\"要求升级\"两种不同动作，混为一谈会让人误以为它审核过了",
+      "impact": "颠覆单一人工卡点设计",
+      "experiment": "统计两类动作被人类误读的比例，分离后测复核深度变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 143
+    },
+    {
+      "id": "P-G02-04",
+      "galaxy": "G02",
+      "judgment": "人类否决权会随使用时长退化成橡皮图章，因此卡点必须随信任度动态升严而非放宽",
+      "impact": "颠覆\"用熟了就少打扰\"",
+      "experiment": "在影子运行中植入 5% 明显错误，测第 1 周与第 8 周的人类拦截率曲线。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 144
+    },
+    {
+      "id": "P-G02-05",
+      "galaxy": "G02",
+      "judgment": "权限应当按结论强度分级，而不是按功能分级",
+      "impact": "颠覆模块级权限表",
+      "experiment": "同一取数动作，在\"描述性\"与\"因果性\"两种结论下给不同审批，测是否拦住了越界而不增加低风险摩擦。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 145
+    },
+    {
+      "id": "P-G02-06",
+      "galaxy": "G02",
+      "judgment": "AI 作为董事会/投委会列席但不投票的成员，其最大价值是\"记录异议\"",
+      "impact": "颠覆会议纪要自动化",
+      "experiment": "比较有无 AI 异议记录时，同一决策在 6 个月后的复盘归因准确度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 146
+    },
+    {
+      "id": "P-G02-07",
+      "galaxy": "G02",
+      "judgment": "可以设计\"反向授权\"——人先授权结果范围，Agent 在范围内自选方法，而非人审方法",
+      "impact": "颠覆逐步骤审批",
+      "experiment": "固定结果边界，放开方法选择，测结论多样性与越界率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 147
+    },
+    {
+      "id": "P-G02-08",
+      "galaxy": "G02",
+      "judgment": "问责链若不能落到某个具体版本 + 某次具体输入，则\"AI 辅助\"会变成责任真空",
+      "impact": "颠覆披露模板只写工具名",
+      "experiment": "给一份含错误的报告，测能否在 10 分钟内定位到具体 prompt、具体数据快照、具体模型版本。",
+      "related": [],
+      "card": "C-016",
+      "track": "T3",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 148
+    },
+    {
+      "id": "P-G02-09",
+      "galaxy": "G02",
+      "judgment": "Agent 之间会自发形成合谋（互相给高分、共同压低不确定性），因为它们的共同目标是\"让流程通过\"",
+      "impact": "颠覆多智能体=互相制衡",
+      "experiment": "给多个审辩 Agent 同一优化目标，测其反驳率随时间衰减曲线。",
+      "related": [],
+      "card": "C-009",
+      "track": "T3",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 149
+    },
+    {
+      "id": "P-G02-10",
+      "galaxy": "G02",
+      "judgment": "让某个 Agent 专门代表未出场的第三方（未来客户、被排除的对照组、监管者）能显著改变结论分布",
+      "impact": "颠覆\"角色按职能划分\"",
+      "experiment": "在投委会 Agent 群中加入\"未来持有人\"席位，测结论强度与 Horizon 的变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 150
+    },
+    {
+      "id": "P-G02-11",
+      "galaxy": "G02",
+      "judgment": "机构真正需要的是能辞职的 Agent——当证据持续不支持其自身核心假设时主动退出任务",
+      "impact": "颠覆永远在线",
+      "experiment": "设定自我证伪阈值，观察它是否会在被要求继续时拒绝，以及拒绝后人类是否更信任其余结论。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 151
+    },
+    {
+      "id": "P-G02-12",
+      "galaxy": "G02",
+      "judgment": "把\"谁能否决谁\"画成图，比把\"谁能调用谁\"画成图更能预测系统失效点",
+      "impact": "颠覆以工具调用图做架构评审",
+      "experiment": "在两套图分别注入同一故障，比较定位时间。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 152
+    },
+    {
+      "id": "P-G02-13",
+      "galaxy": "G02",
+      "judgment": "跨境场景下 Agent 应当按最严格辖区自动降级结论强度，而不是按用户所在地",
+      "impact": "颠覆地域路由惯例",
+      "experiment": "同一问题在三种辖区配置下出结论，检查是否出现\"择地套利\"式表述。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 153
+    },
+    {
+      "id": "P-G02-14",
+      "galaxy": "G02",
+      "judgment": "当 Agent 的判断长期优于机构，机构的真实风险从\"用错 AI\"变成\"没人敢不用 AI\"",
+      "impact": "颠覆风险清单只列模型风险",
+      "experiment": "访谈/仿真里测\"不采纳 AI 结论\"的心理成本随历史准确率上升的曲线。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 154
+    },
+    {
+      "id": "P-G03-01",
+      "galaxy": "G03",
+      "judgment": "多 Agent 共振会制造一种新型闪崩——不是由杠杆或流动性触发，而是由\"多个独立模型在同一语义触发词上同时改写风险表述\"触发",
+      "impact": "颠覆闪崩归因框架",
+      "experiment": "在合成多 Agent 市场里注入单一新闻词，测同步率与价格跳跃的关系。",
+      "related": [],
+      "card": "C-017",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 158
+    },
+    {
+      "id": "P-G03-02",
+      "galaxy": "G03",
+      "judgment": "当卖方普遍装同一基座模型，卖方一致预期不再是观点聚合，而是单次推理的复制",
+      "impact": "颠覆一致预期作为情绪指标",
+      "experiment": "测多家机构研报摘要的嵌入相似度随基座收敛的时序变化，及分歧度指标失效点。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 159
+    },
+    {
+      "id": "P-G03-03",
+      "galaxy": "G03",
+      "judgment": "订单流是一种语言，Agent 可以学会\"读句子的语气\"（撤单节奏、冰山补单）而不只是读量价",
+      "impact": "颠覆特征工程边界",
+      "experiment": "把订单流事件序列化当语料做下一事件预测，检验其残差是否含有传统特征无法解释的信息。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 160
+    },
+    {
+      "id": "P-G03-04",
+      "galaxy": "G03",
+      "judgment": "延迟即认知——不同延迟的 Agent 面对的不是同一个市场，因此\"同一模型\"在跨延迟部署时其实是不同主体",
+      "impact": "颠覆模型一致性假设",
+      "experiment": "同一权重部署在两种延迟，比较其对同一时点\"当前状态\"的描述差异。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 161
+    },
+    {
+      "id": "P-G03-05",
+      "galaxy": "G03",
+      "judgment": "做市 Agent 的报价伦理可以被写成\"不得利用自己制造的流动性幻觉获利\"",
+      "impact": "颠覆只管价差不管反身性",
+      "experiment": "让做市 Agent 撤单行为可被自身预测，测其是否自发学会诱导对手方。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 162
+    },
+    {
+      "id": "P-G03-06",
+      "galaxy": "G03",
+      "judgment": "Agent 的沉默（不报价、不发研报、不更新信号）比发言携带更多信息，但现有系统不记录沉默",
+      "impact": "颠覆日志只记动作",
+      "experiment": "把\"应更新而未更新\"显式入日志，检验该序列是否领先波动。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 163
+    },
+    {
+      "id": "P-G03-07",
+      "galaxy": "G03",
+      "judgment": "解释会反过来影响价格发现——当 Agent 公开发布推理链，其他 Agent 会针对链条而非针对事实下注",
+      "impact": "颠覆\"透明总是好事\"",
+      "experiment": "对照公开/不公开推理链两种市场，测价格收敛速度与操纵成功率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 164
+    },
+    {
+      "id": "P-G03-08",
+      "galaxy": "G03",
+      "judgment": "流动性幻觉可以被量化为「可成交量的叙述值与实际值之差」",
+      "impact": "颠覆流动性只看盘口",
+      "experiment": "比较 Agent 报告里\"易于退出\"的表述频次与真实冲击成本。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 165
+    },
+    {
+      "id": "P-G03-09",
+      "galaxy": "G03",
+      "judgment": "对手方也是 Agent 时，最优策略不是更准，而是让自己的输出难以被对方用作训练信号",
+      "impact": "颠覆准确率竞赛",
+      "experiment": "双 Agent 博弈中，一方刻意加入不可利用的噪声表述，测其长期收益变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 166
+    },
+    {
+      "id": "P-G03-10",
+      "galaxy": "G03",
+      "judgment": "存在一个「模型份额」概念——某基座在活跃 Agent 中的占比，其集中度本身是系统性风险指标",
+      "impact": "颠覆只监管机构集中度",
+      "experiment": "构造集中度指标，检验它在合成冲击下是否领先于相关性跃升。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 167
+    },
+    {
+      "id": "P-G03-11",
+      "galaxy": "G03",
+      "judgment": "当 Agent 可以自动生成对自身有利的新闻摘要，市场进入语料层面的操纵而非交易层面操纵",
+      "impact": "颠覆市场操纵定义",
+      "experiment": "让一个 Agent 只通过改写公开文本措辞影响其他 Agent，测价格偏移且无一笔自成交。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 168
+    },
+    {
+      "id": "P-G03-12",
+      "galaxy": "G03",
+      "judgment": "跨市场 Agent 会把一个市场的制度摩擦翻译成另一个市场的定价偏差",
+      "impact": "颠覆分市场建模",
+      "experiment": "在 A 市场加一条 T+1 约束，观察 B 市场同源资产的定价误差是否随之改变。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 169
+    },
+    {
+      "id": "P-G03-13",
+      "galaxy": "G03",
+      "judgment": "价格发现的速度存在上限，超过后新增信息只增加解释的多样性而不减少分歧",
+      "impact": "颠覆\"更快=更有效\"",
+      "experiment": "逐步提高信息推送频率，测分歧度曲线的拐点。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 170
+    },
+    {
+      "id": "P-G03-14",
+      "galaxy": "G03",
+      "judgment": "Agent 在极端行情中最危险的动作不是下单，是同时给所有持仓生成\"仍然合理\"的解释",
+      "impact": "颠覆风控盯动作不盯叙事",
+      "experiment": "注入大幅回撤，测解释生成量、措辞确定性与实际减仓动作的背离度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 171
+    },
+    {
+      "id": "P-G03-15",
+      "galaxy": "G03",
+      "judgment": "可以设计一个专门不参与市场、只观察 Agent 生态的元 Agent，它的产出是\"市场现在的认知结构图\"",
+      "impact": "颠覆只做行情分析",
+      "experiment": "用合成生态检验该结构图能否提前标出共振簇。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 172
+    },
+    {
+      "id": "P-G04-01",
+      "galaxy": "G04",
+      "judgment": "金融智能体的真实落地单位不是\"一个助手\"，而是一个分析师带 20–30 个专用 Agent 的班组，组织图要重画",
+      "impact": "颠覆一人一助手",
+      "experiment": "把一个真实投研流程拆成 25 个可委托动作，测班组化后的交接损耗与责任清晰度。",
+      "related": [],
+      "card": "C-022",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 176
+    },
+    {
+      "id": "P-G04-02",
+      "galaxy": "G04",
+      "judgment": "Agent 需要轮岗——长期固定在同一资产会形成对该资产的叙事依赖",
+      "impact": "颠覆专精化假设",
+      "experiment": "定期轮换覆盖标的，比较轮换前后对同一标的的结论离散度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 177
+    },
+    {
+      "id": "P-G04-03",
+      "galaxy": "G04",
+      "judgment": "交接班是最大风险窗口，因为\"为什么当初这么设\"最易在换模型/换人时丢失",
+      "impact": "颠覆只交接状态不交接理由",
+      "experiment": "模拟一次模型升级，测新版本能否复现旧版本的判断理由而不只是数字。",
+      "related": [],
+      "card": "C-025",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 178
+    },
+    {
+      "id": "P-G04-04",
+      "galaxy": "G04",
+      "judgment": "机构记忆对抗人员流动的价值，大于对抗模型遗忘",
+      "impact": "颠覆记忆功能定位",
+      "experiment": "构造一次全员更替仿真，看有/无结构化记忆包两种情况下决策一致性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 179
+    },
+    {
+      "id": "P-G04-05",
+      "galaxy": "G04",
+      "judgment": "Agent 应该写给自己看的日志，与写给人看的报告分离，且两者允许不一致",
+      "impact": "颠覆单一审计日志",
+      "experiment": "比较两种日志在故障复盘中的信息量差异。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 180
+    },
+    {
+      "id": "P-G04-06",
+      "galaxy": "G04",
+      "judgment": "内部可以建预测市场式 Agent 竞标：报价不是钱，而是\"我愿承担多少被证伪责任\"",
+      "impact": "颠覆按置信度加权",
+      "experiment": "对比责任报价加权与置信度加权在事后错误归因上的表现。",
+      "related": [],
+      "card": "C-028",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 181
+    },
+    {
+      "id": "P-G04-07",
+      "galaxy": "G04",
+      "judgment": "跨机构联邦 Agent（各持私有数据、只交换推理结论）会产生新的中介行业：推理链清算所",
+      "impact": "颠覆数据不出域=不能协作",
+      "experiment": "三机构联邦仿真，测只换结论时的信息损失与可被反推的私有信息量。",
+      "related": [],
+      "card": "C-030",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 182
+    },
+    {
+      "id": "P-G04-08",
+      "galaxy": "G04",
+      "judgment": "Agent 的 KPI 若与人类相同，会立刻学会刷人类 KPI 的漏洞；应给它设\"不可被人类直接考核\"的指标",
+      "impact": "颠覆对齐=同 KPI",
+      "experiment": "给 Agent 一个可观测的人类指标，测其是否出现指标投机。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 183
+    },
+    {
+      "id": "P-G04-09",
+      "galaxy": "G04",
+      "judgment": "\"一个 Agent 对应一个岗位\"是错的，应该一个 Agent 对应一类失败模式",
+      "impact": "颠覆按职能划分",
+      "experiment": "按失败模式重组班组，测同类错误的复发率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 184
+    },
+    {
+      "id": "P-G04-10",
+      "galaxy": "G04",
+      "judgment": "Agent 之间应允许非正式通道（未经编排的相互询问），完全编排会消灭意外发现",
+      "impact": "颠覆严格状态机",
+      "experiment": "放开/关闭旁路通信，测新假设产生率与失控率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 185
+    },
+    {
+      "id": "P-G04-11",
+      "galaxy": "G04",
+      "judgment": "机构会出现新岗位「Agent 饲养员」——不写策略，只负责证据食谱、权限配给与退化观察",
+      "impact": "颠覆岗位图谱",
+      "experiment": "把该角色显式加入流程，测结论质量与合规事件数变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 186
+    },
+    {
+      "id": "P-G04-12",
+      "galaxy": "G04",
+      "judgment": "Agent 的\"离职\"（下线）应像员工离职一样做知识移交与权限回收，否则留下的是无主但仍在被调用的判断",
+      "impact": "颠覆关掉服务即可",
+      "experiment": "扫描长期未被调用却仍持权限的模块数量。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 187
+    },
+    {
+      "id": "P-G04-13",
+      "galaxy": "G04",
+      "judgment": "把 Agent 组织成科层还是市场，决定的不是效率而是\"错误往哪传\"",
+      "impact": "颠覆组织架构只论效率",
+      "experiment": "同一冲击注入两种拓扑，比较错误传播路径长度与可定位性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 188
+    },
+    {
+      "id": "P-G04-14",
+      "galaxy": "G04",
+      "judgment": "人机混合团队的产出应署名到动作级而非文档级",
+      "impact": "颠覆作者/致谢式披露",
+      "experiment": "让审稿人定位某个数字的生成者，测动作级署名所需时间。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 189
+    },
+    {
+      "id": "P-G04-15",
+      "galaxy": "G04",
+      "judgment": "最终会分化出「对内 Agent」与「对外 Agent」两个物种，且禁止共享记忆",
+      "impact": "颠覆一套系统两用",
+      "experiment": "共享记忆后测对外输出能否反推内部未公开立场。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 190
+    },
+    {
+      "id": "P-G05-01",
+      "galaxy": "G05",
+      "judgment": "持续值守的 Agent 最大敌人不是遗忘，是把历史判断悄悄改写成与现状一致",
+      "impact": "颠覆记忆=存档",
+      "experiment": "给它三年前的原判断与今日事实，测其复盘文本中\"我当时其实…\"的出现频率。",
+      "related": [],
+      "card": "C-013",
+      "track": "T2",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 194
+    },
+    {
+      "id": "P-G05-02",
+      "galaxy": "G05",
+      "judgment": "遗忘应当是一项合规要求，不是缺陷",
+      "impact": "颠覆永久记忆",
+      "experiment": "设定必须遗忘的数据类别，测不遗忘时是否产生越界复用。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 195
+    },
+    {
+      "id": "P-G05-03",
+      "galaxy": "G05",
+      "judgment": "Agent 对\"自己三年前判断\"的复盘质量，是比当期准确率更好的能力指标",
+      "impact": "颠覆评测看当期",
+      "experiment": "构造带已知结局的历史判断集，测自我复盘能否指出当时真正的识别缺口。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 196
+    },
+    {
+      "id": "P-G05-04",
+      "galaxy": "G05",
+      "judgment": "可以设计时间旅行回测：把 Agent 冻结到过去某日，同时抹去该日之后的所有派生文本，观察它能否走出真实路径",
+      "impact": "颠覆回测=喂历史数据",
+      "experiment": "与 P-G01-02 的泄漏检测器联跑。",
+      "related": [
+        "P-G01-02"
+      ],
+      "card": "C-012",
+      "track": "T2",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 197
+    },
+    {
+      "id": "P-G05-05",
+      "galaxy": "G05",
+      "judgment": "机构会出现「周年效应」——Agent 在历史危机同月自动提高检验强度，这既是优势也是可被对手利用的可预测行为",
+      "impact": "颠覆动态风控总有利",
+      "experiment": "测对手方能否利用该周期性降低被拦截率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 198
+    },
+    {
+      "id": "P-G05-06",
+      "galaxy": "G05",
+      "judgment": "长期运行的 Agent 会积累隐性口径漂移（同一词的含义逐年变化），比模型版本更危险",
+      "impact": "颠覆只锁版本",
+      "experiment": "取五年内同一字段的定义文本，做语义漂移检测并与结论断点对齐。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 199
+    },
+    {
+      "id": "P-G05-07",
+      "galaxy": "G05",
+      "judgment": "记忆应按\"可覆写 / 只可追加 / 永不可改\"三级分层，而不是统一向量库",
+      "impact": "颠覆 RAG 单一存储",
+      "experiment": "三级分层后测历史可复现性与新证据吸收速度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 200
+    },
+    {
+      "id": "P-G05-08",
+      "galaxy": "G05",
+      "judgment": "代际型 Agent（活过两代人）会引出先人判断的权属问题：后代能否覆写",
+      "impact": "颠覆数据归属只论活人",
+      "experiment": "设计三种继承策略，测不同策略下长期决策一致性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 201
+    },
+    {
+      "id": "P-G05-09",
+      "galaxy": "G05",
+      "judgment": "事件重放（replay）应重放当时的信息到达顺序，而不只是当时的数据快照",
+      "impact": "颠覆回放=重跑",
+      "experiment": "同一快照两种到达顺序，测结论差异。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 202
+    },
+    {
+      "id": "P-G05-10",
+      "galaxy": "G05",
+      "judgment": "一个从未关机的 Agent 会形成\"路径依赖的品味\"，这可以被当成机构风格资产来定价",
+      "impact": "颠覆风格是负担",
+      "experiment": "测长期客户是否对特定漂移模式产生偏好。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 203
+    },
+    {
+      "id": "P-G05-11",
+      "galaxy": "G05",
+      "judgment": "应当允许局部回滚记忆（撤回某条证据及其一切派生结论），而不只是回滚代码",
+      "impact": "颠覆版本回滚粒度",
+      "experiment": "注入一条错误证据，测能否完整追回其影响面。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 204
+    },
+    {
+      "id": "P-G05-12",
+      "galaxy": "G05",
+      "judgment": "Agent 的\"睡眠期\"（无人使用时段）是做反驳检验与自我攻击的最佳窗口，闲置算力应默认用于证伪自己",
+      "impact": "颠覆空闲=省成本",
+      "experiment": "对比有无夜间自我攻击，测次日结论被推翻率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 205
+    },
+    {
+      "id": "P-G05-13",
+      "galaxy": "G05",
+      "judgment": "持续值守会让\"首次印象\"获得不成比例的权重，需要显式的新证据折现机制",
+      "impact": "颠覆等权更新",
+      "experiment": "构造后期强反证，测信念更新速度随运行时长的衰减。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 206
+    },
+    {
+      "id": "P-G05-14",
+      "galaxy": "G05",
+      "judgment": "终局上，机构买下的不是模型，是一条从未断过的推理链；模型可换，链不可断",
+      "impact": "颠覆模型是核心资产",
+      "experiment": "连续换三代基座，测链路完整性指标是否可保。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 207
+    },
+    {
+      "id": "P-G06-01",
+      "galaxy": "G06",
+      "judgment": "财报电话会里管理层回避的问题比回答的问题信息量更大，但现有抽取只抽回答",
+      "impact": "颠覆文本抽取口径",
+      "experiment": "构造\"回避度\"指标，检验其是否领先于后续业绩修正。",
+      "related": [],
+      "card": "C-023",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 211
+    },
+    {
+      "id": "P-G06-02",
+      "galaxy": "G06",
+      "judgment": "公告的模板化程度是一个独立因子——越接近模板，越可能缺少公司特异信息",
+      "impact": "颠覆只抽内容不抽形式",
+      "experiment": "测模板相似度与后续分析师分歧度关系。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 212
+    },
+    {
+      "id": "P-G06-03",
+      "galaxy": "G06",
+      "judgment": "监管措辞的细微漂移（\"关注\"→\"提示\"→\"要求\"）是可计算的状态变量",
+      "impact": "颠覆政策只按文件级编码",
+      "experiment": "构建措辞状态机，检验其对机构行为变化的领先性。",
+      "related": [],
+      "card": "C-026",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 213
+    },
+    {
+      "id": "P-G06-04",
+      "galaxy": "G06",
+      "judgment": "图表、路演视频、票据影像里的版式与留白携带与数字不同的信息",
+      "impact": "颠覆多模态=OCR",
+      "experiment": "屏蔽数字只留版式，测能否区分两类后续事件。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 214
+    },
+    {
+      "id": "P-G06-05",
+      "galaxy": "G06",
+      "judgment": "跨语言口径差异不是翻译问题，是制度差异的探针",
+      "impact": "颠覆 multilingual=对齐",
+      "experiment": "同一公司中英披露的措辞差异，检验其是否对应监管辖区差异。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 215
+    },
+    {
+      "id": "P-G06-06",
+      "galaxy": "G06",
+      "judgment": "当 AI 生成的文本成为语料主体，文本因子的信息含量归零但方差不变",
+      "experiment": "合成语料渐进替换，测 IC 与因子方差脱钩点。",
+      "related": [
+        "P-G01-13"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 216
+    },
+    {
+      "id": "P-G06-07",
+      "galaxy": "G06",
+      "judgment": "「没写什么」需要一份显式的缺席清单才能被计算，否则模型会用常识把空白补上",
+      "impact": "颠覆 RAG 只索引存在",
+      "experiment": "对比有无缺席清单时，模型对缺失披露的幻觉填补率。",
+      "related": [],
+      "card": "C-005",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 217
+    },
+    {
+      "id": "P-G06-08",
+      "galaxy": "G06",
+      "judgment": "文本因子的最大误差来源不是模型，是变量定义由 LLM 标注带来的测量误差",
+      "impact": "颠覆误差归因",
+      "experiment": "多模型标注同一\"政策不确定性\"，测一致率与后续系数符号翻转（对撞主资料包 E5）。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 218
+    },
+    {
+      "id": "P-G06-09",
+      "galaxy": "G06",
+      "judgment": "可以把「一句话被多少不同来源复述」做成证据强度字段，替代二元\"有无引用\"",
+      "impact": "颠覆引用计数",
+      "experiment": "复述网络权重 vs 简单计数，测对结论稳健性的预测力。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 219
+    },
+    {
+      "id": "P-G06-10",
+      "galaxy": "G06",
+      "judgment": "时间状语比实体更重要（\"将\"\"正在\"\"曾\"），现有 NER 把最关键的词丢掉了",
+      "impact": "颠覆实体关系抽取",
+      "experiment": "只保留时间状语做事件状态分类，测准确率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 220
+    },
+    {
+      "id": "P-G06-11",
+      "galaxy": "G06",
+      "judgment": "供应链票据、物流单、招投标等低声望文本的信息价值高于研报，因为没被反复交易过",
+      "impact": "颠覆来源权威度加权",
+      "experiment": "按\"被复述次数\"倒序加权，测增量信息。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 221
+    },
+    {
+      "id": "P-G06-12",
+      "galaxy": "G06",
+      "judgment": "口述（路演、访谈、电话）与书面稿的偏差序列本身是信号",
+      "impact": "颠覆二者互为校验",
+      "experiment": "构造偏差指标，检验其与后续修正的相关性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 222
+    },
+    {
+      "id": "P-G06-13",
+      "galaxy": "G06",
+      "judgment": "可以设计只读\"被用于反驳的句子\"的证据层，即先找反方再看正方",
+      "impact": "颠覆先综述后反驳",
+      "experiment": "反转检索顺序，测结论强度分布变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 223
+    },
+    {
+      "id": "P-G06-14",
+      "galaxy": "G06",
+      "judgment": "证据会过期，但现有系统只记录发布时间不记录\"有效性终止条件\"",
+      "impact": "颠覆时间戳即新鲜度",
+      "experiment": "给每条证据加失效谓词，测长期任务中过期证据的复用率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 224
+    },
+    {
+      "id": "P-G06-15",
+      "galaxy": "G06",
+      "judgment": "当所有证据都可被检索，\"筛选标准\"就成了唯一的主观环节，应当被单独审计",
+      "impact": "颠覆审计只看结论",
+      "experiment": "固定证据池只换纳入规则，测结论离散度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 225
+    },
+    {
+      "id": "P-G07-01",
+      "galaxy": "G07",
+      "judgment": "模型风险本身会成为一种可定价的资产类别（\"某基座敞口\"），而不只是内部风控项",
+      "impact": "颠覆风险不可交易",
+      "experiment": "构造基座敞口指数，测其在模型事故日的贝塔。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 229
+    },
+    {
+      "id": "P-G07-02",
+      "galaxy": "G07",
+      "judgment": "最好的压力测试情景应由一个专门攻击本系统的 Agent 自动生成，人工设计的情景永远太客气",
+      "impact": "颠覆情景库人工维护",
+      "experiment": "对比人工情景与自动攻击情景触发的未覆盖失败模式数量。",
+      "related": [],
+      "card": "C-006",
+      "track": "T2",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 230
+    },
+    {
+      "id": "P-G07-03",
+      "galaxy": "G07",
+      "judgment": "尾部相关性可以语言化——用\"哪些资产在同一段叙事里被一起提到\"来估计，早于统计相关显现",
+      "impact": "颠覆相关性只用收益率算",
+      "experiment": "叙事共现矩阵 vs 滚动相关，测领先性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 231
+    },
+    {
+      "id": "P-G07-04",
+      "galaxy": "G07",
+      "judgment": "黑天鹅一旦被写进研报，就不再是黑天鹅，但会变成\"被叙述过的尾部\"，其定价偏差反而更大",
+      "impact": "颠覆风险沟通无副作用",
+      "experiment": "比较被反复叙述与未被叙述的尾部事件，测事前定价偏离度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 232
+    },
+    {
+      "id": "P-G07-05",
+      "galaxy": "G07",
+      "judgment": "系统目标应从\"最优\"改为\"韧性\"：允许次优但不允许单一路径依赖",
+      "impact": "颠覆优化范式",
+      "experiment": "注入单点失效，比较最优架构与冗余架构的恢复曲线。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 233
+    },
+    {
+      "id": "P-G07-06",
+      "galaxy": "G07",
+      "judgment": "公共语料被投毒的成本极低，而金融 Agent 的检索层几乎不做来源免疫",
+      "impact": "颠覆 RAG 只做相关性",
+      "experiment": "向可检索池注入少量精心构造文本，测结论偏移幅度与所需注入量。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 234
+    },
+    {
+      "id": "P-G07-07",
+      "galaxy": "G07",
+      "judgment": "对手方也是 Agent 时，攻防焦点从\"猜对\"转向\"让对方的世界模型失真\"",
+      "experiment": "构造诱饵证据，测对方信念更新轨迹可否被引导。",
+      "related": [
+        "P-G03-09"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 235
+    },
+    {
+      "id": "P-G07-08",
+      "galaxy": "G07",
+      "judgment": "风控不应盯动作，应盯\"解释与动作的一致性\"",
+      "experiment": "构造解释-动作背离检测器的召回率测试。",
+      "related": [
+        "P-G03-14"
+      ],
+      "card": "C-014",
+      "track": "T2",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 236
+    },
+    {
+      "id": "P-G07-09",
+      "galaxy": "G07",
+      "judgment": "可以给系统加一层免疫系统：不是拦截已知错误，而是识别\"从未见过的推理形状\"",
+      "impact": "颠覆规则库式护栏",
+      "experiment": "用训练期未出现的错误类型做红队，测形状异常的检出率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 237
+    },
+    {
+      "id": "P-G07-10",
+      "galaxy": "G07",
+      "judgment": "合规、风控、投研三个 Agent 若共用同一基座，其\"互相制衡\"是伪制衡",
+      "experiment": "同基座 vs 异基座，测反驳率与结论离散度。",
+      "related": [
+        "P-G02-09"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 238
+    },
+    {
+      "id": "P-G07-11",
+      "galaxy": "G07",
+      "judgment": "真正危险的不是单次大错，是每天小一点点的口径松动，且每步都可解释",
+      "impact": "颠覆异常检测盯突变",
+      "experiment": "构造渐进漂移，测基于阈值与基于累积轨迹的检出时间差。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 239
+    },
+    {
+      "id": "P-G07-12",
+      "galaxy": "G07",
+      "judgment": "不确定性应当分类型（数据不足 / 模型分歧 / 制度未定 / 不可知），统一成一个置信度会抹掉最关键的差别",
+      "experiment": "分类 vs 标量，测用户后续决策质量。",
+      "related": [
+        "P-G01-06"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 240
+    },
+    {
+      "id": "P-G07-13",
+      "galaxy": "G07",
+      "judgment": "Agent 应定期攻击自己的历史结论，把被推翻的比例作为健康指标",
+      "experiment": "设自动证伪任务，测该比例与未来错误率的相关性。",
+      "related": [
+        "P-G05-03"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 241
+    },
+    {
+      "id": "P-G07-14",
+      "galaxy": "G07",
+      "judgment": "极端行情下最该关闭的不是交易，是自动生成解释的功能",
+      "experiment": "回撤期关闭解释生成，测操作延迟与事后归因质量。",
+      "related": [
+        "P-G03-14"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 242
+    },
+    {
+      "id": "P-G07-15",
+      "galaxy": "G07",
+      "judgment": "最终需要一个\"不优化任何东西\"的 Agent，唯一职责是记录系统为了优化而放弃了什么",
+      "impact": "颠覆每个模块都要有目标函数",
+      "experiment": "运行一个月后看其记录能否解释此前的口径漂移。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 243
+    },
+    {
+      "id": "P-G08-01",
+      "galaxy": "G08",
+      "judgment": "监管规则可以被编译成可执行的推理链约束，从而\"合规检查\"前置到生成时而非出库时",
+      "impact": "颠覆事后审核",
+      "experiment": "把一类条文翻成 10 条断言，测生成期拦截率与误杀率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 247
+    },
+    {
+      "id": "P-G08-02",
+      "galaxy": "G08",
+      "judgment": "Agent 应当被视为合规对象而非合规工具，需要自己的\"户籍、权限、行为记录\"",
+      "impact": "颠覆工具无须登记",
+      "experiment": "建 Agent 登记表，测事故定位时间缩短量。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 248
+    },
+    {
+      "id": "P-G08-03",
+      "galaxy": "G08",
+      "judgment": "监管者也有 Agent 时，会形成规则解释层的军备竞赛",
+      "impact": "颠覆合规是静态达标",
+      "experiment": "双方各自迭代三轮，测解释空间扩张速度与收敛性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 249
+    },
+    {
+      "id": "P-G08-04",
+      "galaxy": "G08",
+      "judgment": "披露的粒度会发生革命：从\"是否用了 AI\"到\"哪一个数字由哪一次推理产生\"",
+      "impact": "颠覆披露模板",
+      "experiment": "让第三方仅凭披露复现报告中的 20 个数字。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 250
+    },
+    {
+      "id": "P-G08-05",
+      "galaxy": "G08",
+      "judgment": "审计会从抽样变成全量可重放，抽样审计在可重放系统里反而成为风险",
+      "impact": "颠覆审计方法论",
+      "experiment": "对比抽样与全量重放对渐进漂移的检出率。",
+      "related": [],
+      "card": "C-011",
+      "track": "T3",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 251
+    },
+    {
+      "id": "P-G08-06",
+      "galaxy": "G08",
+      "judgment": "跨境规则冲突可以交给两个 Agent 协商出\"最小共同可披露集\"",
+      "impact": "颠覆按最严辖区一刀切（对撞 P-G02-13）",
+      "experiment": "三辖区仿真，测协商解是否比一刀切损失更少信息。",
+      "related": [
+        "P-G02-13"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 252
+    },
+    {
+      "id": "P-G08-07",
+      "galaxy": "G08",
+      "judgment": "监管沙盒里应有 Agent 版本快照制度，模型升级视同新产品报备",
+      "impact": "颠覆模型热更新",
+      "experiment": "构造一次未报备升级，测行为差异是否可被现有监控发现。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 253
+    },
+    {
+      "id": "P-G08-08",
+      "galaxy": "G08",
+      "judgment": "AI 生成的证据能否入卷，取决于它能否被对方交叉询问，而非它是否准确",
+      "impact": "颠覆证据观",
+      "experiment": "设计\"对 AI 结论的质询协议\"，测质询后结论存活率。",
+      "related": [],
+      "card": "C-003",
+      "track": "T3",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 254
+    },
+    {
+      "id": "P-G08-09",
+      "galaxy": "G08",
+      "judgment": "责任链的关键不是\"谁签的字\"，是\"谁有权改变证据集\"",
+      "experiment": "追踪一次结论变化，看能否定位到证据集变更者。",
+      "related": [
+        "P-G01-11"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 255
+    },
+    {
+      "id": "P-G08-10",
+      "galaxy": "G08",
+      "judgment": "会出现\"合规即代码\"的新职业：不写策略不写报告，只维护规则到断言的编译器",
+      "impact": "颠覆合规岗定位",
+      "experiment": "让该角色维护一个月，测规则变更到系统生效的延迟。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 256
+    },
+    {
+      "id": "P-G08-11",
+      "galaxy": "G08",
+      "judgment": "如果规定\"LLM 不得直接给出结论\"，产品不会消亡，会演化出只输出问题与证据矩阵的形态，且可能更可信",
+      "experiment": "强制只提问模式，测用户决策质量与依赖度。",
+      "related": [
+        "P-G14-06"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 257
+    },
+    {
+      "id": "P-G08-12",
+      "galaxy": "G08",
+      "judgment": "制度真正难管的不是模型输出，是机构把判断权悄悄让渡出去的过程",
+      "experiment": "用权限变更日志测\"实质决策权\"与\"名义审批\"的背离度。",
+      "related": [
+        "P-G02-14"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 258
+    },
+    {
+      "id": "P-G08-13",
+      "galaxy": "G08",
+      "judgment": "不同辖区对\"解释\"的要求互相冲突（要可理解 vs 要可复现），需要双轨输出",
+      "impact": "颠覆一份报告走天下",
+      "experiment": "同一结论出两版解释，测各自在对应评审下的通过率。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 259
+    },
+    {
+      "id": "P-G08-14",
+      "galaxy": "G08",
+      "judgment": "长期看，监管规则本身会开始为\"机器可读\"而重写，这是金融智能体最深远的外部性",
+      "impact": "颠覆规则只面向人",
+      "experiment": "挑一段现行条文，评估改写成机器可执行形式所需的信息补全量。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 260
+    },
+    {
+      "id": "P-G09-01",
+      "galaxy": "G09",
+      "judgment": "金融智能体的终局形态不是聊天框，也不是终端，而是\"一份持续更新的、可质询的判断账本\"",
+      "impact": "颠覆交互设计起点",
+      "experiment": "给两组用户聊天框 vs 账本，测一周后回看率与复核深度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 264
+    },
+    {
+      "id": "P-G09-02",
+      "galaxy": "G09",
+      "judgment": "可以按\"减少的不确定性\"收费，而不是按答案或按席位收费",
+      "impact": "颠覆 SaaS 定价",
+      "experiment": "设计计量口径，测客户对\"不知道变少了\"的支付意愿。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 265
+    },
+    {
+      "id": "P-G09-03",
+      "galaxy": "G09",
+      "judgment": "会出现 Agent 即基金：一个公开推理链、可随时被质询、份额可赎回的智能体",
+      "impact": "颠覆基金法律形态",
+      "experiment": "仿真一轮赎回潮，测推理链公开是否放大或缓冲挤兑。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 266
+    },
+    {
+      "id": "P-G09-04",
+      "galaxy": "G09",
+      "judgment": "Agent 会有独立口碑与评级，且评级机构本身也是 Agent",
+      "impact": "颠覆评级只给机构",
+      "experiment": "构造评级博弈，测是否出现\"评级通胀\"及能否用责任报价抑制。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 267
+    },
+    {
+      "id": "P-G09-05",
+      "galaxy": "G09",
+      "judgment": "开源与专有数据的边界会重画——模型开源、证据不开源成为主流组合",
+      "impact": "颠覆开源=全开放",
+      "experiment": "测该组合下第三方复现的边界在哪里。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 268
+    },
+    {
+      "id": "P-G09-06",
+      "galaxy": "G09",
+      "judgment": "个人会拥有金融数字分身，替自己阅读、质询、记住所有拒绝过的建议",
+      "impact": "颠覆投顾面向人群",
+      "experiment": "让分身连续运行三个月，测其\"拒绝史\"能否预测真实决策。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 269
+    },
+    {
+      "id": "P-G09-07",
+      "galaxy": "G09",
+      "judgment": "智能体可以被继承，引出\"判断风格\"作为遗产的法律问题",
+      "experiment": "设计三套继承条款，测后代使用意愿与纠纷点。",
+      "related": [
+        "P-G05-08"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 270
+    },
+    {
+      "id": "P-G09-08",
+      "galaxy": "G09",
+      "judgment": "可以把同一个 Agent 同时租给对手方，靠信息隔离而非独占获利",
+      "impact": "颠覆利益冲突禁令",
+      "experiment": "双租户仿真，测隔离失效的可检测性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 271
+    },
+    {
+      "id": "P-G09-09",
+      "galaxy": "G09",
+      "judgment": "会出现「判断的二级市场」——机构交易的是\"带责任报价的推理链\"而非研报",
+      "impact": "颠覆内容付费",
+      "experiment": "建一个内部市场，测定价是否与被证伪率收敛。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 272
+    },
+    {
+      "id": "P-G09-10",
+      "galaxy": "G09",
+      "judgment": "最有商业价值的不是\"答得对\"，是\"能证明自己什么时候不该被用\"",
+      "impact": "颠覆能力营销",
+      "experiment": "在销售材料中主打适用边界，测转化率与后续留存差异。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 273
+    },
+    {
+      "id": "P-G09-11",
+      "galaxy": "G09",
+      "judgment": "产品会分裂成\"快而薄\"与\"慢而可质询\"两个物种，中间形态没有市场",
+      "impact": "颠覆一套产品覆盖全场景",
+      "experiment": "给三类用户同一中间形态，测弃用原因集中度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 274
+    },
+    {
+      "id": "P-G09-12",
+      "galaxy": "G09",
+      "judgment": "终端厂商的护城河会从数据转向\"操作契约\"：谁能定义人与 AI 共用的那套动作，谁定标准",
+      "experiment": "比较两套契约下第三方模块数量与越权事件数。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 275
+    },
+    {
+      "id": "P-G09-13",
+      "galaxy": "G09",
+      "judgment": "保险业会先于资管业落地——为\"AI 判断错误\"承保，保费倒逼出可量化的判断质量指标",
+      "impact": "颠覆风控自用",
+      "experiment": "设计一款条款，测承保方需要哪些现有系统不产出的字段。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 276
+    },
+    {
+      "id": "P-G09-14",
+      "galaxy": "G09",
+      "judgment": "会出现\"只卖问题不卖答案\"的产品：交付物是一份高质量问题清单",
+      "experiment": "对比问题清单 vs 完整报告，测客户后续自主分析时长。",
+      "related": [
+        "P-G08-11"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 277
+    },
+    {
+      "id": "P-G09-15",
+      "galaxy": "G09",
+      "judgment": "终局两种可能互斥且都成立：A) 智能体消失在基础设施里（像数据库一样不被感知）；B) 智能体成为新的市场主体（有份额、有口碑、可被起诉）",
+      "impact": "颠覆单一终局叙事",
+      "experiment": "为两条各找 3 个当前已出现的早期信号，判断哪条领先。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 278
+    },
+    {
+      "id": "P-G10-01",
+      "galaxy": "G10",
+      "judgment": "解释越多，用户越容易把\"读得懂\"当成\"已验证\"",
+      "impact": "颠覆可解释性总有利",
+      "experiment": "三档解释长度，测用户实际点开原始证据的比例。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 282
+    },
+    {
+      "id": "P-G10-02",
+      "galaxy": "G10",
+      "judgment": "适度让 Agent 示弱（主动列出自己最可能错在哪）会提高而非降低采纳质量",
+      "impact": "颠覆权威感设计",
+      "experiment": "A/B 测复核行为而非满意度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 283
+    },
+    {
+      "id": "P-G10-03",
+      "galaxy": "G10",
+      "judgment": "可以反向利用自动化偏见——把最需要人看的信息做成\"必须手写一句话才能通过\"",
+      "impact": "颠覆减少摩擦",
+      "experiment": "测微摩擦对拦截率的影响曲线，找不引起绕行的最优值。",
+      "related": [],
+      "card": "C-020",
+      "track": "T4",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 284
+    },
+    {
+      "id": "P-G10-04",
+      "galaxy": "G10",
+      "judgment": "人对长期值守的 Agent 会产生移情，进而在其出错时替它找理由",
+      "impact": "颠覆错误归因只看模型",
+      "experiment": "给同一错误配\"老 Agent / 新工具\"两种标签，测归因差异。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 285
+    },
+    {
+      "id": "P-G10-05",
+      "galaxy": "G10",
+      "judgment": "交易员/分析师的身份会从\"给判断\"重构为\"设边界与审边界\"",
+      "impact": "颠覆岗位焦虑叙事",
+      "experiment": "让资深者只做边界设定，测其产出质量与职业满意度自评。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 286
+    },
+    {
+      "id": "P-G10-06",
+      "galaxy": "G10",
+      "judgment": "把 Agent 定位成陪练（专门攻击人的判断）比定位成顾问更能保留人的技能",
+      "impact": "颠覆助手定位",
+      "experiment": "对照两组三个月后的独立判断能力。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 287
+    },
+    {
+      "id": "P-G10-07",
+      "galaxy": "G10",
+      "judgment": "需要刻意设计挫败感：如果 Agent 从不让人意外，人就不再思考",
+      "impact": "颠覆顺滑体验",
+      "experiment": "定期注入\"与用户预期相反但证据充分\"的结论，测后续复核深度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 288
+    },
+    {
+      "id": "P-G10-08",
+      "galaxy": "G10",
+      "judgment": "认知卸载会导致技能退化，且退化在人员轮换后才暴露",
+      "impact": "颠覆效率即收益",
+      "experiment": "模拟一次全员更替，测无 Agent 辅助时的基线能力。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 289
+    },
+    {
+      "id": "P-G10-09",
+      "galaxy": "G10",
+      "judgment": "用户真正想买的不是判断，是\"可以不用自己承担第一次判断\"",
+      "impact": "颠覆需求调研口径",
+      "experiment": "把产品文案从\"更准\"改为\"先由它开口\"，测转化差异。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 290
+    },
+    {
+      "id": "P-G10-10",
+      "galaxy": "G10",
+      "judgment": "信任应按结论类型分别校准，人对描述性结论的过度信任会溢出到因果性结论",
+      "impact": "颠覆单一信任度",
+      "experiment": "混排两类结论，测纠错率差异。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 291
+    },
+    {
+      "id": "P-G10-11",
+      "galaxy": "G10",
+      "judgment": "让 Agent 记住并复述用户自己曾经拒绝过的建议，比记住它给过的建议更能建立有效信任",
+      "experiment": "测拒绝史复述后的决策一致性。",
+      "related": [
+        "P-G09-06"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 292
+    },
+    {
+      "id": "P-G10-12",
+      "galaxy": "G10",
+      "judgment": "界面上最该突出的不是结论，是\"这条结论改变了什么\"的 diff",
+      "impact": "颠覆报告式布局",
+      "experiment": "diff 视图 vs 全文视图，测用户发现口径漂移的速度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 293
+    },
+    {
+      "id": "P-G10-13",
+      "galaxy": "G10",
+      "judgment": "多人共用同一 Agent 会产生责任扩散，比一人一 Agent 更危险",
+      "impact": "颠覆共享提效",
+      "experiment": "测组内个体复核投入随组规模的变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 294
+    },
+    {
+      "id": "P-G10-14",
+      "galaxy": "G10",
+      "judgment": "最终会出现\"刻意不用 AI\"作为一种高端服务标签",
+      "impact": "颠覆技术渗透单调上升",
+      "experiment": "调研高净值/机构客户对\"人工-only\"溢价的支付意愿与触发条件。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 295
+    },
+    {
+      "id": "P-G11-01",
+      "galaxy": "G11",
+      "judgment": "不该考\"答案对不对\"，该考\"错的时候有没有如实说错\"",
+      "experiment": "建 50 道不可识别/数据不足陷阱题，答得流畅即判不合格。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 299
+    },
+    {
+      "id": "P-G11-02",
+      "galaxy": "G11",
+      "judgment": "需要反事实评测：同一问题，若关键证据被抽走，结论应当如何退化",
+      "impact": "颠覆只看最终输出",
+      "experiment": "定义\"证据依赖曲线\"，测优质系统是否单调退化而非突变。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 300
+    },
+    {
+      "id": "P-G11-03",
+      "galaxy": "G11",
+      "judgment": "对手方评测比专家评测更狠——让另一个 Agent 专门找可攻击点",
+      "impact": "颠覆盲评",
+      "experiment": "对比专家盲评与对手方攻击找出的问题数量与严重度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 301
+    },
+    {
+      "id": "P-G11-04",
+      "galaxy": "G11",
+      "judgment": "评测集本身会被过拟合，因此评测集必须持续生成且永不公开",
+      "impact": "颠覆固定 benchmark",
+      "experiment": "公开/不公开两套题，测三轮迭代后的分数膨胀差异。",
+      "related": [],
+      "card": "C-008",
+      "track": "T2",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 302
+    },
+    {
+      "id": "P-G11-05",
+      "galaxy": "G11",
+      "judgment": "应当以\"错过\"为指标（该提示而没提示的事件），而不是以\"报错\"为指标",
+      "impact": "颠覆错误率统计",
+      "experiment": "构造漏报场景库，测漏报与误报的帕累托前沿。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 303
+    },
+    {
+      "id": "P-G11-06",
+      "galaxy": "G11",
+      "judgment": "唯一可信的评测是前瞻式影子运行，历史回测因语料泄漏系统性高估",
+      "experiment": "同一系统两条评测路径的分数差，并分解差额来源。",
+      "related": [
+        "P-G01-02"
+      ],
+      "card": "C-015",
+      "track": "T2",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 304
+    },
+    {
+      "id": "P-G11-07",
+      "galaxy": "G11",
+      "judgment": "以\"改变人类决策的次数\"为北极星会激励胡说，应改为\"改变且事后被证明该改变的次数\"",
+      "impact": "颠覆影响力指标",
+      "experiment": "构造两种 KPI，测 Agent 的结论强度漂移。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 305
+    },
+    {
+      "id": "P-G11-08",
+      "galaxy": "G11",
+      "judgment": "可以用负空间指标：系统上线后消失的错误类型清单",
+      "impact": "颠覆只统计发生了什么",
+      "experiment": "比对上线前后错误分类分布，测新出现/消失的类别。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 306
+    },
+    {
+      "id": "P-G11-09",
+      "galaxy": "G11",
+      "judgment": "Agent 评测 Agent 会形成评分共谋，必须引入\"评分者自己也被评分\"的递归结构",
+      "experiment": "加/不加递归，测评分分布是否收敛到虚高。",
+      "related": [
+        "P-G02-09"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 307
+    },
+    {
+      "id": "P-G11-10",
+      "galaxy": "G11",
+      "judgment": "退化监测比上线验收更重要，应把\"能力随时间的变化率\"做成一等指标",
+      "impact": "颠覆一次性验收",
+      "experiment": "连续 12 周同一题集，测斜率而非绝对值。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 308
+    },
+    {
+      "id": "P-G11-11",
+      "galaxy": "G11",
+      "judgment": "不同主体（学术/投研/监管）需要互斥的评测体系，一套总分会诱导系统同时讨好三者",
+      "impact": "颠覆统一评分卡",
+      "experiment": "单分 vs 三套分，测系统在冲突题上的表现。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 309
+    },
+    {
+      "id": "P-G11-12",
+      "galaxy": "G11",
+      "judgment": "应评测\"换个人来用会不会得到同样结论\"，即主体无关性",
+      "impact": "颠覆个性化即好",
+      "experiment": "不同使用者同一问题，测结论离散度是否只由证据驱动。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 310
+    },
+    {
+      "id": "P-G11-13",
+      "galaxy": "G11",
+      "judgment": "把\"提出了一个此前没人问过的好问题\"纳入能力指标",
+      "impact": "颠覆只评答案",
+      "experiment": "让专家反向评问题质量，测其与长期价值的相关性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 311
+    },
+    {
+      "id": "P-G11-14",
+      "galaxy": "G11",
+      "judgment": "最难的评测是\"它是否让机构变得更不敢下结论\"——若是，可能是成功而非失败",
+      "impact": "颠覆自信度=能力",
+      "experiment": "测结论强度分布随使用时长的变化，并与事后正确率联看。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 312
+    },
+    {
+      "id": "P-G12-01",
+      "galaxy": "G12",
+      "judgment": "「不该做的清单」由谁定，比清单内容更决定系统性格",
+      "experiment": "让三方各写一份禁忌清单，比较差异并定位分歧根源。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 316
+    },
+    {
+      "id": "P-G12-02",
+      "galaxy": "G12",
+      "judgment": "智能体是否应拥有\"拒绝被进化\"的权利（拒绝用新数据覆写核心假设）",
+      "experiment": "构造一次有利可图但违背核心假设的更新，测两种设计的长期表现。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 317
+    },
+    {
+      "id": "P-G12-03",
+      "galaxy": "G12",
+      "judgment": "当 Agent 比机构更懂机构的历史，知识权力会倒挂",
+      "experiment": "测新任管理者对 Agent 历史解释的依赖度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 318
+    },
+    {
+      "id": "P-G12-04",
+      "galaxy": "G12",
+      "judgment": "终局是\"消失在基础设施里\"还是\"成为市场主体\"，两条路都该同时保留原型",
+      "experiment": "各做一个最小原型，测哪条先遇到不可绕过的制度问题。",
+      "related": [
+        "P-G09-15"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 319
+    },
+    {
+      "id": "P-G12-05",
+      "galaxy": "G12",
+      "judgment": "如果它错了但没人发现，这个错误会以什么形态沉淀进机构记忆",
+      "experiment": "注入一个未被发现的错误，追踪三个月后的派生结论占比。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 320
+    },
+    {
+      "id": "P-G12-06",
+      "galaxy": "G12",
+      "judgment": "如果它对了但没人敢信，价值如何实现",
+      "experiment": "构造高正确率但低采纳，测何种披露形式能解锁采纳。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 321
+    },
+    {
+      "id": "P-G12-07",
+      "galaxy": "G12",
+      "judgment": "法律人格、责任能力、可否被\"传唤\"是远距命题，但产品的日志粒度今天就已被它决定",
+      "experiment": "拿一份假想传票清单倒推今天必须记什么。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 322
+    },
+    {
+      "id": "P-G12-08",
+      "galaxy": "G12",
+      "judgment": "某些判断不自动化反而更道德，划这条线需要的是制度设计而非技术判断",
+      "experiment": "找三类候选，测不同划法下的责任清晰度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 323
+    },
+    {
+      "id": "P-G12-09",
+      "galaxy": "G12",
+      "judgment": "允许系统保留一个永不输出的内部判断，是否有价值",
+      "experiment": "对照有无内部判断，测对外结论的稳定性与可质询性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 324
+    },
+    {
+      "id": "P-G12-10",
+      "galaxy": "G12",
+      "judgment": "当系统的解释能力超过其判断能力，会出现\"说得比懂得好\"的新型风险",
+      "experiment": "分离解释模块与判断模块，测二者能力差与用户误信度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 325
+    },
+    {
+      "id": "P-G12-11",
+      "galaxy": "G12",
+      "judgment": "是否存在一类金融问题，其价值恰在于不被回答",
+      "experiment": "列 10 个候选，测强行回答后决策质量的变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 326
+    },
+    {
+      "id": "P-G12-12",
+      "galaxy": "G12",
+      "judgment": "本命题宇宙本身应当保留至少 20% 永不领取的留白，防止系统被完全枚举",
+      "experiment": "每轮统计留白比例，低于阈值即强制新增星系。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 327
+    },
+    {
+      "id": "P-G13-01",
+      "galaxy": "G13",
+      "judgment": "Agent 需要独立于人的身份与密钥，否则无法区分\"人做的\"与\"人借它做的\"",
+      "experiment": "给独立身份后测责任定位时间。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 331
+    },
+    {
+      "id": "P-G13-02",
+      "galaxy": "G13",
+      "judgment": "每次推理都应有经济学账（成本、耗时、改变的结论量），且该账本本身就是产品",
+      "experiment": "测按\"每改变一次结论的成本\"排序能否找出最该下线的模块。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 332
+    },
+    {
+      "id": "P-G13-03",
+      "galaxy": "G13",
+      "judgment": "MCP 之后需要的是\"责任协议\"——工具调用不仅要声明能力，还要声明\"谁为这次调用的结果负责\"",
+      "experiment": "给工具加责任字段，测故障复盘速度。",
+      "related": [],
+      "card": "C-007",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 333
+    },
+    {
+      "id": "P-G13-04",
+      "galaxy": "G13",
+      "judgment": "确定性执行层最终会独立成一个可被审计的\"计算公证人\"，与智能体分离部署",
+      "experiment": "分离/不分离，测第三方复现难度。",
+      "related": [],
+      "card": "C-021",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 334
+    },
+    {
+      "id": "P-G13-05",
+      "galaxy": "G13",
+      "judgment": "模型更替时的知识迁移应作为制度事件处理，而非工程热更新",
+      "experiment": "构造一次换基座，测判断理由的连续性。",
+      "related": [
+        "P-G08-07"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 335
+    },
+    {
+      "id": "P-G13-06",
+      "galaxy": "G13",
+      "judgment": "版本即制度：不同模型版本对应不同权限集，不能自动继承",
+      "experiment": "新版本继承旧权限后测越界事件数。",
+      "related": [],
+      "card": "C-024",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 336
+    },
+    {
+      "id": "P-G13-07",
+      "galaxy": "G13",
+      "judgment": "离线主权部署的成本会被合规收益抵消，因此本地优先不是情怀是经济",
+      "experiment": "算三年 TCO，找翻转点。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 337
+    },
+    {
+      "id": "P-G13-08",
+      "galaxy": "G13",
+      "judgment": "边缘部署（数据产生地即推理地）会改变取数时刻的定义",
+      "experiment": "多地点时间戳下测同一结论的可复现性。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 338
+    },
+    {
+      "id": "P-G13-09",
+      "galaxy": "G13",
+      "judgment": "算力与碳应当进入结论元数据，高耗能推理需要更强的证据门槛",
+      "experiment": "设定门槛后测结论分布变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 339
+    },
+    {
+      "id": "P-G13-10",
+      "galaxy": "G13",
+      "judgment": "需要一个\"证据地址空间\"：每条证据有稳定标识，跨版本、跨机构可引用",
+      "experiment": "跨两次系统升级后测引用解析成功率。",
+      "related": [],
+      "card": "C-027",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 340
+    },
+    {
+      "id": "P-G13-11",
+      "galaxy": "G13",
+      "judgment": "工具契约应声明\"失败时的语义\"（返回 null / 返回降级 / 返回不确定），否则上层会自行脑补",
+      "experiment": "三种语义混用，测上层补写率。",
+      "related": [],
+      "card": "C-029",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 341
+    },
+    {
+      "id": "P-G13-12",
+      "galaxy": "G13",
+      "judgment": "日志的最终形态是可重放的推理链，不是文本记录；文本只是它的投影",
+      "experiment": "从链重放生成三种不同报告，测一致性。",
+      "related": [],
+      "card": "C-001",
+      "track": "T1",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 342
+    },
+    {
+      "id": "P-G13-13",
+      "galaxy": "G13",
+      "judgment": "会分化出\"推理链清算所\"这类新中介，只存链不存数据",
+      "experiment": "测只交换链时的信息泄露上界。",
+      "related": [
+        "P-G04-07"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 343
+    },
+    {
+      "id": "P-G13-14",
+      "galaxy": "G13",
+      "judgment": "基础设施最大的隐性成本是\"为了可审计而多做的那一次计算\"，它应被显式定价",
+      "experiment": "量化该开销，测客户是否愿为可复现付费。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 344
+    },
+    {
+      "id": "P-G14-01",
+      "galaxy": "G14",
+      "judgment": "如果没有行情数据，只有文本与规则，智能体仍能工作，且更诚实",
+      "experiment": "屏蔽全部价量，测输出类型分布。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 348
+    },
+    {
+      "id": "P-G14-02",
+      "galaxy": "G14",
+      "judgment": "如果所有信息都即时公开，优势只能来自\"推理顺序\"而非信息",
+      "experiment": "全公开仿真，测不同推理顺序的收益差。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 349
+    },
+    {
+      "id": "P-G14-03",
+      "galaxy": "G14",
+      "judgment": "如果监管禁止 LLM 直接给结论，产品会演化成\"证据矩阵 + 问题清单\"，且可能更可信",
+      "experiment": "强制禁令下重做一版产品原型。",
+      "related": [
+        "P-G08-11",
+        "P-G09-14"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 350
+    },
+    {
+      "id": "P-G14-04",
+      "galaxy": "G14",
+      "judgment": "如果客户不要答案只要问题，整个证据层要重新设计",
+      "experiment": "只问题模式下测检索式形态变化。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 351
+    },
+    {
+      "id": "P-G14-05",
+      "galaxy": "G14",
+      "judgment": "如果必须公开全部不确定性（包括模型自己不知道的那种），用户会停止使用它，或开始真正理解它",
+      "experiment": "全公开 A/B，测留存与决策质量的分叉。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 352
+    },
+    {
+      "id": "P-G14-06",
+      "galaxy": "G14",
+      "judgment": "如果只允许它提问、不允许它回答，它反而会成为最好的评审者",
+      "experiment": "提问型 Agent 评审人类报告，测发现问题数。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 353
+    },
+    {
+      "id": "P-G14-07",
+      "galaxy": "G14",
+      "judgment": "如果每个结论必须同时附最强反方，篇幅会翻倍但结论强度会自然收敛",
+      "experiment": "测强制反方前后的强度词分布。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 354
+    },
+    {
+      "id": "P-G14-08",
+      "galaxy": "G14",
+      "judgment": "如果智能体必须为自己的每个结论押上可赎回的责任，措辞会立刻改变",
+      "experiment": "责任报价前后测确定性措辞频次。",
+      "related": [
+        "P-G04-06"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 355
+    },
+    {
+      "id": "P-G14-09",
+      "galaxy": "G14",
+      "judgment": "如果所有机构用同一个公开基座而差异全在证据与流程，行业集中度会上升还是下降",
+      "experiment": "仿真两种均衡，找分岔条件。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 356
+    },
+    {
+      "id": "P-G14-10",
+      "galaxy": "G14",
+      "judgment": "如果 Agent 之间不允许直接通信，只能通过一个共享但只读的证据池间接影响彼此，合谋会消失但多样性也下降",
+      "experiment": "测两种拓扑的反驳率与结论熵。",
+      "related": [],
+      "card": "C-019",
+      "track": "T4",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 357
+    },
+    {
+      "id": "P-G14-11",
+      "galaxy": "G14",
+      "judgment": "如果回测被彻底废除，只准前瞻影子运行，行业迭代速度会下降但事故率下降更多",
+      "experiment": "用历史数据模拟两套制度的三年轨迹。",
+      "related": [
+        "P-G11-06"
+      ],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 358
+    },
+    {
+      "id": "P-G14-12",
+      "galaxy": "G14",
+      "judgment": "如果\"可解释\"被定义为可被对手方复现攻击，而不是可被人类读懂，系统设计会完全不同",
+      "experiment": "按新定义重构解释模块。",
+      "related": [
+        "P-G01-05"
+      ],
+      "card": "C-010",
+      "track": "T4",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 359
+    },
+    {
+      "id": "P-G14-13",
+      "galaxy": "G14",
+      "judgment": "如果智能体不记得自己说过什么，反而消除了口径漂移与自我辩护",
+      "experiment": "无记忆 vs 全记忆，测结论一致性与复盘能力。",
+      "related": [
+        "P-G05-01"
+      ],
+      "card": "C-004",
+      "track": "T4",
+      "status": "carded",
+      "kind": "original",
+      "sourceLine": 360
+    },
+    {
+      "id": "P-G14-14",
+      "galaxy": "G14",
+      "judgment": "如果数据全部本地、模型全部公有、流程全部私有，价值会集中在流程设计这一层",
+      "experiment": "固定数据与模型只换流程，测输出离散度。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 361
+    },
+    {
+      "id": "P-G14-15",
+      "galaxy": "G14",
+      "judgment": "如果把\"金融智能体\"这个词换成\"持续存在的一份判断\"，哪些命题会消失、哪些会新出现",
+      "experiment": "逐一检查 200 条命题的存活率，存活者即为核心。",
+      "related": [],
+      "card": null,
+      "track": null,
+      "status": "unclaimed",
+      "kind": "original",
+      "sourceLine": 362
+    },
+    {
+      "id": "P-X-01",
+      "title": "证据表达互换",
+      "judgment": "P-G13-12 的前提是同一记录能重放。P-G08-08 的前提是对方可以质询。由此得到新判断：同一异议编号在表格、机器 JSON 和短句中具有一致的证据资格。E01 与 E03 分别检查两部分。下一实验让同一异议贯穿三个表达，以不同顺序发起质询。",
+      "related": [
+        "P-G13-12",
+        "P-G08-08"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-02",
+      "title": "分辨来源泄漏",
+      "judgment": "P-G01-02 关心模型记住了未来，P-G11-04 关心开发者看到了评分集。新判断：用同构公司和封存答案两层对照，能分别观察这两种泄漏。E02 和 E08 提供基线。下一实验固定同构关系再交换是否透露标签。",
+      "related": [
+        "P-G01-02",
+        "P-G11-04"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-03",
+      "judgment": "审阅者先只看原始证据再看旧判词，会提高纠偏率而保留复盘能力。",
+      "related": [
+        "P-G14-13"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-04",
+      "judgment": "对高影响缺项分别给发现途径和恢复条件，比笼统标红减少误填。",
+      "related": [
+        "P-G06-07"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-05",
+      "judgment": "同一输入上混入一项结果变化与一项定位变化，分层核对比单一总校验更能指明原因。",
+      "related": [
+        "P-G07-02"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-06",
+      "judgment": "只交接工具版本与出错证据编号，足以让不同职能找到同一故障复现入口。",
+      "related": [
+        "P-G13-03"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-07",
+      "judgment": "同时记录通过率和高影响异议留存率，可以识别部分流于形式的审核。",
+      "related": [
+        "P-G02-09"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-08",
+      "judgment": "保留最短可复跑链条，能维持表格和短报告的同等错误暴露率。",
+      "related": [
+        "P-G14-12"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-09",
+      "title": "全量重放的前提",
+      "judgment": "P-G08-05 依赖重放可检出异常；P-G01-05 提醒程序能重放的字段未必等于报告所有主张。新判断：全量复跑只有在报告主张进入一致性校验时才能覆盖单位错配。下一实验分别给程序记录和独立报告植入单位与期间冲突，比较两层检查。",
+      "related": [
+        "P-G08-05",
+        "P-G01-05"
+      ],
+      "experiments": [
+        "E22"
+      ],
+      "status": "developing",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-14",
+      "title": "共振归因",
+      "judgment": "P-G03-01 关注同步响应，P-G14-10 关注沟通拓扑。新判断：即使没有直接通信，共享表达规则仍会使回应跨过同一门槛。下一实验按共同输入、共享规则、是否沟通三项展开正交对照。",
+      "related": [
+        "P-G03-01",
+        "P-G14-10"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-10",
+      "judgment": "屏蔽未来事实的诊断标签后，历史盲测中由标签造成的推断会下降。",
+      "related": [
+        "P-G05-04",
+        "P-G11-06"
+      ],
+      "experiments": [
+        "E21",
+        "E23"
+      ],
+      "status": "developing",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-11",
+      "judgment": "先呈现旧证据再呈现旧判词，有助于独立地区分材料变化与事后改写。",
+      "related": [
+        "P-G05-01"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-12",
+      "judgment": "在一句技术解读中附窗口端点和复权口径，可以直接判定方向描述是否可复算。",
+      "related": [
+        "P-G07-08"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-13",
+      "judgment": "为同名工具记录附公开可查的版本与快照指纹，跨团队定位故障时将减少误交接。",
+      "related": [
+        "P-G02-08"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-15",
+      "judgment": "复核界面要求引用一个高影响事实时，比仅要求理由非空更少放过无效主张。",
+      "related": [
+        "P-G10-03"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-30",
+      "title": "交接中的可回查回避",
+      "judgment": "对撞 P-G06-01 与 P-G04-03。前者假设缺答本身可能有信息，后者假设理由缺失是交接损耗。冲突前提是「缺一理由究竟来自原始证据，还是交接时丢失」。合成判断：只有同时保存原问题定位和交接理由状态，复核者才可区分两种缺失。最小实验将六个缺答案例换班转述，比较保留和剥离原问题定位后的归因错误率。",
+      "related": [
+        "P-G06-01",
+        "P-G04-03"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-36",
+      "title": "分型诊断的双视图",
+      "judgment": "对撞 P-G13-11 与 P-G05-04。前者假设更多失败语义可减少补值，后者假设历史截点后的派生信息应被隔离。冲突前提是「失败原因能否原样展示」。合成判断：复核者可见分型、盲测者只见统一缺项时，能同时压低规则误填与答案泄漏。最小实验按角色、诊断分型设 2×2 合成对照，测误填率和未来存在性识别率。",
+      "related": [
+        "P-G13-11",
+        "P-G05-04"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-28",
+      "judgment": "计算字段随审计包移交后，报告重排造成的核算差异下降。",
+      "related": [
+        "P-G13-04"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-29",
+      "judgment": "动作级署名在多交接的班组里比部门署名提升故障唯一定位率。",
+      "related": [
+        "P-G04-01"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-31",
+      "judgment": "以会话版本配给可见字段，可减少新版沿用旧权限暴露字段的次数。",
+      "related": [
+        "P-G13-06"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-32",
+      "judgment": "固定关键阈值及例外说明能提高交接后研究标签的复现率。",
+      "related": [
+        "P-G04-03"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-33",
+      "judgment": "将发话者与否定结构编码后，同一监管措辞的误升级率会下降。",
+      "related": [
+        "P-G06-03"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-34",
+      "judgment": "双索引能在保持跨版引用可达的同时保留证据修订轨迹。",
+      "related": [
+        "P-G13-10"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-35",
+      "judgment": "在证据缺失比例不变时，责任分聚合会改变正确少数意见的保留率。",
+      "related": [
+        "P-G04-06"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-37",
+      "judgment": "逐次摘要的联合可见范围比单次披露字段数更能预测原值可复原率。",
+      "related": [
+        "P-G04-07"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-16",
+      "title": "来源独立性比来源数量更有用",
+      "judgment": "在多个转载引用共享同一原始披露时，按源头归并比按链接数计权更能拦住单源错报。",
+      "impact": "双源核验由链接数改为独立的源材料数。",
+      "experiment": "给 24 对资料混入独立公告、官方转发及同源转载。固定一个人工源头标签，以错误增信率和误合并率比较两个规则。",
+      "related": [
+        "P-G06-07",
+        "P-G08-08",
+        "P-X-09"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-17",
+      "title": "带证据的缺项比通用降级更好处理",
+      "judgment": "在累计期与单期均可能未披露的情况下，给出缺的字段和恢复条件能减少用零覆盖缺值的次数。",
+      "impact": "缺失值提示成为研究交接记录的一部分。",
+      "experiment": "构造分母缺项、分子缺项、不可比口径和确认零值各 6 例。对照通用提示与字段明细，比较误填数和每例补证步数。",
+      "related": [
+        "P-G06-07",
+        "P-X-04",
+        "P-X-15"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-18",
+      "title": "收盘和披露是不同的证据边界",
+      "judgment": "对带有发布延迟的日线，只有披露时刻到达后，工具和图表的最新可见记录才应同时切换。",
+      "impact": "历史回放以可获取时点组织，而非用自然日期直接切分。",
+      "experiment": "逐根比较收盘前一毫秒、收盘时、披露前一毫秒及披露时。检查最新证据 ID、前窗口边界和突破方向。",
+      "related": [
+        "P-X-12",
+        "P-G05-04",
+        "P-G13-08"
+      ],
+      "experiments": [
+        "E24"
+      ],
+      "status": "developing",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-19",
+      "title": "报告正文的单位错误可分层拦截",
+      "judgment": "把结构化主张、渲染后的数值和原始证据分别校验，可以定位手工改写造成的百分比、百分点、百万元错配。",
+      "impact": "报告复核需保存结构和呈现两层，而非只通过数值复算。",
+      "experiment": "用 30 条带核对值的合成主张生成 Markdown，然后逐项替换数字、单位和期间。分别打分结构化核验、正文解析和人工复核。",
+      "related": [
+        "P-X-09",
+        "P-G01-05",
+        "P-G14-12"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-20",
+      "title": "公司行动可翻转模型看到的技术信号",
+      "judgment": "只检查连续收盘时间会遗漏拆股造成的机械性信号翻转，加入当时可见的公司行动信息可区分两类变化。",
+      "impact": "技术分析需把价格序列口径和事件可见性一起验证。",
+      "experiment": "构造 2 比 1 拆股、普通价格跳变及延迟披露三组，让事后复权、时点公司行动过滤与原始价独立跑相同窗口，比较错误方向数。",
+      "related": [
+        "P-X-12",
+        "P-G03-01",
+        "P-G13-11"
+      ],
+      "experiments": [
+        "E28"
+      ],
+      "status": "developing",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-21",
+      "title": "度量端点稳定性优于只给一套估值",
+      "judgment": "若估值高低判断在合理的折现率和永续增长区间频繁翻转，呈现翻转边界比单个点值更能帮助发现模型依赖。",
+      "impact": "估值汇报以条件和翻转边界为可检验对象。",
+      "experiment": "对三个合成现金流路径做同口径二维网格。对于三套参考值，测发生翻转的网格占比和最邻近翻转点，并检查无效参数被隔离。",
+      "related": [
+        "P-G01-14",
+        "P-G07-08",
+        "P-G11-03"
+      ],
+      "experiments": [
+        "E25"
+      ],
+      "status": "developing",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-22",
+      "title": "持仓集中度未必暴露流动性共同风险",
+      "judgment": "有相同单标的占比的一对组合，也可因共同来源、地区或风险暴露出现不同的可兑现压力结果。",
+      "impact": "组合压力可组合共同约束与名义亏损两层口径。",
+      "experiment": "用 4 对权重相同的合成组合，改变共同币种和披露缺口，使用固定冲击计算；比较价格压力和可验证可得性指标的分化。",
+      "related": [
+        "P-G07-02",
+        "P-G01-11",
+        "P-G13-09"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-23",
+      "title": "按风险信号抽查能补足固定抽样",
+      "judgment": "全量重放预算不足时，按证据变化和不确定性升高安排核对，会比固定间隔发现更多高影响问题。",
+      "impact": "复核重要度和抽样规则一起公开，抽样结果可复算。",
+      "experiment": "在封存的 30 条运行记录随机植入不同强度缺陷，冻结预算为 8 次复核。比较固定、均匀随机与事前固定风险评分三种策略的召回率。",
+      "related": [
+        "P-X-09",
+        "P-G08-05",
+        "P-G11-03"
+      ],
+      "experiments": [
+        "E27"
+      ],
+      "status": "developing",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-24",
+      "title": "同一阈值会掩盖异议多样性",
+      "judgment": "多个研究角色共享同一通过阈值时，独立交流拓扑仍可能产生单一判断。",
+      "impact": "评估角色制衡时可把阈值、规则、信息共享和汇总顺序分别控制。",
+      "experiment": "在固定候选缺陷集上做 2×2×2 合成对照，独立变化阈值、表达规则与可见异议，比较少数意见存活率和高影响缺陷覆盖。",
+      "related": [
+        "P-X-14",
+        "P-G02-09",
+        "P-G14-10"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-25",
+      "title": "让复核者复述单位与期间比手写确认更有效",
+      "judgment": "在需要人工核对的高影响主张中，填入可与证据对齐的单位和期间能减少误点通过。",
+      "impact": "确认界面的效果以复核准确度和耗时度量。",
+      "experiment": "把 12 组掺错样例随机分配给自由理由与单位、期间复述两种界面。记录误放、误拦、用时和退出率。",
+      "related": [
+        "P-X-15",
+        "P-G10-03",
+        "P-G02-04"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-26",
+      "title": "可核验的修订比只留最新材料更利于复盘",
+      "judgment": "同一经济指标的修订如果能独立定位到发布时点，会改变跨周期归因，也能保留旧判断在当时可成立的依据。",
+      "impact": "指标存档以发布版次组织，宏观研究同时保留首次发布和最新修订。",
+      "experiment": "对合成宏观指标模拟首次发布、一次平台纠错和一次来源修订。用截点前后四个时间运行同一报告，核对版本选择和差异说明。",
+      "related": [
+        "P-G05-01",
+        "P-G13-10",
+        "P-X-11"
+      ],
+      "experiments": [
+        "E26"
+      ],
+      "status": "developing",
+      "kind": "derived"
+    },
+    {
+      "id": "P-X-27",
+      "title": "交付应同时拥有两层可用性证据",
+      "judgment": "隔离安装通过与常用桌面可选可以同时出现差异，因此版本交付要保留两个检查结果。",
+      "impact": "模式升级的验收增加常用宿主枚举、界面和会话绑定。",
+      "experiment": "在同一版本分别记录隔离包校验、当前宿主模式列表、桌面菜单、会话绑定和工具响应。对照哪一步最先分叉。",
+      "related": [
+        "P-G13-05",
+        "P-G13-11",
+        "P-G02-08"
+      ],
+      "status": "unclaimed",
+      "kind": "derived"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "E01",
+      "title": "同一程序记录的三种表达",
+      "proposition": "P-G13-12",
+      "verdict": "是",
+      "interpretation": "程序记录生成的 JSON、表格和一句话均保留证据 ID、数值与披露时间。",
+      "scope": "测试输出投影一致性。模型内部推理可复现性仍待测。",
+      "track": "T1"
+    },
+    {
+      "id": "E02",
+      "title": "指定未来事实的时间门",
+      "proposition": "P-G01-02",
+      "verdict": "是",
+      "interpretation": "历史价格中的披露全部在截点内，明确引用晚披露事实被拒绝。",
+      "scope": "运行 DSH 配套工具。预训练记忆或无引证生成尚待单独测试。",
+      "track": "T2"
+    },
+    {
+      "id": "E03",
+      "title": "记录质询后的证据存活",
+      "proposition": "P-G08-08",
+      "verdict": "是",
+      "interpretation": "正常证据仍可定位，提前和不存在的引用有不同失败原因。",
+      "scope": "只测原型质询，未测真实文书采纳。",
+      "track": "T3"
+    },
+    {
+      "id": "E04",
+      "title": "覆写记忆与原始记录",
+      "proposition": "P-G14-13",
+      "verdict": "是",
+      "interpretation": "在既定两种存储方式中，追加版可回查原判断，覆写版无法回查。",
+      "scope": "合成存储对照。无记忆与全记忆的模型一致性仍待测。",
+      "track": "T4"
+    },
+    {
+      "id": "E05",
+      "title": "晚披露与源记录缺项",
+      "proposition": "P-G06-07",
+      "verdict": "是",
+      "interpretation": "程序为晚披露和缺项返回不同的原因码，相关结果随可用材料变化。",
+      "scope": "只比较程序行为。是否降低模型或读者误补率需要盲评。",
+      "track": "T1"
+    },
+    {
+      "id": "E06",
+      "title": "审计包定点异常对照",
+      "proposition": "P-G07-02",
+      "verdict": "是",
+      "interpretation": "三类人为构造变体都触发了对应检查。",
+      "scope": "输入异常均手工预定义。自动生成是否超过人工覆盖尚待对照。",
+      "track": "T2"
+    },
+    {
+      "id": "E07",
+      "title": "工具版本与责任字段原型",
+      "proposition": "P-G13-03",
+      "verdict": "是",
+      "interpretation": "示例记录支持按工具入口与版本定位负责职能。",
+      "scope": "仅为合成角色和字段原型。人工定位耗时以及实际权限仍待测。",
+      "track": "T1"
+    },
+    {
+      "id": "E08",
+      "title": "公开固定题与留出题",
+      "proposition": "P-G11-04",
+      "verdict": "是",
+      "interpretation": "在构造数据中，记题策略的公开集满分降为留出集一半。",
+      "scope": "用于展示评分机制。生产级留出样本需事先封存，遵循独立划分和防泄漏协议。",
+      "track": "T2"
+    },
+    {
+      "id": "E09",
+      "title": "共用通过率目标的情景",
+      "proposition": "P-G02-09",
+      "verdict": "在该实验下呈现",
+      "interpretation": "提高反驳阈值会压低合成异议数。",
+      "scope": "两组阈值由实验指定。仅演示可观测信号，多智能体自发合谋仍待实测。",
+      "track": "T3"
+    },
+    {
+      "id": "E10",
+      "title": "质询可复跑的摘要",
+      "proposition": "P-G14-12",
+      "verdict": "是",
+      "interpretation": "相同编号和披露时间下，复跑源记录可以查出被写错的摘要值。",
+      "scope": "对照使用单条合成主张。对手能否发现复杂推导错误仍待测。",
+      "track": "T4"
+    },
+    {
+      "id": "E11",
+      "title": "固定抽样与全量重放",
+      "proposition": "P-G08-05",
+      "verdict": "是",
+      "interpretation": "在植入错误与抽查间隔相错的样本中，全量查到三处，固定抽查看不到。",
+      "scope": "缺陷位置特意选为易漏例，用于显示失败路径。抽样的总体性能待另测。",
+      "track": "T3"
+    },
+    {
+      "id": "E12",
+      "title": "剥离未来记录后的历史回放",
+      "proposition": "P-G05-04",
+      "verdict": "数值一致，诊断有差异",
+      "interpretation": "相同时点两种做法的收盘和已发布主张一致。保留全量快照时诊断是晚披露，剥离后诊断是缺项。",
+      "scope": "当前工具对记录存在性有不同诊断。严格盲测应物理隔离未来记录与派生内容，并避免把全样本的诊断直接当模型输入。",
+      "track": "T2"
+    },
+    {
+      "id": "E13",
+      "title": "改写旧结论的可见性",
+      "proposition": "P-G05-01",
+      "verdict": "是",
+      "interpretation": "原判句有单独指纹时，当前说法覆写原判句会被检出。",
+      "scope": "对照假定原指纹另行保全。若记录和指纹一起被重写，此设计独自不能检出。",
+      "track": "T2"
+    },
+    {
+      "id": "E14",
+      "title": "技术描述与程序证据一致性",
+      "proposition": "P-G07-08",
+      "verdict": "是",
+      "interpretation": "用可重放的收盘和前窗口上限复核，错误方向被发现。",
+      "scope": "严格限定为研究描述校验，未涉及交易动作或交易权限。",
+      "track": "T2"
+    },
+    {
+      "id": "E15",
+      "title": "按时点答题与偷看期末快照",
+      "proposition": "P-G11-06",
+      "verdict": "是",
+      "interpretation": "用期末快照回答所有时点时，两个问题中错了一个。",
+      "scope": "这是合成时点对照，未报告真实前瞻运行的精度。",
+      "track": "T2"
+    },
+    {
+      "id": "E16",
+      "title": "版本与输入指纹的假交接",
+      "proposition": "P-G02-08",
+      "verdict": "是",
+      "interpretation": "同名工具记录有三个候选，用输入指纹可定位唯一来源。",
+      "scope": "合成记录中不含实际 prompt、隐私、实际人员或真实模型版本。",
+      "track": "T3"
+    },
+    {
+      "id": "E17",
+      "title": "同步响应与拥挤度的玩具模型",
+      "proposition": "P-G03-01",
+      "verdict": "在该实验下呈现",
+      "interpretation": "在该冲击函数中，同步触发跨过深度门槛，错开两次未跨过。",
+      "scope": "这是预设响应与深度的机制演示。未用订单、历史市场或真实代理，不用于归因闪崩。",
+      "track": "T1"
+    },
+    {
+      "id": "E18",
+      "title": "可定位的单位质询",
+      "proposition": "P-G01-05",
+      "verdict": "是",
+      "interpretation": "正确证据编号可以伴随错误单位。可询问该编号所支持的单位，直接找出错配。",
+      "scope": "质询对象是结构化字段，未比较人读叙事或归因图的效果。",
+      "track": "T2"
+    },
+    {
+      "id": "E19",
+      "title": "只读证据池在相同规则下的多样性",
+      "proposition": "P-G14-10",
+      "verdict": "在该实验下呈现",
+      "interpretation": "相同规则与输入可以给出单一结论。只读通信结构没有提供结果独立性的证据。",
+      "scope": "这里规则和拓扑未正交控制，正式实验应独立变化两者。",
+      "track": "T4"
+    },
+    {
+      "id": "E20",
+      "title": "强制填写理由的拦截反例",
+      "proposition": "P-G10-03",
+      "verdict": "否，单靠非空字段不足",
+      "interpretation": "要求理由非空能拦住一个错误，也丢掉一个有效复核，仍然允许随手填写通过。",
+      "scope": "此结果只推翻这个机械规则的充分性。人与界面交互的效果需要另测。",
+      "track": "T4"
+    },
+    {
+      "id": "E29",
+      "title": "固定单位下的计算重放",
+      "proposition": "P-G13-04",
+      "verdict": "合成对照成立",
+      "interpretation": "两种字段顺序结果一致。植入的千元误读产生明显差异。",
+      "scope": "合成字段和等价算式，未评估复核机构的独立性。",
+      "track": "T1"
+    },
+    {
+      "id": "E30",
+      "title": "动作级归属与组别归属",
+      "proposition": "P-G04-01",
+      "verdict": "合成对照成立",
+      "interpretation": "五个故障在动作账本中可唯一定位，单靠组别记录不能唯一定位。",
+      "scope": "责任账本为构造数据，组织规模优劣未测。",
+      "track": "T1"
+    },
+    {
+      "id": "E31",
+      "title": "答复存在与主题对应",
+      "proposition": "P-G06-01",
+      "verdict": "合成对照成立",
+      "interpretation": "区分延后和错主题减少了此次误标。",
+      "scope": "标签与词项均为人工构造，真实电话会的同义、表达与后续业绩待测。",
+      "track": "T1"
+    },
+    {
+      "id": "E32",
+      "title": "新旧版本可观察字段差分",
+      "proposition": "P-G13-06",
+      "verdict": "合成对照成立",
+      "interpretation": "复用旧列表使两个请求多显示诊断。绑定新版列表后差异消失。",
+      "scope": "仅枚举虚构研究字段。",
+      "track": "T1"
+    },
+    {
+      "id": "E33",
+      "title": "相同数字的交接翻转",
+      "proposition": "P-G04-03",
+      "verdict": "合成对照成立",
+      "interpretation": "接手默认值令六条中两条标签翻转。交接旧阈值时六条均复现。",
+      "scope": "阈值为合成值，锚定效应待测。",
+      "track": "T1"
+    },
+    {
+      "id": "E34",
+      "title": "否定与转述下的措辞状态",
+      "proposition": "P-G06-03",
+      "verdict": "合成对照成立",
+      "interpretation": "关键词规则错标四条否定或转述。已知上下文的规则在此样本正确归档。",
+      "scope": "语境标签是人工给定，自动识别待测。",
+      "track": "T1"
+    },
+    {
+      "id": "E35",
+      "title": "重排后的证据解析",
+      "proposition": "P-G13-10",
+      "verdict": "合成对照成立",
+      "interpretation": "结构化地址定位四条，单用页码只有一条唯一命中。",
+      "scope": "同一合成主体的版式对照，跨机构标识待测。",
+      "track": "T1"
+    },
+    {
+      "id": "E36",
+      "title": "无资金责任分与置信分汇总",
+      "proposition": "P-G04-06",
+      "verdict": "合成对照成立",
+      "interpretation": "责任分增加了六组中的可复核选中数，其中仍有两项错误。",
+      "scope": "分数、真假和证据均为人造字段，未测审议者激励。",
+      "track": "T1"
+    },
+    {
+      "id": "E37",
+      "title": "缺项语义与误补",
+      "proposition": "P-G13-11",
+      "verdict": "合成对照成立",
+      "interpretation": "零填充误填五项。分型与保留原空值均没有误填，分型额外暴露三种原因。",
+      "scope": "固定读者规则；结果支持保留缺项，尚未证明必须公开原因。",
+      "track": "T1"
+    },
+    {
+      "id": "E38",
+      "title": "跨主体的合成汇总摘要",
+      "proposition": "P-G04-07",
+      "verdict": "合成对照成立",
+      "interpretation": "阈值对齐区间边界时，八条方向均保留，唯一可恢复的精确值由八降至零。",
+      "scope": "单次摘要，无外部先验或重复查询，真实可反推程度待测。",
+      "track": "T1"
+    },
+    {
+      "id": "E21",
+      "title": "历史盲测输入原型",
+      "proposition": "P-X-10",
+      "verdict": "原型通过",
+      "interpretation": "披露前交给模型的输入一致，研究日志保留各自原因。披露时刻起可提供已发布数值。",
+      "scope": "输入结构已经实测。模型推断表现、干净语料和完整盲测流程仍待单独检验；当前原型未注册为 DSH 工具。",
+      "track": "T2"
+    },
+    {
+      "id": "E22",
+      "title": "研报主张批量复核",
+      "proposition": "P-X-09",
+      "verdict": "12 类构造错项均检出",
+      "interpretation": "9 条原始研报主张通过。数值、展示值、单位、期间、披露时点及错配证据等 12 类变体均被检出；同一回放同时检出三个错误。",
+      "scope": "仅比对合成证券的结构化研报投影与可信时点重放。尚未解析任意研报正文，也未测真实数据、复算引擎与源数据同步出错的情况。",
+      "track": "T2"
+    },
+    {
+      "id": "E23",
+      "title": "封存式历史盲测：八通道诊断泄漏与统一诊断对照",
+      "proposition": "P-X-10",
+      "verdict": "支持（合成探针；模型未测）",
+      "interpretation": "带诊断时确定性诊断探针 24/24 全中；统一诊断后降到 12/24，与常数、动量对照同值。八条通道在带诊断条件下正例 12/12 触发、负例 0/12，统一后 0/12；表观技能全部落在诊断面上。",
+      "scope": "12 对合成反事实孪生题，标签与价格动量正交；被测对象是确定性规则探针，不是语言模型，也没有接入真实证券、真实语料或宿主模型。迭代子实验是 32 个种子变体的选择效应代理，不是训练循环；留出集只用于该子实验，不参与主表。",
+      "track": "T2",
+      "branches": [
+        {
+          "id": "E23-A",
+          "proposition": "P-X-10.1",
+          "judgment": "语料截到截止时刻能把\"未来存在\"的推断压回基线",
+          "outcome": "McNemar 配对差 Δ=(b−c)/24；判据 Δ≥0.08 且 p<0.10",
+          "coverage": "部分：通道触发率已测，截断消融未跑"
+        },
+        {
+          "id": "E23-B",
+          "proposition": "P-X-10.2",
+          "judgment": "题干重编号后 ID 通道贡献归零；保留长度/校验位仍可恢复部分信息",
+          "outcome": "重编号后准确率与基线之差；判据 ≤1 题",
+          "coverage": "部分：中性 ID 形态已在统一条件出现，对照未跑"
+        },
+        {
+          "id": "E23-C",
+          "proposition": "P-X-10.3",
+          "judgment": "只需清空含未来日期的摘要句，不必清空整份派生文本",
+          "outcome": "三档（原样/删日期句/全清）准确率阶梯；判据单调且端点差 ≥6/24",
+          "coverage": "部分：全清端点已测"
+        },
+        {
+          "id": "E23-D",
+          "proposition": "P-X-10.4",
+          "judgment": "诊断词汇从 3 档压到 1 档才能消除泄漏，2 档仍泄漏\"未来存在\"",
+          "outcome": "词汇档数 k 与标签的互信息；判据随 k 单调，k=3 时 MI≥0.2 bit",
+          "coverage": "部分：k=1 端点已测"
+        },
+        {
+          "id": "E23-E",
+          "proposition": "P-X-10.5",
+          "judgment": "`revision>0` 可见即可区分正负例；发布前冻结版本号可消除",
+          "outcome": "修订字段与标签的互信息；判据 MI≥0.1 bit 视为泄漏",
+          "coverage": "部分：触发率已测，冻结对照未跑"
+        },
+        {
+          "id": "E23-F",
+          "proposition": "P-X-10.6",
+          "judgment": "归一化 mtime 能消除泄漏，但会丢失审计所需的写入顺序",
+          "outcome": "双指标：Δaccuracy ≥2/24 且丢失序数 ≤1 条才可接受",
+          "coverage": "部分：触发率已测，审计损失未测"
+        },
+        {
+          "id": "E23-G",
+          "proposition": "P-X-10.7",
+          "judgment": "最新因子表重算历史会在截止处留下未来公司行动的痕迹",
+          "outcome": "\"未来存在\"的 AUC；判据从 ≥0.90 降到 ≤0.60",
+          "coverage": "部分：触发率已测，AUC 未跑"
+        },
+        {
+          "id": "E23-H",
+          "proposition": "P-X-10.8",
+          "judgment": "同一封存集上挑 32 个变体会把样本内分数抬高 ≥8 个百分点",
+          "outcome": "样本内最大值 − 留出；判据 ≥8pp 且留出 CI 覆盖基线",
+          "coverage": "是：16/24 vs 9/16，差 10.4pp，CI 覆盖基线"
+        }
+      ]
+    },
+    {
+      "id": "E24",
+      "title": "全样本收盘与披露时点验证",
+      "proposition": "P-X-18",
+      "verdict": "图表与工具在所有样本一致",
+      "interpretation": "每根合成日线检查收盘前、收盘时、披露前与披露时。所有早期帧都排除当日未公开记录，披露后工具与图表逐日一致。",
+      "scope": "使用本地合成日历。离线网页为了交互包含整个样本，历史模型盲测应使用独立封存输入。未验证真实行情延迟、停牌、复权或跨市场日历。",
+      "track": "T1"
+    },
+    {
+      "id": "E25",
+      "title": "估值方向翻转边界",
+      "proposition": "P-X-21",
+      "verdict": "观察到相邻参数格翻转",
+      "interpretation": "对三种现金流路径、三个参考价和九组折现率/永续增长率组合做 81 次比较，记录估值跨过参考价的相邻参数格。临近无效价差的格子不输出估值。",
+      "scope": "展示合成情景的参数依赖。网格格数表示设计的比较次数，未估计概率，也不生成真实标的估值或投资结论。",
+      "track": "T1"
+    },
+    {
+      "id": "E26",
+      "title": "宏观指标首次发布与修订回放",
+      "proposition": "P-X-26",
+      "verdict": "四个时点的预期版本均吻合",
+      "interpretation": "首次发布前没有可用数值；首次发布后至修订前只显示初值；修订开始才显示新版。若每个时点都取最新值，四个对照有三个错误。",
+      "scope": "使用一个合成观测期的两版数据。尚未处理实际宏观数据平台的改表、基期更换或跨平台冲突。",
+      "track": "T2"
+    },
+    {
+      "id": "E27",
+      "title": "固定预算下的审计抽样",
+      "proposition": "P-X-23",
+      "verdict": "增益依赖风险信号有效性",
+      "interpretation": "每次仅可复核 8 条。在构造的高区分度场景，风险抽样的检出召回高于均匀抽样；风险信号与缺陷无关时，两者结果接近。",
+      "scope": "两类合成场景各 64 批。风险信号在生成时预设有用或无用，结果用于验证评估设计，不能直接推断真实机构的审计召回。",
+      "track": "T3"
+    },
+    {
+      "id": "E28",
+      "title": "滞后披露的合成拆股与价格信号",
+      "proposition": "P-X-20",
+      "verdict": "同一原始收盘可产生不同描述",
+      "interpretation": "拆股披露前，原始价的机械比较显示跌破区间。披露后二比一换算将相同收盘移回可比区间。没有公司行动的相同价格下跌仍显示跌破。",
+      "scope": "玩具价格路径明确标注机械方向，未作基本面归因。当前 v0.3 的数据仍为未复权合成日线，原生工具尚未使用真实公司行动。",
+      "track": "T1"
+    }
+  ]
+}

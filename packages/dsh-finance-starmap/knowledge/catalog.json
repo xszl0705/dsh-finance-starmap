@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "version": "0.3.0",
+  "checkedOn": "2026-12-03",
+  "topics": {
+    "market-data": "标的识别与市场数据",
+    "fundamentals": "财务与基本面",
+    "valuation": "估值",
+    "technical": "技术分析",
+    "backtest": "因子与回测",
+    "portfolio": "组合、压力与执行",
+    "macro": "宏观",
+    "evidence": "证据、识别与复现"
+  },
+  "sources": {
+    "SSE-HOURS": { "publisher": "上海证券交易所", "title": "股票投资与交易时间", "url": "https://one.sse.com.cn/onething/gptz/", "kind": "exchange", "scope": "沪市" },
+    "HKEX-HOURS": { "publisher": "香港交易所", "title": "证券市场交易时间", "url": "https://www.hkex.com.hk/en/Services/Trading-hours-and-Severe-Weather-Arrangements/Trading-Hours/Securities-Market?sc_lang=en", "kind": "exchange", "scope": "香港证券市场及北向交易" },
+    "NYSE-HOURS": { "publisher": "NYSE", "title": "Holidays & Trading Hours", "url": "https://www.nyse.com/trade/hours-calendars", "kind": "exchange", "scope": "NYSE 市场" },
+    "SEC-EDGAR": { "publisher": "美国证券交易委员会", "title": "EDGAR Application Programming Interfaces", "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces", "kind": "regulator", "scope": "美国 EDGAR 公司披露" },
+    "SEC-FINANCIALS": { "publisher": "美国证券交易委员会", "title": "Beginners’ Guide to Financial Statements", "url": "https://www.sec.gov/investor/pubs/begfinstmtguide.htm", "kind": "regulator", "scope": "美国投资者教育、通用读表思路" },
+    "SEC-ORDERS": { "publisher": "SEC Investor.gov", "title": "Understanding Order Types", "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-14", "kind": "regulator", "scope": "美国投资者教育、成交与订单风险" },
+    "IFRS-IAS7": { "publisher": "IFRS Foundation", "title": "IAS 7 Statement of Cash Flows", "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/", "kind": "standard-setter", "scope": "IFRS 会计口径" },
+    "IFRS-IAS33": { "publisher": "IFRS Foundation", "title": "IAS 33 Earnings per Share", "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/", "kind": "standard-setter", "scope": "IFRS 会计口径" },
+    "NYU-DCF": { "publisher": "Aswath Damodaran / NYU Stern", "title": "Approaches to Valuation", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/approach.html", "kind": "author", "scope": "估值方法" },
+    "NYU-TV": { "publisher": "Aswath Damodaran / NYU Stern", "title": "Estimating Terminal Value", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/termvalapproaches.htm", "kind": "author", "scope": "估值方法" },
+    "NYU-MULTIPLES": { "publisher": "Aswath Damodaran / NYU Stern", "title": "Controlling for differences in relative valuation", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/controldifferences.htm", "kind": "author", "scope": "可比估值" },
+    "FIDELITY-SMA": { "publisher": "Fidelity", "title": "Simple Moving Average", "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/sma", "kind": "method-author", "scope": "指标定义与使用说明" },
+    "FIDELITY-ATR": { "publisher": "Fidelity", "title": "Average True Range", "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/atr", "kind": "method-author", "scope": "指标定义与使用说明" },
+    "STOCKCHARTS-CHANNEL": { "publisher": "StockCharts", "title": "Price Channels", "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/price-channels", "kind": "method-author", "scope": "价格通道的回看窗和当期排除口径" },
+    "CRSP-HISTORY": { "publisher": "CRSP", "title": "US Stock and Indexes Databases Data Descriptions Guide", "url": "https://www.crsp.org/crsp_pdf/crsp-us-stock-indexes-databases-data-descriptions-guide-crspaccess/#page=122", "kind": "data-producer", "scope": "美国历史证券、公司行为与退市字段实例" },
+    "QLIB": { "publisher": "Microsoft Qlib", "title": "Qlib Quant Research Platform", "url": "https://github.com/microsoft/qlib", "kind": "method-author", "scope": "量化研究工作流参考" },
+    "WHITE-2000": { "publisher": "Halbert White / Econometrica", "title": "A Reality Check for Data Snooping", "url": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf", "kind": "author", "scope": "数据窥探与模型选择原始论文" },
+    "FINRA-CONCENTRATION": { "publisher": "FINRA", "title": "Concentrate on Concentration Risk", "url": "https://syndication.finra.org/content/concentrate-concentration-risk-0", "kind": "regulator", "scope": "投资者教育、组合集中度" },
+    "BCBS-STRESS": { "publisher": "Basel Committee on Banking Supervision", "title": "Stress testing principles", "url": "https://www.bis.org/publications/201810-guidelines-stress-testing-principles", "kind": "standard-setter", "scope": "银行监管框架，作为透明压力方法的参考" },
+    "FRED-VINTAGE": { "publisher": "Federal Reserve Bank of St. Louis", "title": "FRED API Real-Time Periods", "url": "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html", "kind": "data-producer", "scope": "FRED 与 ALFRED 版本日期" },
+    "NBS-CPI": { "publisher": "国家统计局", "title": "居民消费价格指数（CPI）是如何编制的", "url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903757.html", "kind": "data-producer", "scope": "中国居民消费价格统计" },
+    "DOWHY": { "publisher": "PyWhy DoWhy", "title": "Estimating Causal Effects", "url": "https://www.pywhy.org/dowhy/main/user_guide/causal_tasks/estimating_causal_effects/index.html", "kind": "method-author", "scope": "因果设计、估计和反驳工作流" },
+    "TRADINGAGENTS": { "publisher": "Tauric Research", "title": "TradingAgents Research Framework", "url": "https://github.com/tauricresearch/tradingagents", "kind": "method-author", "scope": "多角色投研流程与可用时点回测的工程案例" }
+  },
+  "cards": [
+    {
+      "id": "MD-01", "topic": "market-data", "title": "证券身份、交易所与交易日历", "tags": ["标的", "代码", "ticker", "交易时间", "收盘", "夏令时", "停牌", "A股", "港股", "美股", "OHLCV"],
+      "summary": "以交易所、证券标识、币种和交易时段确定标的。收盘观测受所在市场的时区、节假日、提前收市及停复牌状态影响。",
+      "inputs": ["市场标识和证券代码，以及代码更名或迁移记录", "交易日期、带偏移的观测时刻和披露时刻", "适用的市场日历和交易状态"],
+      "checks": ["同一代码跨市场时分开识别；价格计算前统一币种与时段", "将缺失的交易日与休市日、停牌、延迟发布分开标记"],
+      "pitfalls": ["用本机时区解释历史报价", "把 00:00 的日线日期当成已知收盘时刻"],
+      "formula": null, "sources": ["SSE-HOURS", "HKEX-HOURS", "NYSE-HOURS"]
+    },
+    {
+      "id": "MD-02", "topic": "market-data", "title": "研究截止时间与数据版本", "tags": ["asOf", "PIT", "point in time", "披露", "取数", "财报重述", "前视", "历史回放"],
+      "summary": "分别记录经济观测期、公开披露时刻和获取时刻。历史回放按当时已可见的版本选择输入。",
+      "inputs": ["带时区的研究截止时间、公开披露日期和时间", "披露版本、来源定位、重述关系", "可选的获取时间与源文件摘要"],
+      "checks": ["回放截止落在修订前时，确认使用的是修订前版本", "只有日期、缺盘中发布时间时，收窄可用精度或把可用时间保守后移"],
+      "pitfalls": ["把报表期末当成披露日", "直接使用现行数据库的最新口径回填历史"],
+      "formula": "可见记录须满足 disclosedAt ≤ asOf；行情另需核对观测已结束。", "sources": ["SEC-EDGAR", "FRED-VINTAGE"]
+    },
+    {
+      "id": "MD-03", "topic": "market-data", "title": "分红拆并股、复权与总回报", "tags": ["复权", "拆股", "并股", "分红", "公司行动", "总回报", "dividend", "adjusted close", "corporate actions"],
+      "summary": "原始成交价适于核对当时报价。连续收益分析需要一致处理拆股和分红，并说明总回报的现金分配与再投资假设。",
+      "inputs": ["原始价格、调整因子、公司行为类型和生效日期", "调整因子的版本与适用范围", "价格回报或总回报定义"],
+      "checks": ["核对除权日前后价格、股数和收益口径是否一致", "检查调整价格是否又额外加了一遍已包含的分红"],
+      "pitfalls": ["把复权后的历史价格作为当时可成交价格", "把拆股造成的价格台阶解释为投资损失"],
+      "formula": null, "sources": ["CRSP-HISTORY"]
+    },
+    {
+      "id": "FA-01", "topic": "fundamentals", "title": "三张报表与净利润到现金流", "tags": ["三表", "现金流", "净利润", "经营活动", "资产负债表", "营运资本", "CFO", "现金转化"],
+      "summary": "利润表、资产负债表和现金流量表回答不同问题。利润兑现程度可从应收、存货、应付和非现金调整追查。",
+      "inputs": ["同一家主体、同一合并范围的三张报表", "非现金调整与营运资本明细", "异常或一次性事项的附注"],
+      "checks": ["对照多个期间的经营现金流和利润，解释偏离来自哪里", "保留适用准则和分类口径，避免跨公司直接比较分类不同的项目"],
+      "pitfalls": ["把利润直接等同于现金流", "把一次性营运资本释放视为可持续盈利改善"],
+      "formula": null, "sources": ["SEC-FINANCIALS", "IFRS-IAS7"]
+    },
+    {
+      "id": "FA-02", "topic": "fundamentals", "title": "同比、利润率与可比期间", "tags": ["营收", "营收同比", "净利同比", "毛利率", "利润率", "TTM", "同口径", "负基数"],
+      "summary": "把增长、利润率和收入规模分开看。先确认对比期长度、报表范围和币种，再解释增减来自业务变化还是会计口径。",
+      "inputs": ["本期与可比期间收入、毛利或净利润", "币种、计量单位、是否合并及剔除项", "有重述时保留披露和可比口径"],
+      "checks": ["基数为零时保留不可计算结果；基数为负或跨零时重点报告原金额与变化", "差值用百分点，变化率用百分比。毛利率从 20% 到 25% 为提升 5 个百分点"],
+      "pitfalls": ["把季度数与半年度数直接算同比", "利润率遇到分母为零时仍输出"],
+      "formula": "毛利率 = 毛利 ÷ 营业收入；正基数同比 = 本期值 ÷ 上年同期值 − 1。", "sources": ["SEC-FINANCIALS"]
+    },
+    {
+      "id": "FA-03", "topic": "fundamentals", "title": "基本与稀释每股收益", "tags": ["EPS", "稀释股数", "每股收益", "股票期权", "可转债", "加权平均股数", "IAS 33"],
+      "summary": "比较基本和稀释每股收益，从股本变化和潜在普通股条款解释差异。期末股数和期间加权平均股数用途不同。",
+      "inputs": ["归属普通股股东的盈利口径", "加权平均普通股股数、稀释影响与披露期间", "拆股调整和潜在普通股说明"],
+      "checks": ["按适用准则核查分子、分母和反稀释处理", "切换会计口径或报告期时重新核对每股指标"],
+      "pitfalls": ["用当前股数重算历史披露 EPS", "把股权期权对每股收益和估值股本的影响混为一谈"],
+      "formula": "基本 EPS 使用归属普通股股东的盈利及期间加权平均普通股股数，详细口径按适用准则。", "sources": ["IFRS-IAS33", "SEC-FINANCIALS"]
+    },
+    {
+      "id": "VA-01", "topic": "valuation", "title": "DCF 的现金流、折现率与估值桥接", "tags": ["DCF", "WACC", "FCFF", "FCFE", "EV", "净债务", "股权价值", "估值", "自由现金流"],
+      "summary": "针对企业现金流和股权现金流使用相应折现率，记录企业价值到普通股权益的桥接明细。",
+      "inputs": ["现金流定义、预测期和基准时点", "折现率与税率所用市场及估值币种", "债务、非经营资产、其他权益和股份口径"],
+      "checks": ["企业自由现金流与 WACC 匹配，股权自由现金流与股权资本成本匹配", "调整事项逐项有依据，避免重复扣减净债务或资产"],
+      "pitfalls": ["名义现金流配实际折现率", "在已经得到股权价值后再次减净债务"],
+      "formula": "企业价值 = 显式期 FCFF 折现值 + 终值折现值。单用净债务桥接只适用于其他调整已处理的口径。", "sources": ["NYU-DCF", "NYU-TV"]
+    },
+    {
+      "id": "VA-02", "topic": "valuation", "title": "终值、永续增长和估值敏感性", "tags": ["DCF", "终值", "永续增长", "WACC", "增长率", "敏感性", "情景", "terminal value"],
+      "summary": "用终值占比和折现率、永续增长率的组合判断估值对假设的依赖。高敏感情景应同时给出基准和不利输入。",
+      "inputs": ["稳定期现金流和永续增长率 g", "与现金流匹配的折现率 r", "稳定期盈利、再投资和资本回报口径"],
+      "checks": ["只有 r 大于 g 时使用永续增长式；差值过小时标注数值敏感", "显示终值占比和情景范围，区分模型输出与参考报价的时点"],
+      "pitfalls": ["把敏感性区间当成统计置信区间", "提高增长而不考虑匹配的再投资"],
+      "formula": "终值 TVₙ = CFₙ₊₁ ÷ (r − g)，再折回估值日。", "sources": ["NYU-DCF", "NYU-TV"]
+    },
+    {
+      "id": "VA-03", "topic": "valuation", "title": "可比估值与倍数口径", "tags": ["PE", "P/E", "PB", "P/B", "EV/EBITDA", "可比公司", "同行", "估值倍数", "估值"],
+      "summary": "选择经营、风险、成长和资本结构可解释的同业集合。先统一分子与分母，再讨论相对高低。",
+      "inputs": ["可比公司筛选条件和全球或本地市场边界", "市场价值、债务、现金和 12 个月或预测期间指标", "会计、租赁及一次性事项的差异"],
+      "checks": ["股权倍数使用股东口径；企业倍数使用企业口径", "在同一个估值时点展示分布和剔除理由"],
+      "pitfalls": ["把负盈利公司的负 PE 当成低估", "平均不具可比性的倍数后给出目标价"],
+      "formula": "PE = 股权市值 ÷ 股权盈利；EV/EBITDA = 企业价值 ÷ 一致口径的 EBITDA。", "sources": ["NYU-MULTIPLES", "SEC-FINANCIALS"]
+    },
+    {
+      "id": "TA-01", "topic": "technical", "title": "已收盘 K 线与简单移动平均", "tags": ["SMA", "SMA20", "SMA50", "均线", "K线", "OHLCV", "收盘确认", "趋势"],
+      "summary": "SMA 描述一段已结束周期的平均价格。以固定频率和固定调整口径计算，便于跨时点复核。",
+      "inputs": ["按交易时段排列的已结束且已披露 K 线", "固定的回看长度和收盘价口径", "数据缺口和未收盘记录的标记"],
+      "checks": ["年龄以时间和交易场次衡量，明确滚动窗口", "样本不足时返回缺项。先核查市场日历，再判断两条记录之间是否漏数据"],
+      "pitfalls": ["把盘中未完成 K 线作为收盘样本", "把均线交叉描述为已经证实的盈利策略"],
+      "formula": "SMAₙ = 最近 n 个符合条件的收盘价之和 ÷ n。", "sources": ["FIDELITY-SMA", "NYSE-HOURS"]
+    },
+    {
+      "id": "TA-02", "topic": "technical", "title": "真实波幅与 ATR", "tags": ["ATR", "ATR14", "TR", "真实波幅", "波动", "跳空", "Wilder"],
+      "summary": "ATR 用单根真实波幅及其平滑结果描述波动幅度，计算时包含前收盘与当期高低之间的跳空。",
+      "inputs": ["同口径的最高价、最低价、前收盘价", "平滑方法、N 和预热期", "明确当前柱已结束"],
+      "checks": ["区分最近 N 个 TR 的简单均值与 Wilder 平滑，不混报", "跨不同价格尺度比较时说明如何归一化。把幅度和方向分别表达"],
+      "pitfalls": ["用最高减最低忽略跳空", "把 ATR 解释为未来最大跌幅"],
+      "formula": "TR = max(最高−最低, |最高−前收盘|, |最低−前收盘|)。Wilder 更新 = (前 ATR × (N−1) + 当期 TR) ÷ N。", "sources": ["FIDELITY-ATR"]
+    },
+    {
+      "id": "TA-03", "topic": "technical", "title": "历史区间、突破和样本验证", "tags": ["支撑", "阻力", "突破", "区间", "Donchian", "价格行为", "回看"],
+      "summary": "用形成时点以前的历史高低范围定义价格区间。当前收盘只用于对照已经形成的区间。",
+      "inputs": ["同频率、同调整口径的历史高低价", "固定回看窗及触及、突破、失败的定义", "记录信号形成和后来验证的两个时点"],
+      "checks": ["区间计算排除当前柱和未来柱", "若报告触及率或成功率，说明分母、验证跨度、重叠处理和样本外结果"],
+      "pitfalls": ["用未来极值回标当时的支撑或阻力", "反复调窗口后仍将命中率称作事前证据"],
+      "formula": "过去 N 根最高值/最低值构成区间，将当前收盘价与这两个历史边界比较。", "sources": ["STOCKCHARTS-CHANNEL", "WHITE-2000"]
+    },
+    {
+      "id": "BT-01", "topic": "backtest", "title": "时间顺序切分、基准与成本", "tags": ["样本外", "OOS", "walk-forward", "滚动验证", "回测", "验证集", "滑点", "基准"],
+      "summary": "按市场时间划分训练、选择与独立评估。记录当时可用的数据版本、信号形成后的成交规则，以及基准和全部模拟成本。",
+      "inputs": ["训练、验证、评估的起止时点与冻结规则", "最近可得且符合执行约定的模拟价格", "费用、价差、滑点、可借性与基准回报口径"],
+      "checks": ["同一根收盘形成信号时，不把该收盘自动当成可成交价格", "结果同时报告扣成本口径、样本数与适用的市场条件"],
+      "pitfalls": ["重复依据测试成绩调参", "把没有训练测试切分的逐时点演示称作样本外验证"],
+      "formula": null, "sources": ["QLIB", "SEC-ORDERS", "TRADINGAGENTS"]
+    },
+    {
+      "id": "BT-02", "topic": "backtest", "title": "幸存者偏差与历史股票池", "tags": ["退市", "幸存者偏差", "股票池", "指数成分", "历史成分", "估计偏差", "delisting"],
+      "summary": "每个回放时点使用当时的成分、证券状态和可交易样本，记录退出、退市、并购及其收益处理。",
+      "inputs": ["历史证券主表与成分变动记录", "退市收益或明确的缺项处理", "做空可借性或显式禁止做空约束"],
+      "checks": ["验证历史池中退市证券的覆盖，并检查缺项不会被静默剔除", "把历史分行业与最新行业分类分开存储"],
+      "pitfalls": ["用今天仍上市的股票构造历史投资宇宙", "自动把退市收益或无法借券设为零"],
+      "formula": null, "sources": ["CRSP-HISTORY", "QLIB"]
+    },
+    {
+      "id": "BT-03", "topic": "backtest", "title": "因子搜索、多重检验和探索性结果", "tags": ["因子", "IC", "RankIC", "多重检验", "过拟合", "p值", "Reality Check", "数据窥探", "搜索"],
+      "summary": "搜索越广，越容易从噪声中选出好看的历史结果。记录整套搜索过程及基准，保留未参与选择的评估窗口。",
+      "inputs": ["候选变量和搜索空间、尝试次数、版本和随机种子", "选择规则、基准、冻结评估时点", "适用的多重检验方法及实际实现记录"],
+      "checks": ["没有校正时明确是探索性并披露尝试次数", "因子计算输入和时点中的任何变化都写入记录"],
+      "pitfalls": ["只汇报最好的一个因子或一次训练", "把代码里写的 correction 标签当成已执行的校正"],
+      "formula": null, "sources": ["WHITE-2000", "QLIB"]
+    },
+    {
+      "id": "PR-01", "topic": "portfolio", "title": "集中度、共同暴露与持仓覆盖", "tags": ["组合", "集中度", "权重", "持仓", "行业", "汇率", "仓位", "风险敞口"],
+      "summary": "同一公司、行业、币种或共同风险因子的重复暴露，可以跨直接持仓与基金存在。先确定组合覆盖范围和基准。",
+      "inputs": ["相同估值时点的持仓和统一记账币种", "行业、标的关联、基金穿透或明确缺项", "基准定义及归一化权重"],
+      "checks": ["复核长短仓与现金的权重定义。报告单一最大仓位和组合汇总口径", "持仓不全时只报告覆盖部分，不把缺失头寸当成零"],
+      "pitfalls": ["把标的数量等同于分散程度", "忽略基金和股票持仓之间的重合"],
+      "formula": null, "sources": ["FINRA-CONCENTRATION"]
+    },
+    {
+      "id": "PR-02", "topic": "portfolio", "title": "回撤、压力情景与可能损失", "tags": ["最大回撤", "drawdown", "压力测试", "损失", "情景", "MDD", "价格冲击"],
+      "summary": "历史回撤依赖观测频率和路径。压力测试在明确的假设下重估头寸，更适合比较风险来源及其贡献。",
+      "inputs": ["按时序的可比净值或收盘数据", "统一币种持仓与显式价格或因子冲击", "假设条件、费用、流动性和遗漏项"],
+      "checks": ["把回撤高点和后续低点标上时间与证据", "检查压力贡献之和等于组合结果，基准和主动部分使用同一情景"],
+      "pitfalls": ["把月度回撤作为盘中最大损失", "把假设下跌幅度当成发生概率或最坏情况"],
+      "formula": "回撤ₜ = 净值ₜ ÷ 截至 t 的历史最高净值 − 1；小幅线性压力损益率 ≈ Σ(资产权重 × 冲击)。", "sources": ["BCBS-STRESS", "FINRA-CONCENTRATION"]
+    },
+    {
+      "id": "PR-03", "topic": "portfolio", "title": "报价、可成交价格与流动性", "tags": ["流动性", "盘口", "买卖价差", "滑点", "执行价", "交易成本", "跳空", "费用"],
+      "summary": "区分最后成交、当前报价和实际执行条件。价格和数量要结合价差、深度、成交量、市场时段和费用判断。",
+      "inputs": ["同一时刻的买卖报价和量、交易状态", "券商与适用市场的费用口径", "可评估时记录价格延迟、汇率和可成交规模"],
+      "checks": ["缺盘口时将滑点、成交数量和执行价标为待核对", "估值参考报价、观察收盘和执行模型价格分开列证"],
+      "pitfalls": ["把最新一笔或收盘价当成可保证的价格", "把历史成交量直接视为可用深度"],
+      "formula": "观察价差 = 最优卖价 − 最优买价；它与总交易成本的口径不同。", "sources": ["SEC-ORDERS", "HKEX-HOURS"]
+    },
+    {
+      "id": "MA-01", "topic": "macro", "title": "宏观发布、修订与初值回放", "tags": ["宏观", "经济数据", "修订", "vintage", "ALFRED", "FRED", "CPI", "GDP"],
+      "summary": "宏观观测期、首次发布和修订日各有含义。历史研究对同一观测期选择截止时当时可用的版本。",
+      "inputs": ["序列标识、地区、频率、季调口径和单位", "观测期、初值发布日期与修订版本", "用于盘中精度的带时区发布时间"],
+      "checks": ["发布粒度只有日期时，不推断该日早盘已可见", "同一观测期对照初值、当前值及它们各自的版本日期"],
+      "pitfalls": ["把最新修订用于历史决策", "把今天的季调或基期口径直接套回旧版本"],
+      "formula": null, "sources": ["FRED-VINTAGE"]
+    },
+    {
+      "id": "MA-02", "topic": "macro", "title": "CPI 同比、环比与基数效应", "tags": ["CPI", "通胀", "同比", "环比", "基数", "季调", "核心CPI", "物价"],
+      "summary": "同比与环比比较不同基期。同比回落可能与基期有关，结合环比、季调和分项贡献判断近期动向。",
+      "inputs": ["同一序列的报告期、上月及上年同月指数", "基期、篮子、季调和核心指标定义", "原发布方的发布时点及修订记录"],
+      "checks": ["区分指数点、百分比和百分点", "比较不同地区时注明权重和统计范围差异"],
+      "pitfalls": ["看到同比转弱就断言当月价格下降", "混用季调与非季调环比"],
+      "formula": "指数变动率 = 比较期指数 ÷ 基期指数 − 1。", "sources": ["NBS-CPI", "FRED-VINTAGE"]
+    },
+    {
+      "id": "EV-01", "topic": "evidence", "title": "一手披露、二手解读与证据定位", "tags": ["证据", "出处", "原文", "公告", "财报", "EDGAR", "引文", "引用", "XBRL", "来源"],
+      "summary": "记录原始发布者、文档版本、引用位置和披露时刻。转述可以解释事实，但独立性取决于实际来源。",
+      "inputs": ["原始文档标识和稳定定位，例如公告号、页码或 XBRL 概念", "引文及其上下文", "解释、推断和事实的分级"],
+      "checks": ["聚合数据条目与原公告口径冲突时保留差异", "多个转载指向同一原文时归为一个证据来源"],
+      "pitfalls": ["为模型生成的书目或引文作背书", "把知识卡当成证明某个标的当前事实的证据"],
+      "formula": null, "sources": ["SEC-EDGAR"]
+    },
+    {
+      "id": "EV-02", "topic": "evidence", "title": "因果识别、估计与反驳", "tags": ["因果", "DID", "ATE", "ATT", "estimand", "安慰剂", "反驳", "平行趋势", "识别"],
+      "summary": "先明确目标估计量和识别假设，再选估计方法。稳健性和反驳检查考察结论对假设的依赖。",
+      "inputs": ["处理、结果、总体、时间窗与目标估计量", "识别策略、主要假设及预先定义的反驳检验", "说明未运行的检验和数据覆盖"],
+      "checks": ["确认记录绑定到当时的设计和数据版本", "无法确认关键假设时报告范围或缺项。关联、预测和因果分别陈述"],
+      "pitfalls": ["根据回归结果再改识别假设", "把审批通过、显著性或事前趋势无显著差异当成证明"],
+      "formula": null, "sources": ["DOWHY", "WHITE-2000"]
+    },
+    {
+      "id": "EV-03", "topic": "evidence", "title": "数字复算、对立证据与研究记录", "tags": ["复现", "哈希", "审计", "复核", "反面证据", "多空", "交叉验证", "数据版本"],
+      "summary": "将数据版本、参数、代码版本和结构化输出一起归档。让独立复核者先复算数字，再检查有没有能改变判断的反向证据。",
+      "inputs": ["数据、方法、参数、来源和截止时点", "结果及其可重算位置", "尚未解决的反面证据和复核结果"],
+      "checks": ["独立用锁定输入重算并对照结构化输出", "哈希只说明内容一致性。重要来源仍需回查真实性、适用范围和时效"],
+      "pitfalls": ["同一个模型重复概括被算成两次独立复核", "用审计流程成功掩盖数据质量或样本限制"],
+      "formula": null, "sources": ["QLIB", "TRADINGAGENTS", "SEC-EDGAR"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "package": "dsh-finance-starmap",
+  "version": "0.5.0",
+  "presetId": "finance-research-academic",
+  "presetName": "金融星图模式",
+  "loaderRowId": "preset-finance-research-academic",
+  "panelRowId": "finance-starmap-panel",
+  "catalog": {
+    "file": "knowledge/roadmap-catalog.json",
+    "version": "1.2",
+    "sourceSha256": "08a2b8ca2263e4d4d35c9a15c32030615b1c8296bef10013303cd7d8f2c035f5",
+    "catalogSha256": "3a431b5cd8f3e68c68db73494c45771d10fb7c430451b63c496253d100a26c9f"
+  }
+}

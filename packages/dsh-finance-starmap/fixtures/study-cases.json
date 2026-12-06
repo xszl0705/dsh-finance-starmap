@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "note": "v0.2 审计演示用例：全部合成数据，不含真实标的、真实 DOI 或外部地址。",
+  "quantManifest": {
+    "manifestId": "QM-SYN-001",
+    "synthetic": true,
+    "delisting": { "policy": "excluded", "coverageRate": null, "method": "退市样本整体剔除，未做幸存者偏差修正" },
+    "pointInTime": { "classification": "full", "restatementPolicy": "as-of", "vintageSource": "合成快照按披露时点归档" },
+    "shortSelling": { "assumed": true, "borrowCostBps": 80, "locate": "假设券源充足、无召回风险" },
+    "upstreamLimits": [
+      { "id": "U1", "description": "价格序列为合成日收盘，无成交量与停牌处理", "impact": "无法评估流动性冲击" },
+      { "id": "U2", "description": "只覆盖单一标的，样本无法推广到市场层面", "impact": "结论仅限该合成标的" }
+    ],
+    "sampleSplit": { "design": "none", "implemented": false },
+    "trials": { "nTrials": 12, "correction": "none", "correctionImplemented": false },
+    "confirmatoryRequested": true
+  },
+  "identification": {
+    "cardId": "ID-SYN-001",
+    "estimand": { "quantity": "补贴政策对营收增速的平均处理效应", "population": "合成上市公司", "horizon": "政策后 4 个季度" },
+    "treatment": { "name": "区域补贴政策", "definition": "按合成政策清单认定的受补贴企业" },
+    "outcome": { "name": "营收同比增速", "measure": "合并利润表营业收入同比" },
+    "strategy": "difference-in-differences",
+    "assumptions": [
+      { "id": "A1", "statement": "处理组与对照组在政策前满足平行趋势", "testable": true },
+      { "id": "A2", "statement": "政策公布前不存在预期性调整", "testable": false }
+    ],
+    "refutations": [
+      { "id": "R1", "method": "事件研究前置期系数检验", "expected": "政策前各期系数不异于零" },
+      { "id": "R2", "method": "安慰剂处理组", "expected": "安慰剂效应接近零" }
+    ],
+    "graph": {
+      "edges": [
+        { "from": "policy", "to": "revenue", "sign": "+" },
+        { "from": "region", "to": "policy", "sign": "unspecified" },
+        { "from": "demand", "to": "revenue", "sign": "+" }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "caseId": "CASE-DESC-EQUITY",
+      "researchType": "description",
+      "route": "equity",
+      "question": "合成标的 A 在 2026H1 的收入与毛利结构呈现什么特征？",
+      "facts": [
+        { "factId": "F1", "text": "2026H1 营业收入与毛利均取自合成半年报的同一披露批次。", "citationIds": ["CIT-REG-001"] },
+        { "factId": "F2", "text": "可比期间选择 2025H1，口径与本期一致。", "citationIds": ["CIT-REG-001"] }
+      ]
+    },
+    {
+      "caseId": "CASE-VALUATION",
+      "researchType": "valuation",
+      "route": "valuation",
+      "question": "在给定 WACC 与永续增长假设下，合成标的 A 的 DCF 区间是多少？",
+      "facts": [
+        { "factId": "F1", "text": "自由现金流预测为合成输入，不是历史实现值。", "citationIds": ["CIT-REG-001"] },
+        { "factId": "F2", "text": "折现率与永续增长率由用例显式给出，未做敏感性网格外推。", "citationIds": ["CIT-ACAD-001"] }
+      ]
+    },
+    {
+      "caseId": "CASE-QUANT-PIT",
+      "researchType": "description",
+      "route": "quant",
+      "question": "在逐时点评估口径下，合成标的 A 的动量规则各决策点净收益是多少？",
+      "facts": [
+        { "factId": "F1", "text": "收盘价序列按披露时点选取，未使用当时不可见的修订值。", "citationIds": ["CIT-REG-002", "CIT-VND-001"] },
+        { "factId": "F2", "text": "持有期在评估前预先设定，未按结果调整。", "citationIds": ["CIT-ACAD-001"] }
+      ]
+    },
+    {
+      "caseId": "CASE-MACRO-DESC",
+      "researchType": "description",
+      "route": "macro",
+      "question": "合成地区 CPI 同比在两次决策时点上的可见版本有何差异？",
+      "facts": [
+        { "factId": "F1", "text": "CPI 序列按发布时点归档，晚披露版本不参与先前决策。", "citationIds": ["CIT-STAT-001"] }
+      ]
+    },
+    {
+      "caseId": "CASE-CAUSAL-DID",
+      "researchType": "causal",
+      "route": "equity",
+      "question": "区域补贴政策是否改变了合成企业的营收增速？",
+      "facts": [
+        { "factId": "F1", "text": "处理组认定依据合成政策清单，未使用事后信息。", "citationIds": ["CIT-REG-001"] }
+      ]
+    },
+    {
+      "caseId": "CASE-PREDICTION",
+      "researchType": "prediction",
+      "route": "equity",
+      "question": "下一期营收增速的预测值是多少？",
+      "facts": [
+        { "factId": "F1", "text": "预测所需特征、目标与评估窗口尚未确定。", "citationIds": ["CIT-REG-001"] }
+      ]
+    }
+  ]
+}
